@@ -7,7 +7,7 @@
                <resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp>
                <persName>JP</persName>
             </respStmt>
-           <respStmt><resp when="2024">Encoding:</resp><persName>JP, IB</persName></respStmt>
+           <respStmt><resp when="2024">Encoding:</resp><persName>JP, IB, CH</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -16,14 +16,14 @@
             </availability>
          </publicationStmt>
          <sourceDesc>
-            <bibl>PUU England 1, S. 338-339, Nr. 78</bibl><bibl type="jaffe">10620</bibl>
+            <bibl type="main">PUU England 1, S. 338-339, Nr. 78</bibl><bibl type="jaffe">10620</bibl>
             <diploDesc> <p><authen type="formula" n="na">
                      <p>-</p>
                      <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
                   </authen></p><p><issued><placeName>Anagni</placeName><date type="issued" when="1160-01-18">(1160) Jan. 18</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
                </issued></p>
                <p><legalActor type="issuer">Alexander III.</legalActor></p>
-               <p> <legalActor type="recipient">Benediktinerkloster Bardney</legalActor></p><p><legalActor type="recipient">Walter, Abt des Benediktinerklosters Bardney</legalActor></p> <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p> <legalActor type="recipient">Benediktinerabtei Bardney</legalActor></p><p><legalActor type="recipient">Walter, Abt von Bardney</legalActor></p> <!-- kann enthalten: persName/orgName, ggf roleName -->
                <p><objectType n="">Papsturkunde, litterae cum serico</objectType></p>
                <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
 <!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
@@ -40,18 +40,18 @@
    <text>
       <body>
          <div type="abstract"><head>Abstract:</head>
-            <p/><p><legalActor><persName>Alexander III.</persName></legalActor> verleiht dem <orgName>Benediktinerkloster Bardney</orgName> (D. Lincoln) unter <persName>Walter, Abt von Bardney</persName>, ein Privileg und gewährt die folgenden Rechte:</p><p><list><item>Bestätigung der alten Freiheiten und Gewohnheiten des Klosters</item><item>Bestätigung aller gegenwärtigen und zukünftigen Güter sowie der von den <persName>englischen Königen</persName> und anderen weltlichen Männern gewährten Immunitäten</item><item>Perturbationsverbot</item></list>Schlussformel: Sanctio negativa</p><p/>
+            <p/><p><persName>Alexander III.</persName> verleiht der <orgName>Benediktinerabtei Bardney</orgName> (D. Lincoln) unter <persName>Walter, Abt von Bardney</persName>, ein Privileg und gewährt die folgenden Rechte:</p><p><list><item>Bestätigung der alten Freiheiten und Gewohnheiten des Klosters</item><item>Bestätigung aller gegenwärtigen und zukünftigen Güter sowie der von den <persName>englischen Königen</persName> und anderen weltlichen Männern gewährten Immunitäten</item><item>Perturbationsverbot</item></list>Schlussformel: Sanctio negativa</p><p/>
          </div>
         
          <div><head>Incipit:</head><diploPart type="incipit" xml:lang="lat">Ad hoc uniuersarum ecclesiarum gubernatio</diploPart></div>
-         <div><head>Datatio:</head><diploPart type="datatio">Dat. Anagn. XV kal. februarii. </diploPart></div>
+         <div><head>Datatio:</head><diploPart type="datatio">Dat. Anagn. XV kal. februarii.</diploPart></div>
          <div type="msSources">
              <head>Handschriftliche Überlieferung</head>
             <div>
             <listBibl>   
-               <bibl>Original:</bibl>
-               <bibl>Kopie: Chartular von Bardney (1275-1524), London, British Library, Cotton MS Vespasian E XX, fol. 22</bibl>
-               <bibl>[ggf. Druck]</bibl>
+               <bibl type="original">-</bibl>
+               <bibl type="msCopy">Chartular von Bardney (1275-1524), London, British Library, Cotton MS Vespasian E XX, fol. 22</bibl>
+               <bibl type="print">[ggf. Druck]</bibl>
             </listBibl>
          </div>
          </div>
@@ -90,7 +90,7 @@
          </div>
          <div type="commentary">
             <head>Sachkommentar</head>
-            <p>Holzmann geht davon aus, dass die vorliegende Urkunde zeitgleich mit fe_00351 und fe_00382 entstanden ist (vgl.<bibl> PUU England 1, S. 336-338</bibl>).</p>
+            <p>Holtzmann geht davon aus, dass die vorliegende Urkunde zeitgleich mit fe_00351 und fe_00382 entstanden ist (vgl. <bibl>PUU England 1, S. 336-338</bibl>).</p>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>
