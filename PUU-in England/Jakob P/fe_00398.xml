@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
-<TEI source="formierung-europas_puu-in" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <!-- Ordnername hier ergänzen -->
-   <teiHeader>
+<TEI source="formierung-europas_puu-in" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><!-- Ordnername hier ergänzen --><teiHeader>
       <fileDesc><titleStmt><title>fe_00398</title><respStmt>
                <resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp>
                <persName>JP</persName>
@@ -17,7 +16,7 @@
          </publicationStmt>
          <sourceDesc>
             <bibl>PUU England 1, S. 430-431, Nr. 156</bibl><bibl type="jaffe">[-]</bibl>
-            <diploDesc><p> <authen type="formula" n=""><p>[-]</p><!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel --></authen><issued><placeName>Lateran</placeName><date type="issued" when="1166-03-14">(1166—1167/117879) Mär. 14</date><date type="issued" when="1167-03-14"/> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
+            <diploDesc><p> <authen type="formula" n=""><p>[-]</p><!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel --></authen><issued><placeName>Lateran</placeName><date type="issued" when="1166-03-14">(1166—1167/1178—1179) Mär. 14</date><date type="issued" when="1167-03-14"/><date type="issued" when="1178-03-14"/> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
                </issued></p>
                <p><legalActor type="issuer">Alexander III.</legalActor></p>
                <p><legalActor type="recipient">Bischof von Winchester</legalActor></p>     <!-- kann enthalten: persName/orgName, ggf roleName -->
@@ -33,8 +32,7 @@
             <language ident="lat">Latin</language>
             <language ident="en-GB">English</language>
          </langUsage></profileDesc>
-   </teiHeader>
-   <text>
+   </teiHeader><text>
       <body>
          <div type="abstract"><head>Abstract:</head>
             <p>Alexander III. weist den Bischof von Winchester an: <list><item>den Rechststreit zwischen den Kanonikern des Kollegiatsstifts St. Paul's (D. London) und den Kanonikern des Augustinerpriorats Holy Trinity (D. London) um die Kirche St. Edmund's zu entscheiden</item><item>zu ermitteln, ob der Priester Jocelin der Sohn des vorigen Priesters der Kirche St. Edmund's ist und ob Jocelin tatsächlich als Priester ordiniert wurde</item></list>Zur Begründung der Entscheidung führt er aus: <list><item>dass die Kanoniker des Kollegiatsstifts St. Paul's berichtet haben, dass sie im Besitz der Kirche St. Edmund's gewesen seien und von ihr eine jährliche Zahlung bezogen hätten</item><item>dass Jocelin, Sohn des Priesters sei, der zuvor in derselben Kirche gedient hätte</item><item>dass Jocelin aus Dänemark zurückgekehrt sei, wo er, seiner Behauptung nach, die Priesterweihe empfangen habe</item><item>dass Jocelin vorgebe, die Kirche St. Edmund's im Namen der Kanoniker von Holy Trinity zu besitzen</item></list></p>
@@ -101,5 +99,4 @@
             <p>[Unsere geliebten Söhne, die Kanoniker der Londoner Kirche, haben uns angezeigt, dass, als sie selbst die Kirche des Seligen Edmund von London kanonisch (im Besitz) hatten und eine jährliche Zahlung von der selben Kirche empfingen, Jocelin, der Sohn des Priesters, der kürzlich in derselben Kirche ministrierte, aus Dänemark zurückkehrte, wo er, wie er behauptet, die Priesterweihe empfangen hat. Er hat jene Kirche durch eigen Unbesonnenheit besetzt und, dass er sich freier an seiner Besitznahme festhalten kann, bringt er vor die zuvor genannte Kirche im Namen der Kanononiker Sanct ... zu besitzen.</p><p>Da wir, wenn irgendwas gegen die Gerechtigkeit unternommen worden ist, dies mit vorrausschauender Umsicht korrigieren wollen, tragen wir deiner Brüderlichkeit durch apostolisches schreiben befehlend auf,  damit, nachdem die Parteien zusammengerufen worden sind, darüber die Wahrheit eingehend erforschst und wenn für dich feststeht, das der genante Jocelin der Sohn des Priesters sei, der in diesen Kirche einst ministriert hat, oder dass er durch eigene Unbesonnenheit die genannte Kirche besetzt hat, du sorge trägst, dass du denselben von der Kirche ohne Auschluss von Widerruf und Appellation durch unsere Autorität entfernst.</p><p>Dann sollst du den Rechststreit zwischen den Kanonikern beider Kirchen beider Kirchen über die zuvor genannte Kirche sorgfältig anhören und unter ausschluss der Appellation und wahrung des Rechts entscheiden, und sorgfältig sollst du dafür sorgen, dass der genannte Jocelin nicht im Weihegrad des Priesters zu ministrieren erlaubst, wenn er dir nicht über seine Ordination sicherheit gibt</p><p/><p/><p/><p/>
          </div>
       </body>
-   </text>
-</TEI>
+   </text></TEI>
