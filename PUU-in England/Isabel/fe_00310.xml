@@ -1,13 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_puu-in"> <!-- Ordnername hier ergänzen -->
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
+<TEI source="formierung-europas_puu-in" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <!-- Ordnername hier ergänzen -->
    <teiHeader>
-      <fileDesc>
-         <titleStmt>
-            <title>[Die Nummer des Regests im Projekt_Dateiname beginnt mit "Ordner", zum Beispiel FO für Formierung Europas]</title>
-            <respStmt>
-               <resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp>
-               <persName>[Vorname und Nachname der Bearbeiter*in]</persName>
-            </respStmt>
-           <respStmt><resp when="2024">Encoding:</resp><persName>[Vorname und Nachname der Überarbeiter*in/Auszeichnung]</persName></respStmt>
+      <fileDesc><titleStmt><title>fe_00310</title><respStmt><resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp><persName>IB</persName></respStmt>
+           <respStmt><resp when="2024">Encoding:</resp><persName>IB</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -16,12 +13,12 @@
             </availability>
          </publicationStmt>
          <sourceDesc>
-            <bibl>PUU England 1, S. 347-348, Nr. 88</bibl><bibl type="jaffe">[Jaffe-Nummer]</bibl>
-            <diploDesc><p><issued><placeName>Terracina</placeName><date type="issued" notBefore="1161-12-13" notAfter="1161-12-13">(1161) Dezember 13.</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
+            <bibl>PUU England 1, S. 347-348, Nr. 88</bibl><bibl type="jaffe">-</bibl>
+          <diploDesc><p><authen type="formula" n=""><p>-</p><!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel --></authen><issued><placeName>Terracina</placeName><date type="issued" when="1161-12-13">(1161) Dez. 13</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
                </issued></p>
                <p><legalActor type="issuer">Alexander III.</legalActor></p>
-               <p> <legalActor type="recipient">Heinrich, Dekan von Salisbury</legalActor></p><p><legalActor type="recipient">Domkapitel des Bistums Salisbury</legalActor></p> <!-- kann enthalten: persName/orgName, ggf roleName -->
-               <p><objectType n="">[Typisierung 1]</objectType></p>
+               <p> <legalActor type="recipient">Heinrich, Dekan des Kathedralstifts Salisbury</legalActor></p><p><legalActor type="recipient">Salisbury, Domkapitel</legalActor></p> <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><objectType n="">Papsturkunde, litterae cum serico</objectType></p><p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
 <!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
             <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>--></diploDesc>
          </sourceDesc>
@@ -36,18 +33,16 @@
    <text>
       <body>
          <div type="abstract"><head>Abstract:</head>
-            <p>Alexander III. bestätigt dem Dekan Heinrich und dem Kapitel von Salisbury die Kirche von (Bisliop's?) Cannings, die ihnen vom Bischof Jocelin von Salisbury übertragen worden ist.</p>
+            <p><persName>Alexander III.</persName> bestätigt <persName>Heinrich, Dekan des <orgName>Kathedralstifts von Salisbury</orgName></persName>, und dem <orgName>Domkapitel von Salisbury</orgName> folgende Rechte und Besitzungen:</p><p><list><item>die Kirche von <placeName>(Bishop's) Cannings</placeName> mit ihren Pertinenzen, die ihnen von <persName>Jocelin, Bischof von Salisbury</persName>, übertragen wurde</item><item>Perturbationsverbot</item></list></p><p>Schlussformel: Sanctio negativa</p>
          </div>
-         <div type="other"><head>Echtheitskriterien:</head>
-            <authen type="formula" n=""><p>[*+?-]</p><!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel --></authen></div>
-         <div><head>Incipit:</head><diploPart type="incipit" xml:lang="lat">[Lorem ipsum dolor sit amet]</diploPart></div>
-         <div><head>Datatio:</head><diploPart type="datatio">-</diploPart></div>
+                  <div><head>Incipit:</head><diploPart type="incipit" xml:lang="lat">Iustis petentium desideriis dignum est</diploPart></div>
+         <div><head>Datatio:</head><diploPart type="datatio">Dat. Terracin. id. decembris.</diploPart></div>
          <div type="msSources">
              <head>Handschriftliche Überlieferung</head>
             <div>
-            <listBibl>   
-               <bibl>Orig. Brit. Mus. Harley charter 43 A 23.  </bibl>
-               <bibl>Kop. s. XV im Re- gistrum rubrum, Salisbury Diocesan Registry fol. 137. </bibl>
+            <listBibl>
+               <bibl>Original: London, British Library, Harley Ch 43 A 23</bibl>
+               <bibl>Kopie: Abschrift (15. Jh.) im Registrum rubrum (14.-15. Jh.), Chippenham, Wiltshire and Swindon History Centre D1/1/3, fol. 137</bibl>
                <bibl>[ggf. Druck]</bibl>
             </listBibl>
          </div>
@@ -68,20 +63,24 @@
          <div type="editions">
             <head>Editionen</head>
             <listBibl>
-               <bibl>[Edition 1]</bibl>
+               <bibl>PUU England 1, S. 347-348, Nr. 88</bibl>
                <bibl>[Edition 2]</bibl>
             </listBibl>
          </div>
          <div type="regesta">
             <head>Regesten</head> <!-- Konkordanzregesten -->
             <listBibl>
-               <bibl>[Regest 1]</bibl>
-               <bibl>Reg. H. I.  Bell Engl. Hist. Rev. XXXVI  397 n. 12. </bibl>
+               <bibl>Bell, Original (a), S. 397, Nr. 12</bibl>
             </listBibl>
          </div>
-         <div type="commentary">
+         <div>
+            <head>Diplomatischer Kommentar</head>
+            <diploDesc>
+               <p/><p/>
+            </diploDesc>
+         </div><div type="commentary">
             <head>Sachkommentar</head>
-            <p>Vgl. eine ähnliche Urkunde Alexanders III. für das Kapitel von Salisbury von 1161 Dezember 8 ed. Jones Register of St. Osmund I 352 (J-L. 10684 a).</p>
+            <p>Holtzmann (vgl. <bibl>PUU England 1, S. 347-348</bibl>) verweist auf eine ähnliche Urkunde Alexanders III. für das Domkapitel von Salisbury vom 8. Dezember 1161 (<bibl>JL 10684 α</bibl>; ediert in <bibl>Jones, Register 1, S. 352</bibl>).</p>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>
@@ -92,7 +91,7 @@
          </div>
          <div type="note">
             <head>Notizen</head>
-            <p>[Anmerkungen, Notizen und Fragen der Bearbeiter*in.]</p>
+            <p>[FL: Auszug aus EEA Salisbury einfügen?</p><p/><p/><p>Nach Endkorrektur löschen:</p><p/><p>A L E X A N D E R episcopus seruus seruorum dei. Dilectis filiisHenrico decano et vni uersis canonicis Salesberiensis ecclesie salutemet apostolicam benedictionem. Iustis petentium | desideriis dignumest facilem prebere consensum et uota, que a rationis | tramite nondiscordant, effectu sunt prosequente complenda. Eapropter, dilecti in domino filii, uestris iustis postulationibus grato concur-rentes assensu ecclesiam de Canengis") cum pertinentiis suis, quamfrater noster Ioc(elinus)b) | Salesberiensis episcopus in augmentumcommunie uestre rationabiliter contulit et suis litteris roborauit,uobis in communiam et per uos j ecclesie uestre auctoritate apo-stolica confirmamus et presentis scripti patrocinio communimus.Statuentes, ut nulli omnino | hominum liceat hanc paginam nostreconfirmationis infringere uel ei aliquatenus contraire. Si quisautem hoc attemptare presumpserit, indigna|tionem omnipotentisdei et beatorum Petri et Pauli apostolorum eius se nouerit | incur-surum. Dat. Terracin. id. decembris.</p><p/>
          </div>
       </body>
    </text>
