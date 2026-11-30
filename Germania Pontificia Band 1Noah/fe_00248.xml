@@ -1,4 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
+<TEI source="formierung-europas_pontificia" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
    <teiHeader>
       <fileDesc>
@@ -27,7 +30,7 @@
                   <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
                </issued>
                <p><legalActor type="issuer">Alexander III.</legalActor></p>
-               <p><legalActor type="recipient">Gualterius, Bischof von Albano</legalActor></p>
+               <p><legalActor type="recipient">Gualterius, Kardinalbischof von Albano</legalActor></p>
                <!-- kann enthalten: persName/orgName, ggf roleName -->
                <p><objectType n="">Papsturkunde, Litterae (cum filo canapis)</objectType></p>
                <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
@@ -49,7 +52,7 @@
       <body>
          <div type="abstract">
             <head>Abstract</head>
-            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName> </legalActor>weist <legalActor cert="high" type="recipient" xml:space="default"><persName>Gualterius, den Bischof von Albano,</persName></legalActor> nach einer ersten mündlichen Beauftragung nun schriftlich an, den Fall der Salzburger Kirche (<diploPart>causa Salzburgensis ecclesiae</diploPart>) zu untersuchen, und schickt ihn hierzu als päpstlichen Legaten nach Ungarn. Er soll sich selbst ein Bild der Lage machen, beide Seiten anhören und gemäß dem kanonischen Recht ein Urteil fällen.</p>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName> </legalActor>weist <legalActor cert="high" type="recipient" xml:space="default"><persName>Gualterius, den Kardinalbischof von Albano,</persName></legalActor> nach einer ersten mündlichen Beauftragung nun schriftlich an, den Fall der Salzburger Kirche (<diploPart>causa Salzburgensis ecclesiae</diploPart>) zu untersuchen, und schickt ihn hierzu als päpstlichen Legaten nach Ungarn. Er soll sich selbst ein Bild der Lage machen, beide Seiten anhören und gemäß dem kanonischen Recht ein Urteil fällen.</p>
          </div>
 
          <div>
