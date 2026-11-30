@@ -1,13 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_puu-in"> <!-- Ordnername hier ergänzen -->
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
+<TEI source="formierung-europas_puu-in" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <!-- Ordnername hier ergänzen -->
    <teiHeader>
-      <fileDesc>
-         <titleStmt>
-            <title>[Die Nummer des Regests im Projekt_Dateiname beginnt mit "Ordner", zum Beispiel FO für Formierung Europas]</title>
-            <respStmt>
-               <resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp>
-               <persName>[Vorname und Nachname der Bearbeiter*in]</persName>
-            </respStmt>
-           <respStmt><resp when="2024">Encoding:</resp><persName>[Vorname und Nachname der Überarbeiter*in/Auszeichnung]</persName></respStmt>
+      <fileDesc><titleStmt><title>fe_00312</title><respStmt><resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp><persName>IB</persName></respStmt>
+           <respStmt><resp when="2024">Encoding:</resp><persName>IB</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -16,13 +13,9 @@
             </availability>
          </publicationStmt>
          <sourceDesc>
-            <bibl>PUU England 1, S. 350-351, Nr. 90</bibl><bibl type="jaffe">[Jaffe-Nummer]</bibl>
-            <diploDesc><p><issued><placeName>Clermont</placeName><date type="issued" notBefore="1162-08-23" notAfter="1162-08-23">(1162) August 23 (?).</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
-               </issued></p>
-               <p><legalActor type="issuer">Alexander III.</legalActor></p>
-               <p> <legalActor type="recipient">Gilbert, Bischof von Hereford</legalActor></p><p><legalActor type="recipient">Gotfried, Archidiakon</legalActor></p> <!-- kann enthalten: persName/orgName, ggf roleName -->
-               <p><objectType n="">[Typisierung 1]</objectType></p>
-<!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
+            <bibl>PUU England 1, S. 350-351, Nr. 90</bibl><bibl type="jaffe">-</bibl>
+            <diploDesc><p><authen type="formula" n=""><p>-</p><!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel --></authen><issued><placeName>Clermont</placeName><date type="issued" when="1162-08-23">(1162) August 23 (?)</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
+               </issued></p><p><legalActor type="issuer">Alexander III.</legalActor></p><p> <legalActor type="recipient">G(ilbert), Bischof von Hereford</legalActor></p><p><legalActor type="recipient">Got(fried), Archidiakon</legalActor></p><!-- kann enthalten: persName/orgName, ggf roleName --><p><objectType n="">Papsturkunde, litterae cum filo canapis</objectType></p><p><objectType n="">Juristisches, Rechtsstreit</objectType></p><!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
             <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>--></diploDesc>
          </sourceDesc>
       </fileDesc>
@@ -36,18 +29,16 @@
    <text>
       <body>
          <div type="abstract"><head>Abstract:</head>
-            <p>Alexander III. bestätigt die von dem, Bischof G(ilbert) von Hereford und vom Archidiakon Gotfried im Streit zwischen den Kanonikern von St. Sepulcre und St. Mary in Warwick gefällte Entscheidung und beauftragt die Richter, ihre Befolgung zu überwachen.</p>
+            <p>Alexander III. bestätigt die von <persName>Gilbert, Bischof G(ilbert) von Hereford</persName>, und <persName>Archidiakon Got(fried)</persName> im Streit der <persName>Kanoniker des <orgName>Priorats St. Sepulcre</orgName></persName> (D. Warwick) und <orgName>Kollegiatsstift St. Mary's</orgName> (D. Warwick) um Pfarrrechte sowie eine jährliche Abgabe von 30 Denaren gefällte Entscheidung zugunsten des Kollegiatsstifts St. Mary's und weist die Richter an, die Befolgung des Urteils zu überwachen.</p>
          </div>
-         <div type="other"><head>Echtheitskriterien:</head>
-            <authen type="formula" n=""><p>[*+?-]</p><!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel --></authen></div>
-         <div><head>Incipit:</head><diploPart type="incipit" xml:lang="lat">[Lorem ipsum dolor sit amet]</diploPart></div>
-         <div><head>Datatio:</head><diploPart type="datatio">-</diploPart></div>
+                <div><head>Incipit:</head><diploPart type="incipit" xml:lang="lat">[Lorem ipsum dolor sit amet]</diploPart></div>
+         <div><head>Datatio:</head><diploPart type="datatio">Dat. apud Clarummontem [V].X. kal. septembris.</diploPart></div>
          <div type="msSources">
              <head>Handschriftliche Überlieferung</head>
             <div>
             <listBibl>   
                <bibl>[Original]</bibl>
-               <bibl>Chartular von St. Mary's, Warwick s. XV in., Bubi. Ree. Off. Ex- chequer, King's Remembrancer, Mise, books vol. 22 fol. XIX  n. 28. </bibl>
+               <bibl>Chartular von St. Mary's, Warwick (15.-16. Jh.), London, The National Archives, Kew, E 164/22, fol. XIX  n. 26</bibl>
                <bibl>[ggf. Druck]</bibl>
             </listBibl>
          </div>
@@ -68,7 +59,7 @@
          <div type="editions">
             <head>Editionen</head>
             <listBibl>
-               <bibl>[Edition 1]</bibl>
+               <bibl>PUU England 1, S. 350-351, Nr. 90</bibl>
                <bibl>[Edition 2]</bibl>
             </listBibl>
          </div>
@@ -79,9 +70,13 @@
                <bibl>[Regest 2]</bibl>
             </listBibl>
          </div>
+          <div>
+            <head>Diplomatischer Kommentar</head>
+            <diploDesc><p>Das Tagesdatum ist in der Handschrift verderbt. Datierung folgt Holtzmanns nicht näher erläutertem Emendationsvorschlag (vgl.<bibl> PUU England 1, S. 350-351</bibl>).</p></diploDesc>
+         </div>
          <div type="commentary">
             <head>Sachkommentar</head>
-            <p>Das Tagesdatum ist verderbt und vielleicht, wie vorgeschlagen, zu emendieren. — Vgl. n. 84.</p>
+            <p>Die Ernennung der delegierten Richter ist <bibl>fe_00306</bibl>. In der Handschrift (vgl.<bibl>London, The National Archives, Kew, E 164/22, fol. XVIII, Nr. 27</bibl>) folgt die Sentenz der Richter unmittelbar auf das Delegationsmandat.</p>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>
@@ -92,7 +87,7 @@
          </div>
          <div type="note">
             <head>Notizen</head>
-            <p>[Anmerkungen, Notizen und Fragen der Bearbeiter*in.]</p>
+            <p>[Nach Endkorrektur löschen:</p><p>Alexander episcopus, seruus seruorum Dei, venerabili fratri G(ilberto) Herefordensi episcopo et dilecto filio Got(efrido) Wigorn(iensi) archidiacono salutem et apostolicam benedictionem.Causam, que inter ecclesiam beate Marie et Omnium Sanctorum et canonicos sancti Sepulchri de Warguic super parte cuiusdam parrochie et annua triginta denariorum pensione uertebatur, discretioni uestre commisisse nos meminimus audiendam et absque appellationis obstaculo fine canonico terminandam. Unde uos iuxta mandatum nostrum utraque parte ante uestram presentiam conuocata in negotio ipso debita diligentia processistis et rationibus tandem hinc inde auditis diligenter et cognitis partem ipsam parochie et triginta denariorum pensionem, sicut ex autentico scripto sententie uestre percepimus, predicte ecclesie sancte Marie et Omnium Sanctorum adiudicastis. Nos itaque eandem sententiam a uobis super eadem causa canonice promulgatam ratam et firmam habemus et eam auctoritate apostolica confirmamus, discretioni uestre per apostolica confirmamus, discretioni uestre per apostolica scripta mandantes, quatinus ipsam obseruari faciatis et executioni mandari, ita quidem, quod prefati canonici sancti Sepulchri nichil propter hoc ultra constitutam summam illis indebite soluere compellantur. Dat(um) apud Clarummontem X[?]VI kal(endas) septembris.Anmerkungen, Notizen und Fragen der Bearbeiter*in.]</p>
          </div>
       </body>
    </text>
