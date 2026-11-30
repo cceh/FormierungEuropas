@@ -1,11 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
-<TEI source="formierung-europas_pontificia" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
    <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
    <teiHeader>
       <fileDesc><titleStmt><title>fe_00418</title><respStmt><resp>Datenquelle</resp><persName>JB</persName></respStmt>
-            <respStmt><resp when="2026">Encoding</resp><persName>JB</persName></respStmt>
+            <respStmt><resp when="2026">Encoding</resp><persName>JB, NW</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -14,13 +11,12 @@
             </availability>
          </publicationStmt>
          <sourceDesc>
-            <bibl>Germ. Pont. 1, S. 368, Nr. 16</bibl><bibl type="jaffe">13321</bibl>
-            <bibl>[Weiteres Konkordanzregest]</bibl><!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind --><diploDesc><p><authen type="formula" n="na">
+            <bibl>Germ. Pont. 1, S. 368, Nr. 16</bibl><bibl type="jaffe">13321</bibl><!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind --><diploDesc><p><authen type="formula" n="na">
                      <p>-</p>
                      <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
-                  </authen></p><issued><placeName>Rom, Lateran</placeName><date type="issued" notBefore="1179-03-12" notAfter="1179-03-12">1179 Mär. 12</date>
+                  </authen></p><issued><placeName>Rom, Lateran</placeName><date type="issued" when="1179-03-12">1179 Mär. 12</date>
                   <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
-               </issued><p><legalActor type="issuer">Alexander III.</legalActor></p><p><legalActor type="recipient">Benediktinerkloster Tegernsee</legalActor></p><p><legalActor type="recipient">Rupert, Abt des Benediktinerklosters Tegernsee</legalActor></p><!-- kann enthalten: persName/orgName, ggf roleName --><p><objectType n="">Papsturkunde, feierliches Privileg</objectType></p><!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! --><p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p><p><objectType n="">Alexander III., Urheber</objectType></p><!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>--></diploDesc>
+               </issued><p><legalActor type="issuer">Alexander III.</legalActor></p><p><legalActor type="recipient">Benediktinerkloster Tegernsee</legalActor></p><p><legalActor type="recipient">Rupert, Abt des Benediktinerklosters Tegernsee</legalActor></p><!-- kann enthalten: persName/orgName, ggf roleName --><p><objectType n="">Papsturkunde, feierliches Privileg</objectType></p><!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! --><p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p><!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>--></diploDesc>
          </sourceDesc>
       </fileDesc>
       
@@ -36,11 +32,11 @@
       <body>
          <div type="abstract">
             <head>Abstract</head>
-            <p><legalActor><persName>Alexander III.</persName> </legalActor>gewährt auf Bitten des <legalActor><persName>Abtes Rupert</persName></legalActor> dem <legalActor><orgName>Benediktinerkloster Tegernsee</orgName> </legalActor>(D. Freising), das von den Grafen <persName>Adalpert</persName> und <persName>Otkar</persName> auf eigenem Grund gestiftet, mit Privilegien römischer Kaiser (nämlich <persName>Pippin</persName>, <persName>Karl</persName> und <persName>Ludwig</persName>) ausgestattet wurde und in dem der Überlieferung nach der Leib des heiligen <persName>Quirin</persName> (erhalten vom Papst <persName>Zacharias</persName>) ruht, nach dem Vorbild seines Vorgängers <persName>Papst Eugen III.</persName> folgende Rechte: <list>
-                  <item>die Aufnahme in den apostolischen Schutz.</item><item>Bestätigung aller Besitzungen und Güter, die das Kloster in der Gegenwart rechtmäßig besitzt beziehungsweise in der Zukunft rechtmäßig erwerben wird.</item><item>Bestätigung der bisher verliehenen Freiheiten und Immunitäten.</item><item>das Präsentationsrecht für die Eigenkirchen.</item><item>Befreiung vom allgemeinen Interdikt.</item></list></p>
+            <p/><p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName> </legalActor>gewährt auf Bitten des <legalActor cert="high" type="recipient" xml:space="default"><persName>Abts Rupert</persName></legalActor> dem <legalActor cert="high" type="beneficiary" xml:space="default"><orgName>Benediktinerkloster Tegernsee</orgName></legalActor> (D. Freising), das von den Brüdern <persName>Adalpert</persName> und <persName>Oatker</persName> auf ihrem eigenen Grund gestiftet worden ist, das römische Kaiser wie <persName>Pippin</persName>, <persName>Karl</persName> und <persName>Ludwig</persName> mit Privilegien bedacht haben und in dem auf Geheiß von <persName>Zacharias</persName> der Leib des <persName>hl. Quirin</persName> ruht, folgende Rechte:</p><p><list>
+                  <item>die Aufnahme in den apostolischen Schutz.</item><item>die Bestätigung aller Besitzungen und Güter, die das Kloster in der Gegenwart rechtmäßig besitzt beziehungsweise in der Zukunft rechtmäßig erwerben wird.</item><item>die Bestätigung der bisher verliehenen Freiheiten und Immunitäten.</item><item>das Präsentationsrecht für die Eigenkirchen.</item><item>die Befreiung vom allgemeinen Interdikt.</item></list></p>
                   <p>
                   Ferner legt er fest:
-                  <list><item>dass der Diözesanbischof zum Kloster gehörende Kirchen nicht ohne die Zustimmung der Mönche an Dritte vergeben dürfe.</item><item>dass weder der Bischof noch jede andere kirchliche Person das Kloster mit Exkommunikation oder Interdikt belegen dürfe, es seid denn, es liegt ein triftiger Grund vor.</item><item>dass Altar- und Kirchenweihen, Ordinationen der Mönche und das heilige Öl vom Diözesanbischof zu empfangen sind, solange dieser rechtgläubig sei und in der Gunst des apostolischen Stuhls stehe. Andernfalls sei es den Mönchen erlaubt, einen ihnen genehmen Bischof um die Spendung der Sakramente zu ersuchen.</item><item>dass die Brüder beim Tod des Abtes nach den Vorgaben der Regel des heiligen Benedikt ohne jeden Druck von außen gemeinschaftlich oder nach dem Votum der <diploPart>sanior pars</diploPart> einen Nachfolger wählen sollen.</item></list>Schlussformeln: Perturbationsverbot, Sanctio negativa und positiva.
+                  <list><item>dass der Diözesanbischof zum Kloster gehörende Kirchen nicht ohne die Zustimmung der Mönche an Dritte vergeben dürfe.</item><item>dass weder der Bischof noch eine andere kirchliche Person das Kloster mit Exkommunikation oder Interdikt belegen dürfen, es seid denn, es liegt ein triftiger Grund vor.</item><item>dass Altar- und Kirchenweihen, Ordinationen der Mönche und das heilige Öl vom Diözesanbischof zu empfangen sind, solange dieser rechtgläubig sei und in der Gunst des apostolischen Stuhls stehe. Andernfalls sei es den Mönchen erlaubt, einen ihnen genehmen Bischof um die Spendung der Sakramente zu ersuchen.</item><item>die freie Wahl des Abts gemäß der Regel des hl. Benedikt.</item><item>das Perturbationsverbot.</item></list>Schlussformeln: Sanctio negativa und positiva.
                </p>
          </div>
 
@@ -49,42 +45,33 @@
          <div>
             <head>Subscriptiones</head>
             <diploPart type="subscriptio" xml:lang="lat"><list>
-                  <item>(R.) Ego <persName>Alexander catholice ecclesie episcopus</persName> subscripsi. (BV.).</item><item>Ego <persName>Hubaldus Hostiensis episcopus</persName> subscripsi.</item><item>Ego <persName>Iohannes presbyter cardinalis sanctorum Iohannis et Pauli tituli Pamachii</persName> subscripsi.</item><item>Ego <persName>Iohannes presbyter cardinalis tituli sancte Anastasie</persName> subscripsi.</item><item>Ego <persName>Iohannes presbyter cardinalis tituli sancti Marci</persName> subscripsi.</item><item>Ego <persName>Theodinus presbyter cardinalis sancti Vitalis tituli Vestine</persName> subscripsi.</item><item>Ego <persName>Petrus presbyter cardinalis tituli sancte Susanne</persName> subscripsi.</item><item>Ego <persName>Hugo presbyter cardinalis tituli sanctis Clementis</persName> subscripsi.</item><item>Ego <persName>Iacinthus diaconus cardinalis sancte Marie in Cosmidyn</persName> subscripsi.</item><item>Ego <persName>Ardicio diaconus cardinalis sancti Theodori</persName> subscripsi.</item><item>Ego <persName>Rainerius diaconus cardinalis sancti Georgii ad velum aureum</persName> subscripsi.</item><item>Ego <persName>Mattheus sancte Marie nove diaconus cardinalis</persName> subscripsi.</item><item>Ego <persName>Rainerius diaconus cardinalis sancti Adriani</persName> subscripsi.</item>
+                  <item>(R.) Ego Alexander catholice ecclesie episcopus subscripsi. (BV.)</item><item>Ego <persName>Hubaldus Hostiensis episcopus</persName> subscripsi.</item><item>Ego <persName>Iohannes presbyter cardinalis sanctorum Iohannis et Pauli tituli Pamachii</persName> subscripsi.</item><item>Ego <persName>Iohannes presbyter cardinalis tituli sancte Anastasie</persName> subscripsi.</item><item>Ego <persName>Iohannes presbyter cardinalis tituli sancti Marci</persName> subscripsi.</item><item>Ego <persName>Theodinus presbyter cardinalis sancti Vitalis tituli Vestine</persName> subscripsi.</item><item>Ego <persName>Petrus presbyter cardinalis tituli sancte Susanne</persName> subscripsi.</item><item>Ego <persName>Hugo presbyter cardinalis tituli sanctis Clementis</persName> subscripsi.</item><item>Ego <persName>Iacinthus diaconus cardinalis sancte Marie in Cosmidyn</persName> subscripsi.</item><item>Ego <persName>Ardicio diaconus cardinalis sancti Theodori</persName> subscripsi.</item><item>Ego <persName>Rainerius diaconus cardinalis sancti Georgii ad velum aureum</persName> subscripsi.</item><item>Ego <persName>Mattheus sancte Marie nove diaconus cardinalis</persName> subscripsi.</item><item>Ego <persName>Rainerius diaconus cardinalis sancti Adriani</persName> subscripsi.</item>
                </list></diploPart>
          </div>
          <div>
-            <head>Datatio</head><diploPart type="datatio">Datum Lateranis per manum <persName>Alberti sancte Romane ecclesie presbyteri cardinalis et cancellarii</persName>, IV. Idus Marcii, indictione XII., incarnationis Dominice anno MCLXXVIII, pontificatus vero domini Alexandri pape tertii, anno XX.</diploPart>
+            <head>Datatio</head><diploPart type="datatio">Datum Lateranis per manum <legalActor cert="high" type="notary" xml:space="default"><persName>Alberti sancte Romane ecclesie presbyteri cardinalis et cancellarii</persName></legalActor>, IV. Idus Marcii, indictione XII., incarnationis Dominice anno MCLXXVIII, pontificatus vero domini Alexandri pape tertii, anno XX.</diploPart>
          </div>
          <div type="msSources">
             <head>Frühester Überlieferungsträger</head>
             <div>
                <listBibl>
                   <bibl type="original">München, Bayerisches Hauptstaatsarchiv, Kloster Tegernsee, Urk. 1179 III 12; digital verfügbar unter: https://papal-bulls.adw-goe.de/charters/2311</bibl>
-                  <bibl type="msCopy">[handschriftliche Kopie]</bibl>
-                  <bibl type="print">[Druck]</bibl>
+                  <bibl type="msCopy">-</bibl>
+                  <bibl type="print">-</bibl>
                </listBibl>
             </div>
          </div>
          <div type="decretals">
             <head>Dekretalen</head>
-            <listBibl>
-               <bibl>-</bibl>
-               <bibl/>
-            </listBibl>
+            <listBibl><bibl>-</bibl></listBibl>
          </div>
          <div type="historiography">
             <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
-            <listBibl>
-               <bibl>-</bibl>
-               <bibl/>
-            </listBibl>
+            <listBibl><bibl>-</bibl></listBibl>
          </div>
          <div type="editions">
             <head>Editionen</head>
-            <listBibl>
-               <bibl>Monumenta Boica 6, S. 186-188, Nr. 25</bibl><bibl>Hund-Gewold, Metropolis Salisburgensis 3, S. 277-278</bibl>
-               <bibl/>
-            </listBibl>
+            <listBibl><bibl>Monumenta Boica 6, S. 186-188, Nr. 25</bibl><bibl>Hund-Gewold, Metropolis Salisburgensis 3, S. 277-278</bibl></listBibl>
          </div>
          <div type="regesta">
             <head>Regesten</head>
@@ -96,23 +83,22 @@
          <div>
             <head>Diplomatischer Kommentar</head>
             <diploDesc>
-               <p>Rota, Inschrift: <diploPart>sanctus Petrus | sanctus Paulus | Alex | ander | pape | III</diploPart>, Devise: <diploPart>Vias tuas, domine, demonstra michi</diploPart>. Bene valete vorhanden. Bulle an Seidenfäden (Farbe auf Digitalisat nicht erkennbar). Das Original gibt die Datierung mit dem Jahr 1178, 12. Indiktion, 12. März, 20. Pontifikatsjahr Alexanders III. an. Jaffé-Löwenfeld korrigiert die Jahreszahl ohne weitere Erklärung auf das Jahr 1179 (vgl. auch <bibl>Germ. Pont. 1, S. 368, Nr. 16</bibl>). Aufgrund des in der päpstlichen Kanzlei verwendeten Annunziationsstils (25.3.) für den Jahresanfang ist das päpstliche Privileg auf das Jahr 1179 zu datieren, diese Datierung passt auch zur 12. Indiktion und zum 20. Pontifikatsjahr Alexanders III.</p>
+               <p>Rota, Inschrift: <diploPart cert="high" type="rota" xml:space="default">sanctus Petrus | sanctus Paulus | Alex | ander | pape | III</diploPart>, Devise: <diploPart cert="high" type="rota" xml:space="default">Vias tuas, domine, demonstra michi</diploPart>.</p><p>Bulle an Seidenfäden (Farbe auf Digitalisat nicht erkennbar). </p><p>Das Original enthält die Datierung auf das Jahr 1178, 12. Indiktion, 12. März, 20. Pontifikatsjahr Alexanders III. Jaffé-Löwenfeld haben die Jahreszahl ohne weitere Erklärung auf das Jahr 1179 korrigiert (vgl. <bibl>Germ. Pont. 1, S. 368, Nr. 16</bibl>). Aufgrund des in der päpstlichen Kanzlei verwendeten Annunziationsstils (25.3.) für den Jahresanfang ist das päpstliche Privileg auf das Jahr 1179 zu datieren. Diese Datierung passt auch zur 12. Indiktion und zum 20. Pontifikatsjahr Alexanders III.</p>
             </diploDesc>
          </div>
          <div type="commentary">
             <head>Sachkommentar</head>
-            <p>Dem päpstlichen Privileg ging eine Beschwerde Ruperts über das übergriffige Verhalten des Bischofs Albert von Freising voraus (##FE Nr. 412). Alexander III. bestätigt im Grunde das Privilegs Eugens III. vom 21. November 1150 (Germ. Pont. 1, S. 364, Nr. 3; JL 9411), ergänzt dieses jedoch um das Präsentationsrecht von Priestern für die Eigenkirchen und Interdiktschutz. Außerdem ist der Passus, dass der Diözesanbischof zum Kloster gehörende Kirchen nur mit Zustimmung der Mönche an Dritte vergeben darf, neu. Die Neuregelung bezüglich des Präsentatiosrechtes und der Vergabe der Kirchen im Klosterbesitz teilt Alexander III. Albert in einem extra Schreiben mit (##FE Nr. 00403##). Vgl. <bibl>Plechl, Studien 3, S. 449-450</bibl>. Das Privileg <persName>Papst Urbans III.</persName> vom 3. April 1186 (Germ. Pont. 1, S. 369, Nr. 20; JL 15576) bestätigt die dem Kloster durch Alexander III. verliehenen Rechte.  </p>
+            <p>Dem feierlichen Privileg ging eine Beschwerde Ruperts über das übergriffige Verhalten <persName>Alberts, des Bischofs von Freising,</persName> voraus (vgl. ##FE Nr. 412##). </p><p>Alexander III. bestätigt im Grunde das Privileg <persName>Eugens III.</persName> vom 21. November 1150 (vgl.<bibl> Germ. Pont. 1, S. 364, Nr. 3</bibl>; <bibl>JL 9411</bibl>), ergänzt dieses jedoch um das Präsentationsrecht für die Eigenkirchen und den Interdiktschutz. Außerdem ist der Passus neu, dass der Diözesanbischof zum Kloster gehörende Kirchen nur mit Zustimmung der Mönche an Dritte vergeben darf. Die Neuregelung bezüglich des Präsentatiosrechts und der Vergabe der Kirchen im Klosterbesitz teilt Alexander III. Albert in einem extra Schreiben mit (vgl. ##FE Nr. 00403##). Vgl. hierzu <bibl>Plechl, Studien 3, S. 449-450</bibl>. </p><p>Das Privileg <persName>Urbans III.</persName> vom 3. April 1186 (vgl. <bibl>Germ. Pont. 1, S. 369, Nr. 20</bibl>; <bibl>JL 15576</bibl>) bestätigt wiederum die dem Kloster durch Alexander III. verliehenen Rechte.</p><p>Die Brüder Adalbert und Oatker stammten aus dem Geschlecht der Huosi. Die genauen Verwandtschaftverhältnisse mit etwa Pippin sind umstritten (vgl. <bibl>Hartig, Die oberbayerischen Stifte 1, S. 18</bibl>).</p>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>
             <listBibl>
                <bibl>Plechl, Studien 3, S. 442-450</bibl>
-               <bibl>[Werk 2]</bibl>
             </listBibl>
          </div>
          <div type="note">
             <head>Notizen</head>
-            <p>[Projektinterne Kommentare zu Bearbeitungsstand, offenen Fragen, Hinweisen etc.]</p>
+            <p>[NW: Woher signatur??]</p>
          </div>
          <!--  Bei den Dateien aus RI stehen hier der Inhalt aus der Tabellenspalte "footnote", Annotationen sind als <note> aufgenommen.-->
       </body>

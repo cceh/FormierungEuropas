@@ -1,11 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
-<TEI source="formierung-europas_pontificia" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
    <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
    <teiHeader>
       <fileDesc><titleStmt><title>fe_00421</title><respStmt><resp>Datenquelle</resp><persName>JB</persName></respStmt>
-            <respStmt><resp when="2026">Encoding</resp><persName>JB</persName></respStmt>
+            <respStmt><resp when="2026">Encoding</resp><persName>JB, NW, MG</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -15,13 +12,12 @@
          </publicationStmt>
          <sourceDesc>
             <bibl>Germ. Pont. 1, S. 372, Nr. 4</bibl><bibl type="jaffe">13178</bibl>
-            <bibl>[Weiteres Konkordanzregest]</bibl>
             <!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind -->
             <diploDesc>
                <p><authen type="formula" n="na">
                      <p>-</p>
                      <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
-                  </authen></p><issued><placeName>Rom, Lateran</placeName><date type="issued" notBefore="1166-03-07" notAfter="1179-03-07">(1166-1179) Mär. 07</date>
+                  </authen></p><issued><placeName>Rom, Lateran</placeName><date type="issued" when="1166-03-07">(1166-1179) Mär. 7</date><date type="issued" when="1167-03-07"/><date type="issued" when="1168-03-07"/><date type="issued" when="1169-03-07"/><date type="issued" when="1170-03-07"/><date type="issued" when="1171-03-07"/><date type="issued" when="1172-03-07"/><date type="issued" when="1173-03-07"/><date type="issued" when="1174-03-07"/><date type="issued" when="1175-03-07"/><date type="issued" when="1176-03-07"/><date type="issued" when="1177-03-07"/><date type="issued" when="1178-03-07"/><date type="issued" when="1179-03-07"/>
                   <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
                </issued>
                <p><legalActor type="issuer">Alexander III.</legalActor></p>
@@ -29,7 +25,7 @@
                <!-- kann enthalten: persName/orgName, ggf roleName -->
                <p><objectType n="">Papsturkunde, Litterae cum serico</objectType></p>
                <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
-               <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p><p><objectType n="">Alexander III., Urheber</objectType></p>
+               <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
                <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
             </diploDesc>
          </sourceDesc>
@@ -47,7 +43,7 @@
       <body>
          <div type="abstract">
             <head>Abstract</head>
-            <p><legalActor><persName>Alexander III.</persName> </legalActor>nimmt den <legalActor><persName>Priester Rainard</persName></legalActor> und all seine Besitztümer in den apostolischen Schutz und erteilt ihm das Appellationsrecht an den apostolischen Stuhl.</p>
+            <p><legalActor><persName>Alexander III.</persName> </legalActor>nimmt den <legalActor><persName>Priester Rainard</persName></legalActor> und all seine kirchlichen und weltlichen Besitztümer in den apostolischen Schutz und erteilt ihm das Appellationsrecht an den apostolischen Stuhl. Ferner legt er das Perturbationsverbot fest.</p><p>Schlussformeln: Sanctio negativa.</p>
          </div>
 
          <div>
@@ -56,7 +52,7 @@
          <div>
             <head>Subscriptiones</head>
             <diploPart type="subscriptio" xml:lang="lat"><list>
-                  <item>[Diplomatische Transkription der Zeugenlisten. Kardinalsunterschriften können auch in drei separaten Listen gruppiert werden.]</item>
+                  <item>-</item>
                </list></diploPart>
          </div>
          <div>
@@ -67,30 +63,23 @@
             <div>
                <listBibl>
                   <bibl type="original">München, Bayerisches Hauptstaatsarchiv, Kloster Dietramszell, Urk. 2; digital verfügbar unter: https://urkundenrepositorium.uni-marburg.de/entities/urkunde/d8e57491-9153-40d2-8ed9-65dd439e0147</bibl>
-                  <bibl type="msCopy">[handschriftliche Kopie]</bibl>
-                  <bibl type="print">[Druck]</bibl>
+                  <bibl type="msCopy">-</bibl>
+                  <bibl type="print">-</bibl>
                </listBibl>
             </div>
          </div>
          <div type="decretals">
             <head>Dekretalen</head>
-            <listBibl>
-               <bibl>-</bibl>
-               <bibl/>
-            </listBibl>
+            <listBibl><bibl>-</bibl></listBibl>
          </div>
          <div type="historiography">
             <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
-            <listBibl>
-               <bibl>-</bibl>
-               <bibl/>
-            </listBibl>
+            <listBibl><bibl>-</bibl></listBibl>
          </div>
          <div type="editions">
             <head>Editionen</head>
             <listBibl>
-               <bibl>Pflugk-Harttung, Acta III, S. 266, Nr. 277</bibl>
-               <bibl>[Edition 2]</bibl>
+               <bibl>Pflugk-Harttung, Acta 3, S. 266, Nr. 277</bibl>
             </listBibl>
          </div>
          <div type="regesta">
@@ -103,18 +92,17 @@
          <div>
             <head>Diplomatischer Kommentar</head>
             <diploDesc>
-               <p>Bulle an gelben Seidenfäden. Aufschrift auf der Aversseite: <diploPart>Alex | ander papa III</diploPart>. Auf der Reversseite sind die Köpfe der Apostelfürsten Petrus und Paulus abgebildet. </p>
+               <p>Bulle an gelben Seidenfäden. Aufschrift auf der Aversseite: <diploPart>ALEX | ANDER | P(A)P(A) III</diploPart>. Auf der Reversseite:<diploPart> S(ANCTUS) PA(ULUS) S(ANCTUS) PE(TRUS)</diploPart>, samt Porträts der Apostelfürsten.</p>
             </diploDesc>
          </div>
          <div type="commentary">
             <head>Sachkommentar</head>
-            <p>[Kommentare zur Identifizierung von Personen, Institutionen und Orten, zu Vor- und Nachurkunden, Konfliktverläufen etc. Literaturnageben (bibl) sind zulässig]</p>
+            <p>Bei dem Empfänger der Littera cum serico dürfte es sich - gerade mit Blick auf den Überlieferungskontext - um <persName>Reinhard, den Propst des Augustiner-Chorherrenstifts Dietramszell,</persName> handeln, der 1180 greifbar ist (vgl. <bibl>Hartig, Die oberbayerischen Stifte, S. 148</bibl>).</p>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>
             <listBibl>
-               <bibl>[Werk 1]</bibl>
-               <bibl>[Werk 2]</bibl>
+               <bibl>-</bibl>
             </listBibl>
          </div>
          <div type="note">

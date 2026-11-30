@@ -7,7 +7,7 @@
                <resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp>
                <persName>JP</persName>
             </respStmt>
-           <respStmt><resp when="2024">Encoding:</resp><persName>[Vorname und Nachname der Überarbeiter*in/Auszeichnung]</persName></respStmt>
+           <respStmt><resp when="2024">Encoding:</resp><persName>JP, IB, CH</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -16,14 +16,15 @@
             </availability>
          </publicationStmt>
          <sourceDesc>
-            <bibl>PUU England 1, S. 439-440, Nr. 168</bibl><bibl type="jaffe">13173</bibl>
+            <bibl type="main">PUU England 1, S. 439-440, Nr. 168</bibl><bibl type="jaffe">13173</bibl>
             <diploDesc><p><authen type="formula" n="na">
-               <p>[-]</p>
+               <p>-</p>
                <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
-            </authen></p><p><issued><placeName>Laterano</placeName><date type="issued" notBefore="1179-02-28" notAfter="1179-02-28">(1179) Feb. 28</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
+            </authen></p><p><issued><placeName>Lateran</placeName><date type="issued" when="1179-02-28">(1179) Feb. 28</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
                </issued></p>
                <p><legalActor type="issuer">Alexander III.</legalActor></p>
-               <p> <legalActor type="recipient">Abt und Konvent der Benediktinerabtei  Evesham</legalActor></p> <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><legalActor type="recipient">Benediktinerabtei Evesham</legalActor></p>
+               <p> <legalActor type="recipient">(Adam), Abt der Benediktinerabtei Evesham</legalActor></p> <!-- kann enthalten: persName/orgName, ggf roleName -->
                <p><objectType n="">Papsturkunde, litterae cum serico</objectType></p>
                <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
 <!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
@@ -40,7 +41,7 @@
    <text>
       <body>
          <div type="abstract"><head>Abstract:</head>
-            <p>Alexander III. verleiht auf Bitten des Abtes und des Konvents der Abtei Evesham (D. Worcester) ein Privileg und gewährt die folgenden Rechte: <list> <item>Besitzbestätigung der Kirche von Hillingdon mit der zu ihr gehörenden Kapelle von Uxbridge (Middlesex) und ihre anderen Pertinenzen</item></list>Ferner legt er fest: <list><item>dass es niemand erlaubt sein soll, das Kloster hinsichtlich der genannten Kirche oder ihrer Besitzungen unrechtmäßig zu belästigen oder zu bedrängen</item><item>Perturbationsformel </item></list>Schlussformeln:Sanctio negativa</p>
+            <p><persName>Alexander III.</persName> verleiht der <orgName>Benediktinerabtei Evesham</orgName> (D. Worcester) unter <persName>(Adam), Abt von Evesham</persName>, ein Privileg, bestätigt die folgenden Besitzungen und gewährt die folgenden Rechte:<list> <item>Bestätigung der Kirche von <placeName>Hillingdon</placeName> mit der zu ihr gehörenden Kapelle von <placeName>Uxbridge</placeName> (Middlesex) und ihrer übrigen Pertinenzen</item></list>Ferner legt er fest: <list><item>dass niemand das Kloster hinsichtlich der genannten Kirche oder ihrer Besitzungen unrechtmäßig belästigen oder bedrängen soll</item><item>Perturbationsverbot</item></list>Schlussformel: Sanctio negativa</p>
          </div>
          <div><head>Incipit:</head><diploPart type="incipit" xml:lang="lat">Iustis petentium desideriis dignum est</diploPart></div>
          <div><head>Datatio:</head><diploPart type="datatio">Dat. Lateran. II. kal. martii.</diploPart></div>
@@ -48,9 +49,9 @@
              <head>Handschriftliche Überlieferung</head>
             <div>
             <listBibl>   
-               <bibl>Original: -</bibl>
-               <bibl>Kopie: Chartular von Evesham (14. Jh.), British Library MS Harley 3763 fol.  97</bibl>
-               <bibl>[ggf. Druck]</bibl>
+               <bibl type="original">-</bibl>
+               <bibl type="msCopy">Chartular von Evesham (1200-1399), London, British Library MS Harley 3763, fol. 97</bibl>
+               <bibl type="print">[ggf. Druck]</bibl>
             </listBibl>
          </div>
          </div>
@@ -76,9 +77,7 @@
          </div>
          <div type="regesta">
             <head>Regesten</head> <!-- Konkordanzregesten -->
-            <listBibl>
-               <bibl>JL: 13173</bibl>
-               <bibl>[Regest 2]</bibl>
+            <listBibl><bibl>[Regest 2]</bibl>
             </listBibl>
          </div>
          <div type="commentary">
@@ -94,7 +93,7 @@
          </div>
          <div type="note">
             <head>Notizen</head>
-            <p>Alexander episcopus seruus seruorum Dei. Dilectis filiis ab-bati et conuentui de Euesham salutem et apostolicam benedictionem.Iustis petentium desideriis dignum est nos facilem prebere consensum et uota, que a rationis tramite non discordant, effectu pro-sequente complere. Eapropter, dilecti in domino filii, uestris iustispostulationibus grato concurrentes assensu ecclesiam de Hildendunacum capella de Yxebria ad eandem spectante et aliis pertinentiissuis, sicut eam rationabiliter possidetis, deuotioni uestre auctori-tate apostolica confirmamus et presentis scripti patrocinio commu-nimus. Statuentes, ut nemini fas sit uos super iam dicta ecclesiauel possessionibus eins minus licite fatigare aut indebita uexationegrauare. Decernimus ergo etc. Si quis autem etc. Dat. Lateran.II kal. martii "</p>
+            <p>Nach Endkorrektur löschen:</p><p/><p>Alexander episcopus seruus seruorum Dei. Dilectis filiis ab-bati et conuentui de Euesham salutem et apostolicam benedictionem.Iustis petentium desideriis dignum est nos facilem prebere consensum et uota, que a rationis tramite non discordant, effectu pro-sequente complere. Eapropter, dilecti in domino filii, uestris iustispostulationibus grato concurrentes assensu ecclesiam de Hildendunacum capella de Yxebria ad eandem spectante et aliis pertinentiissuis, sicut eam rationabiliter possidetis, deuotioni uestre auctori-tate apostolica confirmamus et presentis scripti patrocinio commu-nimus. Statuentes, ut nemini fas sit uos super iam dicta ecclesiauel possessionibus eins minus licite fatigare aut indebita uexationegrauare. Decernimus ergo etc. Si quis autem etc. Dat. Lateran.II kal. martii "</p>
          </div>
       </body>
    </text>

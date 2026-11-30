@@ -7,7 +7,7 @@
                <resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp>
                <persName>JP</persName>
             </respStmt>
-           <respStmt><resp when="2024">Encoding:</resp><persName>[Vorname und Nachname der Überarbeiter*in/Auszeichnung]</persName></respStmt>
+           <respStmt><resp when="2024">Encoding:</resp><persName>JP, IB, CH</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -16,14 +16,14 @@
             </availability>
          </publicationStmt>
          <sourceDesc>
-            <bibl>PUU England 1, S. 421-423, Nr. 150</bibl><bibl type="jaffe">-</bibl>
+            <bibl type="main">PUU England 1, S. 421-423, Nr. 150</bibl><bibl type="jaffe">-</bibl>
             
              
-            <diploDesc><p><authen type="formula" n=""><p>[-]</p></authen>
-               <issued><placeName>Venedig, Rialto</placeName><date type="issued" notBefore="1177-07-18" notAfter="1177-07-18">(1177) Jul. 18</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
+            <diploDesc><p><authen type="formula" n="na"><p>-</p></authen>
+               <issued><placeName>Venedig, Rialto</placeName><date type="issued" when="1177-07-18">(1177) Jul. 18</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
                </issued></p>
                <p><legalActor type="issuer">Alexander III.</legalActor></p>
-               <p> <legalActor type="recipient">Kirche von Newhouse</legalActor></p> <p> <legalActor type="recipient">David, Abt der Prämonstratenserabtei Newhous</legalActor></p> <p> <legalActor type="recipient">Kanoniker der Prämonstratenserabtei Newhouse</legalActor></p>  <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><legalActor type="recipient">Prämonstratenserabtei Newhouse</legalActor></p> <p> <legalActor type="recipient">David, Abt der Prämonstratenserabtei Newhouse</legalActor></p>   <!-- kann enthalten: persName/orgName, ggf roleName -->
                <p><objectType n="">Papsturkunde, litterae cum serico</objectType></p>       <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
 <!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
             <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>--></diploDesc>
@@ -39,18 +39,18 @@
    <text>
       <body>
          <div type="abstract"><head>Abstract:</head>
-            <p>Alexander III. verleiht David, Abt der Prämonstratenserabtei Newhouse, (D. Licoln) und den Kanonikern von Newhouse ein Privileg und verleiht folgende Rechte: <list><item>Aufnahme in den apostolischen Schutz samt aller derzeitigen und zukünftigen kirchlichen und weltlichen Güter</item><item>Appellationsrecht an den apostolischen Stuhl </item></list> Ferner legt er fest: <list><item>dass es ihnen erlaubt ist, wenn eine ihrer Kirche vakant sein sollte, diese in ihrer Hand zu behalten und zwei oder drei Kanoniker einzusetzen, von denen einer dem Bischof in spirituellen Dingen Antwort schulde und einer ihnen in weltlichen Angelegenheiten</item><item>ein allgemeines Verbot, die Kanoniker, ihre Besitzungen oder deren Aufseher (<diploPart>custodes</diploPart>) zu suspendieren, mit einem Interdikt oder einer Exkommunikation zu belegen oder von ihnen oder ihren Besitzungen etwas ohne ordnungsgemäßes Gerichtsverfahren zu fordern</item><item>Perturbationsverbot</item></list>Schlussformel: Sanctio negativa.</p>
+            <p><persName>Alexander III.</persName> verleiht der <orgName>Prämonstratenserabtei Newhouse</orgName> (D. Lincoln) unter <persName>David, Abt von Newhouse</persName>, ein Privileg und gewährt die folgenden Rechte:<list><item>Aufnahme in den apostolischen Schutz samt aller derzeitigen und zukünftigen kirchlichen und weltlichen Güter</item><item>Appellationsrecht an den apostolischen Stuhl </item><item>Präsentationsrecht für die Eigenkirchen</item></list> Ferner legt er fest:<list><item>ein allgemeines Verbot, die Kanoniker, ihre Kirchen, ihre Besitzungen oder deren Wächter (<diploPart>custodes</diploPart>) zu suspendieren, mit einem Interdikt zu belegen oder von ihnen oder ihren Besitzungen etwas zu fordern, was nicht geschuldet ist oder den alten und kirchenrechtlichen Gewohnheiten widerspricht</item><item>Perturbationsverbot</item></list>Schlussformel: Sanctio negativa</p>
          </div>
         
          <div><head>Incipit:</head><diploPart type="incipit" xml:lang="lat">Sacrosancta Romana ecclesia deuotos et</diploPart></div>
-         <div><head>Datatio:</head><diploPart type="datatio">Dat. Venet. in Riuo alto XV kal. aug(usti)</diploPart></div>
+         <div><head>Datatio:</head><diploPart type="datatio">Dat. Venet. in Riuo alto XV kal. aug(usti).</diploPart></div>
          <div type="msSources">
              <head>Handschriftliche Überlieferung</head>
             <div>
             <listBibl>   
-               <bibl>Original: London, British Library, Harley Ch 43 A 22. </bibl>
-               <bibl>Kopie: - </bibl>
-               <bibl>[ggf. Druck]</bibl>
+               <bibl type="original">London, British Library, Harley Ch 43 A 22</bibl>
+               <bibl type="msCopy">-</bibl>
+               <bibl type="print">[ggf. Druck]</bibl>
             </listBibl>
          </div>
          </div>
@@ -70,7 +70,7 @@
          <div type="editions">
             <head>Editionen</head>
             <listBibl>
-               <bibl>[Edition 1]</bibl>
+               <bibl>PUU England 1, S. 421-423, Nr. 150</bibl>
                <bibl>[Edition 2]</bibl>
             </listBibl>
          </div>
@@ -97,7 +97,7 @@
          </div>
          <div type="note">
             <head>Notizen</head>
-            <p>[Anmerkungen, Notizen und Fragen der Bearbeiter*in.]</p>
+            <p>[Nach Endkorrektur löschen:</p><p/><p>A L E X A N D E R episcopus seruus seruorum dei. Dilectis filiisDauid abbati et canonicis ecclesie de Nievhvs j salutem et aposto-licam benedictionem. Sacrosancta Romana ecclesia deuotos et hu-miles filios ex assuete | pietatis officio propensius diligere consueuitet, ne prauorum hominum molestiis agitentur, | eos sue protectionismunimine tamquam pia mater est solita confouere, quatinus | ergaRomanam ecclesiam tanto deuotiores existant, quanto maiorem abea gratiam se nouerint | assecutos. Eapropter, dilecti in dominofilii, uestris iustis postulationibus clementer annujimus et locumuestrum, in quo diuinis mancipati estis obsequiis, cam°' omnibusbonis tam ecclesiasticis | quam mundanis, que inpresentiarum iusteet canonice possidetis, uel in futurum iustis modis prejstante dominopoteritis adipisci, sub beati Petri et nostra protectione suscipimuset presentis scripti pa trocinio communimus. Statuentes, ut eccle-sias uestras rationabiliter uobis collatas liceat uobis, cum uacaue-rint, in | manu uestra retinere et in eisdem duos uel tres de cano-nicis uestris collocare, quorum unus episeopo de spiritujalibus, uobisuero de temporalibus debeat respondere. Liberum etiam uobis sit,quotienscumque uos pre grauari senseritis, sedem apostolicam ap-pellare. Presentium itaque auctoritate prohibemus, ne quis archi|-episcopus, episcopus, archidiaconus uel ulla ecclesiastica superiorinferiorue persona uos uestrasque ecclesias uel possessi|ones uelearum custodes suspendere uel sub interdicto ponere uel a uobisuel possessionibus | uestris quiequam exigere, quod indebitum situel priscis et canonicis consuetudinibus contrarium, ullo j ausu pre-sumat et, si presumptum fuerit, uiribus careat et ipso iure penituseuanescat. Nulli ergo | omnino hominum liceat ecclesiam uestramtemere perturbare aut possessiones uestras contra communem fra-trum | uoluntatem sibi uendicare, auferre, ablatas retinere, minuereseu quibuslibet indebitis molestiis | fatigare seu hanc paginam nostreprotectionis et confirmationis infringere uel ei aliquatenus con-traire. | Si quis autem hoc attemptare presumpserit, indignationemdei omnipotentis et beatorum Petri et | Pauli apostolorum eius etnostram se nouerit ineursurum. Dat. Yenet. in Riuo alto X V kal.aug(usti).(B. dAnmerkungen, Notizen und Fragen der Bearbeiter*in.]</p>
          </div>
       </body>
    </text>

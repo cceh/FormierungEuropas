@@ -1,11 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
-<TEI source="formierung-europas_pontificia" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
    <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
    <teiHeader>
       <fileDesc><titleStmt><title>fe_00419</title><respStmt><resp>Datenquelle</resp><persName>JB</persName></respStmt>
-            <respStmt><resp when="2026">Encoding</resp><persName>JB</persName></respStmt>
+            <respStmt><resp when="2026">Encoding</resp><persName>JB, NW, MG</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -15,7 +12,6 @@
          </publicationStmt>
          <sourceDesc>
             <bibl>Germ. Pont. 1, S. 368, Nr. *17</bibl><bibl type="jaffe">–</bibl>
-            <bibl>[Weiteres Konkordanzregest]</bibl>
             <!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind -->
             <diploDesc>
                <p><authen type="formula" n="deperditum">
@@ -30,7 +26,7 @@
                <!-- kann enthalten: persName/orgName, ggf roleName -->
                <p><objectType n="">Urkunde eines nichtpäpstlichen Ausstellers, Legatenurkunde</objectType></p>
                <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
-               <p><objectType n="">Anweisung, persönliches Erscheinen</objectType></p><p><objectType n="">Beauftragung durch Alexander III.</objectType></p>
+               <p><objectType n="">Anweisung, persönliches Erscheinen</objectType></p><p><objectType n="">Alexander III., Beauftragung durch ...</objectType></p>
                <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
             </diploDesc>
          </sourceDesc>
@@ -48,14 +44,14 @@
       <body>
          <div type="abstract">
             <head>Abstract</head>
-            <p><legalActor><persName>Petrus de Bono, Kardinalpriester der Titelkirche Santa Susanna und apostolischer Legat</persName></legalActor>, weist <legalActor><persName>Rupert, Abt des Benediktinerklosters Tegernsee (D. Freising)</persName></legalActor>, an, vor ihm persönlich zu erscheinen.</p>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Petrus de Bono, der Kardinalpriester der Titelkirche Santa Susanna und zugleich apostolischer Legat,</persName></legalActor> weist <legalActor cert="high" type="recipient" xml:space="default"><persName>Rupert, den Abt des Benediktinerklosters Tegernsee,</persName></legalActor> an, persönlich vor ihm zu erscheinen.</p>
          </div>
 
          <div><head>Incipit</head><diploPart type="incipit" xml:lang="lat">-</diploPart></div>
          <div>
             <head>Subscriptiones</head>
             <diploPart type="subscriptio" xml:lang="lat"><list>
-                  <item>[Diplomatische Transkription der Zeugenlisten. Kardinalsunterschriften können auch in drei separaten Listen gruppiert werden.]</item>
+                  <item>-</item>
                </list></diploPart>
          </div>
          <div>
@@ -65,55 +61,45 @@
             <head>Frühester Überlieferungsträger</head>
             <div>
                <listBibl>
-                  <bibl type="original">Deperditum, erwähnt in Germ. Pont. 1, S. 368-369, Nr. 18; ##FE Nr. 00420##</bibl>
-                  <bibl type="msCopy">[handschriftliche Kopie]</bibl>
-                  <bibl type="print">[Druck]</bibl>
+                  <bibl type="original">-</bibl>
+                  <bibl type="msCopy">-</bibl>
+                  <bibl type="print">-</bibl>
                </listBibl>
             </div>
          </div>
          <div type="decretals">
             <head>Dekretalen</head>
-            <listBibl>
-               <bibl>-</bibl>
-               <bibl/>
-            </listBibl>
+            <listBibl><bibl>-</bibl></listBibl>
          </div>
          <div type="historiography">
             <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
-            <listBibl>
-               <bibl>-</bibl>
-               <bibl/>
-            </listBibl>
+            <listBibl><bibl>Plechl, Tegernseer Briefsammlung, S. 192-193, Nr. 162, hier S. 193 Z. 11-15</bibl></listBibl>
          </div>
          <div type="editions">
             <head>Editionen</head>
             <listBibl>
-               <bibl/>
-               <bibl>[Edition 2]</bibl>
+               <bibl>-</bibl>
             </listBibl>
          </div>
          <div type="regesta">
             <head>Regesten</head>
             <listBibl>
                <bibl>JL –</bibl>
-               <bibl>Germ. Pont. 1, S. 368, Nr. *17 (datiert 1179-1180)</bibl>
+               <bibl>Germ. Pont. 1, S. 368, Nr. *17 (1179-1180)</bibl>
             </listBibl>
          </div>
          <div>
             <head>Diplomatischer Kommentar</head>
-            <diploDesc>
-               <p>Bei diesem Stück handelt es sich um ein Deperditum, das aus dem Schreiben des Petrus de Bono an Rupert (Germ. Pont. 1, S. 368-369, Nr. 18; ##FE Nr. 00420##) erschlossen werden kann. </p>
-            </diploDesc>
+            <diploDesc><p>Das Deperditum lässt sich aus einem späteren Brief Petrus de Bonos an Rupert rekonstruieren, in dem er auf seine bereits früher ergangene Anweisung, persönlich vor ihm zu erscheinen, abhebt, der Rupert nicht Folge geleistet hat (vgl. <bibl>Plechl, Tegernseer Briefsammlung, S. 192-193, Nr. 162, hier S. 193 Z. 11-15</bibl>: <diploPart>Litteras nostras et karissimi fratris nostri C. Salzburg(ensis) archiepiscopi, apostolice sedis legati, discretioni tue nuper direximus mandantes, ut tua fraternitas nostro se conspectui presentaret. Quod quia non est effectui mancipatum, tanto amplius admiramur, quanto minus huiusmodi contemptus seu negligentia de tua providentia sperabatur</diploPart>). Vgl. zum späteren Brief Petrus de Bonos: <bibl>Germ. Pont. 1, S. 368-369, Nr. 18</bibl>; ##FE Nr. 00420##.</p></diploDesc>
          </div>
          <div type="commentary">
             <head>Sachkommentar</head>
-            <p>Die Legation des Petrus de Bono in der Diözese Freising gemeinsam mit Erzbischof Konrad von Salzburg ist zwischen September und Oktober 1180 belegt. Vgl. <bibl>Plechl, Studien 4, 2, S. 471-472</bibl>; ##FE Nr. 00420##.</p>
+            <p>Die Legation des Petrus de Bono in der Diözese Freising gemeinsam mit <persName>Konrad, dem Erzbischof von Salzburg,</persName> ist zwischen September und Oktober 1180 belegt (vgl. <bibl>Plechl, Studien 4, 2, S. 471-472</bibl>; ##FE Nr. 00420##).</p>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>
             <listBibl>
-               <bibl>[Werk 1]</bibl>
-               <bibl>[Werk 2]</bibl>
+               <bibl>-</bibl>
             </listBibl>
          </div>
          <div type="note">

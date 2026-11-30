@@ -32,7 +32,7 @@
                <p><legalActor type="issuer">Alexander III.</legalActor></p>
                <p><legalActor type="recipient">Benediktinerkloster St. Veit</legalActor></p>
                <!-- kann enthalten: persName/orgName, ggf roleName -->
-               <p><objectType n="">Papsturkunde,</objectType></p>
+               <p><objectType n="">Papsturkunde, feierliches Privileg</objectType></p>
                <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
                <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
                <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
@@ -52,10 +52,10 @@
       <body>
          <div type="abstract">
             <head>Abstract</head>
-            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName></legalActor> gewährt auf Bitten des Abts des Konvents dem <legalActor cert="high" type="beneficiary" xml:space="default"><orgName>Benediktinerkloster St. Veit</orgName></legalActor> (D. ) folgende Rechte:<list>
-                  <item>die Aufnahme in den apostolischen Schutz.</item><item>die Bestätigung der Einrichtung der religiosen Gemeinschaft nach der Regel des hl. Benedikt.</item><item/>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName></legalActor> gewährt auf Bitten des Abts dem <legalActor cert="high" type="beneficiary" xml:space="default"><orgName>Benediktinerkloster St. Veit</orgName></legalActor> (ED. Salzburg) folgende Rechte:<list>
+                  <item>die Aufnahme in den apostolischen Schutz.</item><item>die Bestätigung der Einrichtung der religiosen Gemeinschaft nach der Regel des hl. Benedikt.</item><item>die Bestätigung aller Besitzungen und Güter, die das Kloster in der Gegenwart rechtmäßig besitzt beziehungsweise in der Zukunft rechtmäßig erwerben wird, darunter einige namentlich genannte Besitzungen sowie insbesondere die Kirchen, die <persName>Eberhard I., der Erzbischof von Salzburg,</persName> und <persName>Konrad (I.?), der Erzbischof von Salzburg,</persName> dem Kloster übereignet haben.</item><item>die Bestätigung der Einrichtung und der Verlegung des Klosters an einen geeigneteren Ort.</item><item>das Recht, freie und ungebundene Personen (<diploPart>liberas et absolutas personas</diploPart>) aufzunehmen, sofern niemand Widerspruch einlegt.</item><item>das freie Begräbnisrecht.</item>
                </list></p>
-            <p>Ferner legt er fest:<list><item>das Perturbationsverbot.</item></list></p>
+            <p>Ferner legt er fest:<list><item>dass es dem Kloster freisteht, Weihegaben und Oblationen gottesfürchtiger Menschen anzunehmen.</item><item>das Perturbationsverbot.</item></list></p>
             <p>Schlussformeln: Sanctio negativa und positiva.</p>
          </div>
 
@@ -63,18 +63,18 @@
          <div>
             <head>Subscriptiones</head>
             <diploPart type="subscriptio" xml:lang="lat"><list>
-                  <item>-</item>
+                  <item>(R.) Ego Alexander catholice ecclesie episcopus subscripsi. (BV.)</item><item>Ego <persName>Manfredus Prenestinus episcopus</persName> subscripsi.</item><item>Ego <persName>Iohannes presbyter cardinalis tituli sancte Anastasie</persName> subscripsi.</item><item>Ego <persName>Boso presbyter cardinalis sancte Pudentiane tituli Pastoris</persName> subscripsi.</item><item>Ego <persName>Cinthyus diaconus cardinalis sancti Adriani</persName> subscripsi.</item><item>Ego <persName>Hugo diaconus cardinalis sancti Eustachii iuxta templum Agrippe</persName> subscripsi.</item><item>Ego <persName>Hugo diaconus cardinalis sancti Angeli</persName> subscripsi.</item><item>Ego <persName>Raynerius diaconus cardinalis sancti Georgii ad Velum aureum</persName> subscripsi.</item>
                </list></diploPart>
          </div>
          <div>
             <head>Datatio</head>
-            <diploPart type="datatio">Datum Veneciis in rivo alto per manum Gerhardi sancte Romane Ecclesie Subdiaconi et Notarii VII. Idus Aprilis, Indiccione X. Incarnacionis Dominice anno MCLXXVIII. Pontificatus vero Domini Alexandri Pape III. anno octavo decimo.</diploPart></div>
+            <diploPart type="datatio">Datum Venetiis in Rivo alto per manum <legalActor cert="high" type="notary" xml:space="default"><persName>Gerardi sancte Romane ecclesie subdiaconi et notarii</persName></legalActor> VII idus aprilis, indictione X, incarna</diploPart><diploPart type="datatio">tionis dominice anno MCLXXVIII, pontificatus vero domni Alexandri pape III anno octavo decimo.</diploPart></div>
          <div type="msSources">
             <head>Frühester Überlieferungsträger</head>
             <div>
                <listBibl>
-                  <bibl type="original">-</bibl>
-                  <bibl type="msCopy">[handschriftliche Kopie]</bibl>
+                  <bibl type="original">Leipzig, Universitätsbibliothek, ##??##</bibl>
+                  <bibl type="msCopy">-</bibl>
                   <bibl type="print">-</bibl>
                </listBibl>
             </div>
@@ -93,36 +93,35 @@
          </div>
          <div type="editions">
             <head>Editionen</head><listBibl>
-               <bibl>Monumenta Boica 5, S. 239-241, Nr. 4</bibl>
+               <bibl/><bibl>UB St. Veit, S. 7-9, Nr. 7</bibl><bibl>Monumenta Boica 5, S. 239-241, Nr. 4</bibl>
             </listBibl>
          </div>
          <div type="regesta">
             <head>Regesten</head>
             <listBibl>
                <bibl>JL 12800</bibl>
-               <bibl>Germ. Pont. 1, S. 87-88, Nr. 1</bibl>
+               <bibl>Germ. Pont. 1, S. 87-88, Nr. 1</bibl><bibl>UB St. Veit, S. 7-9, Nr. 7</bibl><bibl>UB Steiermark 3, S. 9, Nr. 7</bibl>
             </listBibl>
          </div>
          <div>
             <head>Diplomatischer Kommentar</head>
             <diploDesc>
-               <p>[Angaben zu inneren und äußeren Merkmalen (Siegel, graphische Zeichen), Datierung und Echtheit. Literaturangaben (bibl) und Quellenzitate (diploPart) sind zulässig.]</p>
+               <p>-</p>
             </diploDesc>
          </div>
          <div type="commentary">
             <head>Sachkommentar</head>
-            <p>[Kommentare zur Identifizierung von Personen, Institutionen und Orten, zu Vor- und Nachurkunden, Konfliktverläufen etc. Literaturnageben (bibl) sind zulässig]</p>
+            <p>Der Abt des Benediktinerkloster St. Veit wird nicht namentlich genannt. Möglicherweise handelt es sich um <persName>Heinrich I., den Abt des Benediktinerklosters St. Veit,</persName> dessen Abbatiat 1171 und dessen Tod 1190 belegt sind (vgl. <bibl>Hartig, Die oberbayerischen Stifte 1, S. 67</bibl>).</p><p>Dass es sich bei dem genannten Salzburger Erzbischof Konrad um Konrad I. gehandelt haben dürfte, legt seine Nennung als <diploPart>Conradus senior</diploPart> nahe.</p><p>Durch Eberhard I. erfolgten mehrere Zuwendungen an das Kloster (vgl. <bibl>Monumenta Boica 5, S. 235-236, Nr. 1, und S. 236-237, Nr. 2</bibl>)</p><p>Die hier von Alexander III. bestätigte Verlegung des Klosters erfolgte bereits 1171 mit Genehmigung der Stifterfamilie, da am ursprünglichen Standort Wasser und somit Mühlen fehlten. Das Kloster wurde auf dem Veitsberg über der Rott neu errichtet (vgl. <bibl>Hartig, Die oberbayerischen Stifte 1, S. 64</bibl>).</p>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>
             <listBibl>
-               <bibl>[Werk 1]</bibl>
-               <bibl>[Werk 2]</bibl>
+               <bibl>Hartig, Die oberbayerischen Stifte 1, S. 64-68</bibl>
             </listBibl>
          </div>
          <div type="note">
             <head>Notizen</head>
-            <p>[Projektinterne Kommentare zu Bearbeitungsstand, offenen Fragen, Hinweisen etc.]</p>
+            <p>[Aufteilen von Verlegung + Stiftung durch EB überdenken / Signatur klären]</p>
          </div>
          <!--  Bei den Dateien aus RI stehen hier der Inhalt aus der Tabellenspalte "footnote", Annotationen sind als <note> aufgenommen.-->
       </body>

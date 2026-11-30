@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
+   <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>fe_00282</title><respStmt>
+               <resp>Datenquelle</resp>
+               <persName>NW</persName>
+            </respStmt>
+            <respStmt>
+               <resp when="2026">Encoding</resp>
+               <persName>NW</persName>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Die Formierung Europas</publisher>
+            <availability>
+               <licence>Lizenz</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl>Germ. Pont. 1, S. 97, Nr. 1</bibl><bibl type="jaffe">11876</bibl>
+            <!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind -->
+            <diploDesc>
+               <p><authen type="formula" n="na">
+                     <p>-</p>
+                     <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
+                  </authen></p>
+               <issued><placeName>Tusculanum</placeName><date type="issued" when="1171-01-31">1171 Jan. 31</date>
+                  <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
+               </issued>
+               <p><legalActor type="issuer">Alexander III.</legalActor></p>
+               <p><legalActor type="recipient">Augustiner-Chorherrenstift Vorau</legalActor></p><p><legalActor type="recipient">Lupold, Propst des Augustiner-Chorherrenstifts Vorau</legalActor></p>
+               <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><objectType n="">Papsturkunde, feierliches Privileg</objectType></p>
+               <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
+               <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
+               <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
+            </diploDesc>
+         </sourceDesc>
+      </fileDesc>
+      
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+         <langUsage>
+            <language ident="ger">German</language>
+            <language ident="lat">Latin</language>
+            <language ident="en-GB">English</language>
+         </langUsage>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="abstract">
+            <head>Abstract</head>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName></legalActor> gewährt auf Bitten des <legalActor cert="high" type="recipient" xml:space="default"><persName>Propsts Lupold</persName></legalActor> dem <legalActor cert="high" type="beneficiary" xml:space="default"><orgName>Augustiner-Chorherrenstift Vorau</orgName></legalActor> (ED. Salzburg) folgende Rechte:<list>
+                  <item>die Aufnahme in den apostolischen Schutz.</item><item>die Bestätigung der Einrichtung der religiösen Gemeinschaft nach der Regel des hl. Augustinus.</item><item>die Bestätigung aller Besitzungen und Güter, die das Stift in der Gegenwart rechtmäßig besitzt beziehungsweise in der Zukunft rechtmäßig erwerben wird, darunter einige namentlich genannte Besitzungen und unter Nennung der jeweiligen Stifter.</item><item>das freie Begräbnisrecht.</item><item>die freie Wahl des Propsts gemäß der Regel des hl. Augustinus.</item>
+               </list></p>
+            <p>Ferner legt er fest:<list><item>dass Altar- und Kirchweihen, Ordinationen der Geistlichen und das heilige Öl vom Diözesanbischof zu empfangen sind, sofern dieser in der Gnade des apostolischen Stuhls steht. Andernfalls steht es den Chorherren frei, einen ihnen genehmen Bischof um die Spende der Sakramente zu ersuchen.</item><item>das Verbot, nach Ablegung der Profess ohne die Erlaubnis des Priors das Stift zu verlassen, und untersagt ohne die schriftliche Erlaubnis des Konvents die Aufnahme des Ausscheidenden durch Dritte.</item><item>das Perturbationsverbot.</item></list></p>
+            <p>Schlussformeln: Sanctio negativa und positiva.</p>
+         </div>
+
+         <div><head>Incipit</head><diploPart type="incipit" xml:lang="lat">Officii nostri nos admonet et</diploPart></div>
+         <div>
+            <head>Subscriptiones</head>
+            <diploPart type="subscriptio" xml:lang="lat"><list>
+                  <item>(R.) Ego Alexander catholice ecclesie episcopus subscripsi. (BV.)</item><item>Ego <persName>Bernhardus Portuensis et sancte Ruffine episcopus</persName> subscripsi.</item><item>Ego <persName>Conradus Moguntinus archiepiscopus et Sabinensis episcopus</persName> subscripsi.</item><item>Ego <persName>Otto Tusculanus episcopus</persName> subscripsi.</item><item>Ego <persName>Ioannes presbiter cardinalis sanctorum Ioannis et Pauli tituli Pammachii</persName> subscripsi.</item><item>Ego <persName>Ildebrandus basilice duodecim apostolorum presbyter cardinalis</persName> subscripsi.</item><item>Ego <persName>Albertus presbyter cardinalis tituli sancti Laurentii in Lucina</persName> subscripsi.</item><item>Ego <persName>Guilihelmus presbyter cardinalis tituli sancti Petri ad Vincula</persName> subscripsi.###</item><item>Ego <persName>Boso presbyter cardinalis sancte Pudentiane tituli Pastoris</persName> subscripsi.</item><item>Ego <persName>Petrus presbyter cardinalis tituli sancti Laurentii in Damaso</persName> subscripsi.</item><item>Ego <persName>Iacinctus diaconus cardinalis sancte Marie in Cosmydin</persName> susbscripsi.</item><item>Ego <persName>Cynthius diaconus cardinalis sancti Adriani</persName> subscripsi.</item><item>Ego <persName>Manfredus diaconus cardinalis sancti Georgii ad Velum aureum</persName> subscripsi.</item><item>Ego <persName>Hugo diaconus cardinalis sancti Heustachii iuxta templum Agrippe</persName> subscripsi.</item>
+               </list></diploPart>
+         </div>
+         <div><head>Datatio</head><diploPart type="datatio">Data Tusculani per manum <legalActor cert="high" type="notary" xml:space="default"><persName>Gratiani sancte Romane ecclesie subdiaconi et notarii</persName></legalActor>, secundo kalendas Februarii, indictione quarta, incarnationis dominice anno MCLXX (!), pontificatus vero domini Alexandri pape tertii anno duodecimo.</diploPart></div>
+         <div type="msSources">
+            <head>Frühester Überlieferungsträger</head>
+            <div>
+               <listBibl>
+                  <bibl type="original">-</bibl>
+                  <bibl type="msCopy">Vorau, Stiftsarchiv Vorau, Kopialbuch I, fol. 5r-7r und fol. 36r-38v (17. Jhd.)</bibl>
+                  <bibl type="print">-</bibl>
+               </listBibl>
+            </div>
+         </div>
+         <div type="decretals">
+            <head>Dekretalen</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="historiography">
+            <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="editions">
+            <head>Editionen</head>
+            <listBibl>
+               <bibl>UB Steiermark 1, S. 498-501, Nr. 539</bibl><bibl>Caesar, Annales Ducatus Styriae 1, S. 764-766, Nr. 39</bibl>
+            </listBibl>
+         </div>
+         <div type="regesta">
+            <head>Regesten</head>
+            <listBibl>
+               <bibl>JL 11876</bibl>
+               <bibl>Germ. Pont. 1, S. 97, Nr. 1</bibl><bibl/><bibl>Muchar, Geschichte des Herzogthums Steiermark 4, S. 476-477 (1170 Jan. 31)</bibl>
+            </listBibl>
+         </div>
+         <div>
+            <head>Diplomatischer Kommentar</head>
+            <diploDesc>
+               <p>Die kopiale Überlieferung gibt die Datierung mit dem Jahr 1170, 4. Indiktion, 31. Januar, zwölftes Pontifikatsjahr Alexanders III. an. Gemeinhin ist die Jahreszahl stillschweigend auf das Jahr 1171 korrigiert worden (vgl. <bibl>Germ. Pont. 1, S. 97, Nr. 1</bibl>; <bibl>JL 11876</bibl>). Aufgrund des in der päpstlichen Kanzlei verwendeten Annunziationsstil, bei dem der Jahresbeginn auf den 25. März datiert wird, muss die Jahresangabe um einen Zähler auf das Jahr 1171 erhöht werden. Auf diese Weise wird eine in sich stimmige Datierung erreicht.</p>
+            </diploDesc>
+         </div>
+         <div type="commentary">
+            <head>Sachkommentar</head>
+            <p>-</p>
+         </div>
+         <div type="bibliography">
+            <head>Bibliographie</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="note">
+            <head>Notizen</head>
+            <p>[Neuedition per Fernleihe bestellt, laut monasterium aber nichtssagend]</p>
+         </div>
+         <!--  Bei den Dateien aus RI stehen hier der Inhalt aus der Tabellenspalte "footnote", Annotationen sind als <note> aufgenommen.-->
+      </body>
+   </text>
+</TEI>

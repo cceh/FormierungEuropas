@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
+   <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>fe_00280</title><respStmt>
+               <resp>Datenquelle</resp>
+               <persName>NW</persName>
+            </respStmt>
+            <respStmt>
+               <resp when="2026">Encoding</resp>
+               <persName>NW</persName>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Die Formierung Europas</publisher>
+            <availability>
+               <licence>Lizenz</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl>Germ. Pont. 1, S. 92-93, Nr. 12</bibl><bibl type="jaffe">11879</bibl>
+            <!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind -->
+            <diploDesc>
+               <p><authen type="formula" n="na">
+                     <p>-</p>
+                     <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
+                  </authen></p>
+               <issued><placeName>Tusculanum</placeName><date type="issued" when="1171-02-10">(1171) Feb. 10</date>
+                  <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
+               </issued>
+               <p><legalActor type="issuer">Alexander III.</legalActor></p>
+               <p><legalActor type="recipient">Liutold, Abt des Benediktinerklosters Admont</legalActor></p>
+               <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><objectType n="">Papsturkunde, Litterae cum serico</objectType></p>
+               <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
+               <p><objectType n="">Juristisches, neues Recht</objectType></p>
+               <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
+            </diploDesc>
+         </sourceDesc>
+      </fileDesc>
+      
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+         <langUsage>
+            <language ident="ger">German</language>
+            <language ident="lat">Latin</language>
+            <language ident="en-GB">English</language>
+         </langUsage>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="abstract">
+            <head>Abstract</head>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName> </legalActor>legt fest, dass die Wahl der Äbtissinnen in den Benediktinerinnenklöstern, die <legalActor cert="high" type="recipient" xml:space="default"><persName>Liutold, dem Abt des Benediktinerklosters Admont,</persName></legalActor> unterstehen, nur mit Rat und Zustimmung des Abts und der Brüder des <orgName>Benediktinerklosters Admont </orgName>(D. Salzburg) erfolgen darf und die Neugewählten zunächst dem Abt präsentiert werden müssen. Er konkretisiert ferner:<list><item>dass die Neugewählten nach ihrer Billigung durch den Abt schließlich dem Bischof, in dessen Diözese das Kloster liegt, präsentiert werden müssen, der sie daraufhin in ihrem Amt bestätigt oder nicht.</item><item>dass kein Bischof eine Äbtissin in ihrem Amt bestätigen darf, deren Wahl nicht mit Rat und Zustimmung des Abts und der Brüder erfolgt ist und die nicht zunächst dem Abt präsentiert worden ist.</item><item>dass die Gewählten und Bestätigten dem Abt von Admont Gehorsam und Unterordnung versprechen sollen, sodass er nicht gezwungen werden kann, die Leitung und Verwaltung eines anderen Klosters zu übernehmen, sofern er nicht gänzlich über Gewalt verfügt, das Kloster nach den Statuten der Benediktiner zu leiten.</item></list> </p>
+         </div>
+
+         <div>
+            <head>Incipit</head>
+            <diploPart type="incipit" xml:lang="lat">Admonet nos et hortatur suscepti</diploPart></div>
+         <div>
+            <head>Subscriptiones</head>
+            <diploPart type="subscriptio" xml:lang="lat"><list>
+                  <item>-</item>
+               </list></diploPart>
+         </div>
+         <div><head>Datatio</head><diploPart type="datatio">Dat. Tusculan(i), IIII id. Februarii</diploPart></div>
+         <div type="msSources">
+            <head>Frühester Überlieferungsträger</head>
+            <div>
+               <listBibl>
+                  <bibl type="original">Admont, Stiftsarchiv Admont, AT-StiAAdm Urkunden A-6; digital verfügbar unter: https://www.monasterium.net/mom/AT-StiAAdm/Urkunden/A-6/charter</bibl>
+                  <bibl type="msCopy">-</bibl>
+                  <bibl type="print">-</bibl>
+               </listBibl>
+            </div>
+         </div>
+         <div type="decretals">
+            <head>Dekretalen</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="historiography">
+            <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="editions">
+            <head>Editionen</head><listBibl>
+               <bibl>Monumenta historica ducatus Carinthiae 3, S. 432-433, Nr. 1150</bibl><bibl>UB Steiermark 1, S. 505-506, Nr. 514</bibl>
+            </listBibl>
+         </div>
+         <div type="regesta">
+            <head>Regesten</head>
+            <listBibl>
+               <bibl>JL 11879</bibl>
+               <bibl>Germ. Pont. 1, S. 92-93, Nr. 12</bibl><bibl>Muchar, Geschichte des Herzogthums Steiermark 4, S. 480-481 (1171 Feb. 8)</bibl>
+            </listBibl>
+         </div>
+         <div>
+            <head>Diplomatischer Kommentar</head>
+            <diploDesc>
+               <p>Bulle an roten und gelben Seidenfäden; Avers-Seite: <diploPart>ALEX | ANDER | P(A)P(A) III</diploPart>; Revers-Seite: <diploPart>S(ANCTUS) PA(ULUS) S(ANCTUS) PE(TRUS)</diploPart>, samt Porträts der Apostelfürsten.</p>
+            </diploDesc>
+         </div>
+         <div type="commentary">
+            <head>Sachkommentar</head>
+            <p>Dem Kloster Admont unterstanden unter anderem das <orgName>Benediktinerinnenkloster St. Georgen am Längssee</orgName> (ED. Salzburg), das <orgName>Benediktinerinnenkloster Neuburg (an der Donau)</orgName> (D. Augsburg) und das <orgName>Benediktinerinnenkloster Bergen</orgName> (D. Eichstätt) (vgl. <bibl>Germ. Pont. 1, S. 93, Nr. 13</bibl>; ##FE Nr. 281##).</p>
+         </div>
+         <div type="bibliography">
+            <head>Bibliographie</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="note">
+            <head>Notizen</head>
+            <p>[Projektinterne Kommentare zu Bearbeitungsstand, offenen Fragen, Hinweisen etc.]</p>
+         </div>
+         <!--  Bei den Dateien aus RI stehen hier der Inhalt aus der Tabellenspalte "footnote", Annotationen sind als <note> aufgenommen.-->
+      </body>
+   </text>
+</TEI>

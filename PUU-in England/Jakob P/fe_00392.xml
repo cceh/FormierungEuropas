@@ -7,7 +7,7 @@
                <resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp>
                <persName>JP</persName>
             </respStmt>
-           <respStmt><resp when="2024">Encoding:</resp><persName>[Vorname und Nachname der Überarbeiter*in/Auszeichnung]</persName></respStmt>
+           <respStmt><resp when="2024">Encoding:</resp><persName>JP, IB, CH</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -16,13 +16,13 @@
             </availability>
          </publicationStmt>
          <sourceDesc>
-            <bibl>PUU England 1, S. 419, Nr. 147</bibl><bibl type="jaffe">-</bibl>
+            <bibl type="main">PUU England 1, S. 419, Nr. 147</bibl><bibl type="jaffe">-</bibl>
             <diploDesc><p>
-               <authen type="formula" n=""><p>[-]</p><!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel --></authen>
-               <issued><placeName>Venezia, Rialto</placeName><date type="issued" notBefore="1177-06-16" notAfter="1177-06-16">(1177) Jun. 16</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
+               <authen type="formula" n="na"><p>-</p><!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel --></authen>
+               <issued><placeName>Venedig, Rialto</placeName><date type="issued" notBefore="1177-06-16" notAfter="1177-06-16">(1177) Jun. 16</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
                </issued></p>
                <p><legalActor type="issuer">Alexander III.</legalActor></p>
-               <p><legalActor type="recipient">Augustinerabtei Haughmond</legalActor></p> <p> <legalActor type="recipient">Abt der Abtei Haughmond</legalActor></p>  <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><legalActor type="recipient">Augustinerabtei Haughmond</legalActor></p> <p> <legalActor type="recipient">Abt der Augustinerabtei Haughmond</legalActor></p>  <!-- kann enthalten: persName/orgName, ggf roleName -->
                <p><objectType n="">Papsturkunde, litterae cum serico</objectType></p>
                   <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
 <!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
@@ -39,18 +39,18 @@
    <text>
       <body>
          <div type="abstract"><head>Abstract:</head>
-            <p>Alexander III. verleiht dem Abt und den Kanonikern von Haughmond (D. Coventry-Lichfield) ein Privileg und gewährt folgende Rechte und bestätigt folgende Besitzungen:<list><item>Besitzbestätigung der Kirche von Lega mit ihren Pertinenzen</item> <item>Perturbationsverbot</item></list>Schlussformel: Sanctio negativa </p>
+            <p><persName>Alexander III.</persName> verleiht dem <persName>Abt der Augustinerabtei Haughmond</persName> (D. Coventry-Lichfield) und deren <orgName>Kanonikern von Haughmond</orgName> ein Privileg, bestätigt die folgenden Besitzungen und gewährt die folgenden Rechte:<list><item>Bestätigung der Kirche von <placeName>Leebotwood</placeName> mit ihren Pertinenzen</item> <item>Perturbationsverbot</item></list>Schlussformel: Sanctio negativa </p>
          </div>
         
          <div><head>Incipit:</head><diploPart type="incipit" xml:lang="lat">Religiosis uiris propensius adesse tenemur</diploPart></div>
-         <div><head>Datatio:</head><diploPart type="datatio">Dat. Venetie in Riuo alto XVI kal. iulii. </diploPart></div>
+         <div><head>Datatio:</head><diploPart type="datatio">Dat. Venetie in Riuo alto XVI kal. iulii.</diploPart></div>
          <div type="msSources">
              <head>Handschriftliche Überlieferung</head>
             <div>
             <listBibl>   
-               <bibl>Original: -</bibl>
-               <bibl>Kopie: Abschrift des 18. Jahrhunderts eines Chartulars von Haughmond (15. Jh.)  (fol. 132v), London, British Library Add MS 33354, fol. 55v</bibl>
-               <bibl>[ggf. Druck]</bibl>
+               <bibl type="original">-</bibl>
+               <bibl type="msCopy">Abschrift (18. Jahrhundert) eines Chartulars von Haughmond aus dem 15. Jahrhundert (fol. 132v), London, British Library Add MS 33354, fol. 55v</bibl>
+               <bibl type="print">[ggf. Druck]</bibl>
             </listBibl>
          </div>
          </div>
@@ -70,15 +70,13 @@
          <div type="editions">
             <head>Editionen</head>
             <listBibl>
-               <bibl>[Edition 1]</bibl>
+               <bibl>PUU England 1, S. 419, Nr. 147</bibl>
                <bibl>[Edition 2]</bibl>
             </listBibl>
          </div>
          <div type="regesta">
             <head>Regesten</head> <!-- Konkordanzregesten -->
-            <listBibl>
-               <bibl/>
-               <bibl>Chart. Haughmond, S. 142, Nr. 682</bibl>
+            <listBibl><bibl>Chart. Haughmond, S. 142, Nr. 682</bibl>
             </listBibl>
          </div>
           <div>
@@ -87,7 +85,7 @@
                <p/> </diploDesc> </div>
          <div type="commentary">
             <head>Sachkommentar</head>
-            <p>[Kommentar]</p>
+            <p>Als Abt käme <persName>Wilhelm</persName> oder <persName>Richard</persName> infrage (vgl. <bibl>Chart. Haughmond, S. 16</bibl>).</p>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>
@@ -98,7 +96,7 @@
          </div>
          <div type="note">
             <head>Notizen</head>
-            <p>Alexander episcopus seruus seruorum Dei. Dilectis iiliis abbatiet canonicis ecclesie de Haghmon(e) salutem et apostolicam bene-dictionem. Religiosis uiris propensius adesse tenemur et eorumpiis desideriis tanto benignius condescendere, quanto deuotius crea-tori nostro satagunt obsequium exhibere. Inde est quod uestrisiustis postulationibus annuentes ecclesiam de Lega cum pertinentiissuis in ea libertate et integritate, in qua ipsam canonice possidetis,uobis et ecclesie uestre auetoritate apostolica confirmamus et pre-sentis scripti patrocinio communimus. Statuentes, ut nulli omninoetc. Si quis autem etc. Dat. Yenetie in Riuo alto X V I kal. iulii.</p>
+            <p>Nach Endkorrektur löschen:</p><p>lexander episcopus seruus seruorum Dei. Dilectis iiliis abbatiet canonicis ecclesie de Haghmon(e) salutem et apostolicam bene-dictionem. Religiosis uiris propensius adesse tenemur et eorumpiis desideriis tanto benignius condescendere, quanto deuotius crea-tori nostro satagunt obsequium exhibere. Inde est quod uestrisiustis postulationibus annuentes ecclesiam de Lega cum pertinentiissuis in ea libertate et integritate, in qua ipsam canonice possidetis,uobis et ecclesie uestre auetoritate apostolica confirmamus et pre-sentis scripti patrocinio communimus. Statuentes, ut nulli omninoetc. Si quis autem etc. Dat. Yenetie in Riuo alto X V I kal. iulii.</p>
          </div>
       </body>
    </text>

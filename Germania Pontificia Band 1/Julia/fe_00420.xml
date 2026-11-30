@@ -1,11 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
-<TEI source="formierung-europas_pontificia" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
    <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
    <teiHeader>
       <fileDesc><titleStmt><title>fe_00420</title><respStmt><resp>Datenquelle</resp><persName>JB</persName></respStmt>
-            <respStmt><resp when="2026">Encoding</resp><persName>JB</persName></respStmt>
+            <respStmt><resp when="2026">Encoding</resp><persName>JB, NW</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -15,14 +12,13 @@
          </publicationStmt>
          <sourceDesc>
             <bibl>Germ. Pont. 1, S. 368-369, Nr. 18</bibl><bibl type="jaffe">–</bibl>
-            <bibl>[Weiteres Konkordanzregest]</bibl>
             <!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind -->
             <diploDesc>
                <p><authen type="formula" n="na">
                      <p>-</p>
                      <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
                   </authen></p>
-               <issued><placeName>–</placeName><date type="issued" notBefore="1179-01-01" notAfter="1180-12-31">(1180 Sep.-Okt.)</date>
+               <issued><placeName>–</placeName><date type="issued" notBefore="1180-09-01" notAfter="1180-10-31">(1180 Sep.-Okt.)</date>
                   <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
                </issued>
                <p><legalActor type="issuer">Petrus de Bono, Kardinalpriester von Santa Susanna</legalActor></p>
@@ -30,7 +26,7 @@
                <!-- kann enthalten: persName/orgName, ggf roleName -->
                <p><objectType n="">Urkunde eines nichtpäpstlichen Ausstellers, Legatenurkunde</objectType></p>
                <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
-               <p><objectType n="">Anweisung, persönliches Erscheinen</objectType></p><p><objectType n="">Beauftragung durch Alexander III.</objectType></p>
+               <p><objectType n="">Anweisung, persönliches Erscheinen</objectType></p><p><objectType n="">Alexander III., Beauftragung durch ...</objectType></p>
                <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
             </diploDesc>
          </sourceDesc>
@@ -48,7 +44,7 @@
       <body>
          <div type="abstract">
             <head>Abstract</head>
-            <p><legalActor><persName>Petrus de Bono, Kardinalpriester der Titelkirche Santa Susanna und apostolischer Legat</persName></legalActor>, teilt <legalActor><persName>Rupert, Abt des Benediktinerklosters Tegernsee</persName></legalActor> (D. Freising), mit, dass er und <persName>Konrad, Erzbischof von Salzburg und apostolischer Legat</persName>, kürzlich Schreiben mit einer persönlichen Vorladung an ihn gerichtet haben. Er drückt sein Erstaunen darüber aus, dass diese Anweisung missachtet wurde, und verzichtet nur aufgrund der Fürsprache durch <persName>Isengrim, Abt des Benediktinerklosters Ebersberg</persName> (D. Freising), darauf, Maßnahmen gegen Rupert zu ergreifen. Durch Abt Isengrim lässt er Rupert ein neues Schreiben zukommen und bittet ihn, unverzüglich persönlich zu erscheinen. </p>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Petrus de Bono, der Kardinalpriester der Titelkirche Santa Susanna und apostolischer Legat,</persName></legalActor> teilt <legalActor cert="high" type="recipient" xml:space="default"><persName>Rupert, dem Abt des Benediktinerklosters Tegernsee,</persName></legalActor> mit, dass er und <persName>Konrad, der Erzbischof von Salzburg und apostolischer Legat,</persName> kürzlich Schreiben mit einer persönlichen Vorladung an ihn gerichtet haben. Er drückt sein Erstaunen darüber aus, dass die Anweisung bisher missachtet worden ist, und verzichtet nur aufgrund der Fürsprache durch <persName>Isengrim, den Abt des Benediktinerklosters Ebersberg,</persName> darauf, Maßnahmen gegen Rupert zu ergreifen. Durch Abt Isengrim lässt er Rupert ein neues Schreiben zukommen und bittet ihn, unverzüglich persönlich zu erscheinen.</p>
          </div>
 
          <div>
@@ -57,7 +53,7 @@
          <div>
             <head>Subscriptiones</head>
             <diploPart type="subscriptio" xml:lang="lat"><list>
-                  <item>[Diplomatische Transkription der Zeugenlisten. Kardinalsunterschriften können auch in drei separaten Listen gruppiert werden.]</item>
+                  <item>-</item>
                </list></diploPart>
          </div>
          <div>
@@ -69,53 +65,46 @@
                <listBibl>
                   <bibl type="original">-</bibl>
                   <bibl type="msCopy">München, Bayerische Staatsbibliothek, Clm 19411, fol. 105r-v (p. 211-212); digital verfügbar unter: https://daten.digitale-sammlungen.de/bsb00008249/images/index.html?id=00008249&amp;groesser=&amp;fip=193.174.98.30&amp;no=&amp;seite=216</bibl>
-                  <bibl type="print">[Druck]</bibl>
+                  <bibl type="print">-</bibl>
                </listBibl>
             </div>
          </div>
          <div type="decretals">
             <head>Dekretalen</head>
-            <listBibl>
-               <bibl>-</bibl>
-               <bibl/>
-            </listBibl>
+            <listBibl><bibl>-</bibl></listBibl>
          </div>
          <div type="historiography">
             <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
-            <listBibl>
-               <bibl>-</bibl>
-               <bibl/>
-            </listBibl>
+            <listBibl><bibl>-</bibl></listBibl>
          </div>
          <div type="editions">
             <head>Editionen</head>
             <listBibl>
                <bibl>Plechl, Tegernseer Briefsammlung, S. 192-193, Nr. 162</bibl>
-               <bibl>Pez, Thesaurus anecdotorum VI, 2, S. 17, Nr. 23</bibl>
+               <bibl>Pez, Thesaurus anecdotorum 6, 2, S. 17, Nr. 23</bibl>
             </listBibl>
          </div>
          <div type="regesta">
             <head>Regesten</head>
             <listBibl>
                <bibl>JL –</bibl>
-               <bibl>Germ. Pont. 1, S. 368-369, Nr. 18 (datiert 1179-1180)</bibl><bibl>Plechl, Studien 4, 2, S. 471, Nr. 198</bibl>
+               <bibl>Germ. Pont. 1, S. 368-369, Nr. 18 (1179-1180)</bibl><bibl>Plechl, Studien 4, 2, S. 471, Nr. 198</bibl>
             </listBibl>
          </div>
          <div>
-            <head>Diplomatischer Kommentar</head>
+            <head>Diplomatischer KommentarNW</head>
             <diploDesc>
-               <p>Die Datierung dieses Schreibens lässt sich durch die Legationsreise des Petrus de Bono in Deutschland erschließen. Zusammen mit Erzbischof Konrad von Salzburg hielt sich Petrus nur zwischen September und Oktober 1180 in der Diözese Freising auf. Vgl. hierzu <bibl>Plechl, Studien 4, 2, S. 471-472</bibl>.</p>
+               <p>Die Datierung dieses Schreibens lässt sich durch die Legationsreise des Petrus de Bono erschließen. Zusammen mit Konrad, dem Erzbischof von Salzburg, hielt sich Petrus de Bono nur zwischen September und Oktober 1180 in der Diözese Freising auf (vgl. <bibl>Plechl, Studien 4, 2, S. 471-472</bibl>).</p>
             </diploDesc>
          </div>
          <div type="commentary">
             <head>Sachkommentar</head>
-            <p>Über den Grund für die persönliche Vorladung Ruperts erfährt man in diesem Schreiben nichts Näheres. Vgl. <bibl>Plechl, Studien 4, 2, S. 472</bibl>. Petrus verweist hier bereits vorausgegangene Schreiben an Rupert mit der Anweisung des persönlichen Erscheinens, die nicht mehr erhalten sind (##FE Nr. 00419##).</p>
+            <p>Über den Grund für die persönliche Vorladung Ruperts erfährt man in diesem Schreiben nichts Näheres (vgl. <bibl>Plechl, Studien 4, 2, S. 472</bibl>). Petrus de Bono verweist auf ein bereits vorausgegangenes Schreiben an Rupert mit der Anweisung, persönlich zu erscheinen, das nicht mehr erhalten ist und sich somit nur als Deperditum rekonstruieren lässt (vgl. <bibl>Germ. Pont. 1, S. 368, Nr. *17</bibl>; ##FE Nr. 00419##).</p>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>
             <listBibl>
                <bibl>Plechl, Studien 4, 2, S. 471-474</bibl>
-               <bibl>[Werk 2]</bibl>
             </listBibl>
          </div>
          <div type="note">

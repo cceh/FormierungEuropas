@@ -1,13 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
-<TEI source="formierung-europas_pontificia" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
    <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
    <teiHeader>
       <fileDesc>
          <titleStmt>
             <title>fe_00202</title><respStmt><resp>Datenquelle</resp><persName>JM</persName></respStmt>
-            <respStmt><resp when="2026">Encoding</resp><persName>JM, JB</persName></respStmt>
+            <respStmt><resp when="2026">Encoding</resp><persName>JM, JB, JL</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -20,7 +17,7 @@
             <diploDesc><p><authen type="formula" n="na"><p>[-]</p>
                      <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
                   </authen></p>
-               <issued><placeName>–</placeName><date type="issued" notBefore="1161-01-01" notAfter="1161-12-31">(1161 um Jan. 20)</date>
+               <issued><placeName>–</placeName><date type="issued" notBefore="1161-01-17" notAfter="1161-01-23">(1161 um Jan. 20)</date>
                   <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
                </issued>
                <p><legalActor type="issuer">Hubald, Kardinalbischof von Ostia</legalActor></p>
@@ -46,7 +43,7 @@
       <body>
          <div type="abstract">
             <head>Abstract</head>
-            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Hubald, Kardinalbischof von Ostia</persName></legalActor>, lobt <legalActor cert="high" type="recipient" xml:space="default"><persName>Eberhard I., Erzbischof von Salzburg</persName></legalActor>, für seinen Widerstand gegen den Schismatiker <persName>Octavian</persName>, ruft ihn zur weiteren Ablehnung Octavians auf und sichert ihm Unterstützung im Kampf gegen die Schismatiker zu. </p>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Hubald, Kardinalbischof von Ostia,</persName></legalActor> lobt <legalActor cert="high" type="recipient" xml:space="default"><persName>Eberhard I., Erzbischof von Salzburg,</persName></legalActor> für seinen Widerstand gegen den Schismatiker <persName>Octavian,</persName>, ruft ihn zur weiteren Ablehnung Octavians auf und sichert ihm Unterstützung im Kampf gegen die Schismatiker zu. </p>
          </div>
 
          <div><head>Incipit</head><diploPart type="incipit" xml:lang="lat">Pater omnium Christianorum Christi vicarius</diploPart></div>

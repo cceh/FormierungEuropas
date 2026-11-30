@@ -1,4 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
+<TEI source="formierung-europas_pontificia" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
    <teiHeader>
       <fileDesc><titleStmt><title>fe_00260</title><respStmt>
@@ -7,7 +10,7 @@
             </respStmt>
             <respStmt>
                <resp when="2026">Encoding</resp>
-               <persName>NW</persName>
+               <persName>NW, JB</persName>
             </respStmt>
          </titleStmt>
          <publicationStmt>
@@ -50,8 +53,8 @@
       <body>
          <div type="abstract">
             <head>Abstract</head>
-            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName></legalActor> gestattet <legalActor cert="high" type="recipient" xml:space="default"><persName>Peregrin, dem Abt des Benediktinerklosters St. Paul im Lavanttal,</persName></legalActor> sowie seinen Nachfolgern das Tragen der Mitra und verleiht dem <legalActor cert="high" type="beneficiary" xml:space="default"><orgName>Benediktinerkloster St. Paul im Lavanttal</orgName></legalActor> (D. Gurk) weitere Rechte:<list>
-                  <item>das Präsentationsrecht für die Eigenkirchen. Wenn aber ein durch das Kloster vorgeschlagener Priester nicht die Zustimmung des Diözesanbischofs und des Papsts findet, soll es dem Kloster freistehen, dem Diözesanbischof einen Priester für mehrere Kirchen zu präsentieren.</item><item>die Befreiung des Klosters vom Novalzehnten für Eigenbau.</item><item>Ferner legt er fest, dass Landbesitzungen (<diploPart>terrae</diploPart>) des Klosters, die seit 40 Jahren von Zehnten befreit waren, überhaupt zehntfrei sein sollen.</item>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName></legalActor> gestattet <legalActor cert="high" type="recipient" xml:space="default"><persName>Peregrin, dem Abt des Benediktinerklosters St. Paul im Lavanttal,</persName></legalActor> sowie seinen Nachfolgern das Tragen der Mitra und verleiht dem <legalActor cert="high" type="beneficiary" xml:space="default"><orgName>Benediktinerkloster St. Paul im Lavanttal</orgName></legalActor> (D. Salzburg) weitere Rechte:<list>
+                  <item>das Präsentationsrecht für die Eigenkirchen. Wenn aber ein durch das Kloster vorgeschlagener Priester nicht die Zustimmung des Diözesanbischofs und des Papsts findet, soll es dem Kloster freistehen, dem Diözesanbischof einen Priester für mehrere Kirchen zu präsentieren. // das Präsentationsrecht für die Eigenkirchen. Falls diese geeignet sind, soll der Bischof ihnen die Seelsorge übertragen. Sie schulden ihm in geistlichen Angelegenheiten und dem Abt des Klosters in weltlichen Angelegenheiten Rechenschaft. Sollte jedoch nach ihrem Urteil und dem Urteil des Diözesanbischofs eine Kirche für den Lebensunterhalt eines Priesters nicht ausreichen, so kann dem Diözesanbischof auch ein Priester für mehrere Kirchen vorgeschlagen werden.</item><item>die Befreiung des Klosters vom Novalzehnten für Eigenbau. // würde ich löschen</item><item>//Ferner legt er fest, dass für neu urbar gemachtes Land oder andere Ländereien (<diploPart>terrae</diploPart>), für die in den vergangenen 40 Jahren kein Zehnt mehr entrichtet wurde, auch künftig keinerlei Zehntpflicht mehr besteht. // Ferner legt er fest, dass Ländereien (<diploPart>terrae</diploPart>) des Klosters, die seit 40 Jahren von Zehnten befreit waren, überhaupt zehntfrei sein sollen. </item>
                </list></p>
                <p>Schlussformeln: Sanctio negativa.</p>
          </div>
@@ -65,7 +68,7 @@
          </div>
          <div>
             <head>Datatio</head>
-            <diploPart type="datatio">Dat. Venetie in Rivo alto, II non. iunii</diploPart></div>
+            <diploPart type="datatio">Dat. Venetie in Rivo alto, II non. Iunii.</diploPart></div>
          <div type="msSources">
             <head>Frühester Überlieferungsträger</head>
             <div>
@@ -105,12 +108,12 @@
          <div>
             <head>Diplomatischer Kommentar</head>
             <diploDesc>
-               <p>Bulle fehlt; In den 1870er-Jahren müssen rote und gelbe Seidenfäden noch erhalten gewesen sein (vgl. <bibl>UB St. Paul, S. 90, Nr. 16</bibl>).</p><p>Die Datierung der Urkunde basiert auf dem Itinerar Alexanders III., der sich nur 1177 in Venedig aufhielt (vgl. <bibl>JL 12836-12956</bibl>).</p>
+               <p>Bulle fehlt. In den 1870er-Jahren müssen rote und gelbe Seidenfäden noch erhalten gewesen sein (vgl. <bibl>UB St. Paul, S. 90, Nr. 16</bibl>).</p><p>Die Datierung der Urkunde basiert auf dem Itinerar Alexanders III., der sich nur 1177 in Venedig aufhielt (vgl. <bibl>JL 12836-12956</bibl>).</p>
             </diploDesc>
          </div>
          <div type="commentary">
             <head>Sachkommentar</head>
-            <p>Die Privilegierung des Klosters durch Alexander III. wird später von <persName>Coelestin III.</persName> wieder aufgegriffen (vgl. <bibl>Germ. Pont. 1, S. 121, Nr. 9</bibl>).</p>
+            <p>Die Privilegierung des Klosters durch Alexander III. wird später von <persName>Coelestin III.</persName> wieder aufgegriffen (vgl. <bibl>Germ. Pont. 1, S. 121, Nr. 9; JL 17286; RI IV,4,4,6 Nr. 1559</bibl>).</p>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>
@@ -120,7 +123,7 @@
          </div>
          <div type="note">
             <head>Notizen</head>
-            <p>[Archivsignatur auf monasterium unklar?? -&amp;gt; Anfrage wäre kostenpflichtig / mehrere Originale auf monasterium eingetragen]</p>
+            <p>[Archivsignatur auf monasterium unklar?? -&amp;gt; Anfrage wäre kostenpflichtig / mehrere Originale auf monasterium eingetragen // eventuell noch auf den Sachverhalt eingehen - das Präsentationsrecht und die Zehntfreiheit für Neubrüche wurde ja bereits in FE 259 gewährt - gab es da einen konkreten Anlass für die Spezifizierung dieser Rechte?]</p>
          </div>
          <!--  Bei den Dateien aus RI stehen hier der Inhalt aus der Tabellenspalte "footnote", Annotationen sind als <note> aufgenommen.-->
       </body>

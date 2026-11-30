@@ -1,11 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
-<TEI source="formierung-europas_pontificia" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
    <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
    <teiHeader>
       <fileDesc><titleStmt><title>fe_00417</title><respStmt><resp>Datenquelle</resp><persName>JB</persName></respStmt>
-            <respStmt><resp when="2026">Encoding</resp><persName>JB</persName></respStmt>
+            <respStmt><resp when="2026">Encoding</resp><persName>JB, NW, MG</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -15,22 +12,21 @@
          </publicationStmt>
          <sourceDesc>
             <bibl>Germ. Pont. 1, S. 367, Nr. *14</bibl><bibl type="jaffe">–</bibl>
-            <bibl>[Weiteres Konkordanzregest]</bibl>
             <!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind -->
             <diploDesc>
                <p><authen type="formula" n="deperditum">
                      <p>*</p>
                      <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
                   </authen></p>
-               <issued><placeName>(Venedig)</placeName><date type="issued" notBefore="1177-06-14" notAfter="1177-06-14">(1177 Jun. 14)</date>
+               <issued><placeName>(Venedig)</placeName><date type="issued" when="1177-06-14">(1177 Jun. 14)</date>
                   <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
                </issued>
                <p><legalActor type="issuer">Alexander III.</legalActor></p>
                <p><legalActor type="recipient">Propst des Augustiner-Chorherrenstifts St. Zeno in Reichenhall</legalActor></p>
                <!-- kann enthalten: persName/orgName, ggf roleName -->
-               <p><objectType n="">Papsturkunde, nicht kategorisierbar</objectType></p>
+               <p><objectType n="">Papsturkunde, Litterae (cum filo canapis)</objectType></p>
                <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
-               <p><objectType n="">Anweisung, Wiederherstellung von Recht</objectType></p><p><objectType n="">Alexander III., Urheber</objectType></p>
+               <p><objectType n="">Anweisung, Wiederherstellung von Recht</objectType></p>
                <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
             </diploDesc>
          </sourceDesc>
@@ -48,7 +44,7 @@
       <body>
          <div type="abstract">
             <head>Abstract</head>
-            <p><legalActor><persName>Alexander III.</persName></legalActor> weist den Propst von St. Zeno an, zu verkünden, dass diejenigen, die sich zu Unrecht Güter des Benediktinerklosters Tegernsee in den Salinen in Reichenhall angeeignet haben, von ihm zusammen mit ihrem gesamten Besitz mit dem Interdikt belegt und exkommuniziert wurden. Außerdem soll er sie zur Wiedergutmachung des angerichteten Schadens ermahnen.</p>
+            <p><legalActor><persName>Alexander III.</persName></legalActor> weist den Propst des Augustiner-Chorherrenstifts St. Zeno in Reichenhall an, zu verkünden, dass diejenigen, die sich zu Unrecht Güter des <orgName>Benediktinerklosters Tegernsee</orgName> (D. Freising) in den Salinen in Reichenhall angeeignet haben, von ihm zusammen mit ihrem gesamten Besitz mit dem Interdikt belegt, von heiligen Handlungen (<diploPart>divina</diploPart>) ausgeschlossen und exkommuniziert worden sind. Außerdem soll er sie zur Wiedergutmachung des angerichteten Schadens ermahnen.</p>
          </div>
 
          <div>
@@ -57,7 +53,7 @@
          <div>
             <head>Subscriptiones</head>
             <diploPart type="subscriptio" xml:lang="lat"><list>
-                  <item>[Diplomatische Transkription der Zeugenlisten. Kardinalsunterschriften können auch in drei separaten Listen gruppiert werden.]</item>
+                  <item>-</item>
                </list></diploPart>
          </div>
          <div>
@@ -67,55 +63,47 @@
             <head>Frühester Überlieferungsträger</head>
             <div>
                <listBibl>
-                  <bibl type="original">Deperditum, erwähnt im Schreiben des Propstes Otto von Raitenbuch an Rupert, Abt von Tegernsee (vgl. Plechl, Studien 3, S. 407, Nr. 117)</bibl>
-                  <bibl type="msCopy">[handschriftliche Kopie]</bibl>
-                  <bibl type="print">[Druck]</bibl>
+                  <bibl type="original">-</bibl>
+                  <bibl type="msCopy">-</bibl>
+                  <bibl type="print">-</bibl>
                </listBibl>
             </div>
          </div>
          <div type="decretals">
             <head>Dekretalen</head>
-            <listBibl>
-               <bibl>-</bibl>
-               <bibl/>
-            </listBibl>
+            <listBibl><bibl>-</bibl></listBibl>
          </div>
          <div type="historiography">
             <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
-            <listBibl>
-               <bibl>-</bibl>
-               <bibl/>
-            </listBibl>
+            <listBibl><bibl>Plechl, Tegernseer Briefsammlung, S. 110-112, Nr. 82, hier S. 111 Z. 34 - S. 112 Z. 2</bibl></listBibl>
          </div>
          <div type="editions">
             <head>Editionen</head>
             <listBibl>
-               <bibl/>
-               <bibl>[Edition 2]</bibl>
+               <bibl>-</bibl>
             </listBibl>
          </div>
          <div type="regesta">
             <head>Regesten</head>
             <listBibl>
                <bibl>JL –</bibl>
-               <bibl>Germ. Pont. 1, S. 367-368, Nr. *14</bibl><bibl/>
+               <bibl>Germ. Pont. 1, S. 367-368, Nr. *14</bibl><bibl>Germ. Pont. 1, S. 67, Nr. *6</bibl>
             </listBibl>
          </div>
          <div>
             <head>Diplomatischer Kommentar</head>
             <diploDesc>
-               <p>Beim diesem päpstlichen Schreiben handelt es sich um ein Deperditum, das aus dem Schreiben des Propstes Otto von Raitenbuch an seinen Bruder Rupert, Abt des Klosters Tegernsee erschlossen werden kann. Zur Datierung vgl. Plechl, Studien 3, S. 407-411.</p>
+               <p/><p>Das Deperditum lässt sich aus einem Brief <persName>Ottos, des Propsts des Augustiner-Chorherrenstifts Rottenbuch,</persName> an seinen Bruder, <persName>Rupert, den Abt des Benediktinerklosters Admont,</persName> rekonstruieren, in dem auf das Mandat Alexanders III. abgehoben wird. Aufgrund des Inhalts und des Wortlauts (<diploPart>mandare per apostolica scripta</diploPart>) muss es sich beim vorliegenden Schreiben um eine Littera cum filo canapis gehandelt haben (vgl. <bibl>Plechl, Tegernseer Briefsammlung, S. 110-112, Nr. 82, hier S. 111 Z. 34 - S. 112 Z. 2</bibl>: <diploPart>eos, qui in villa salinarum bona ecclesie vestre iniuste occupaverunt et tenent, cum omnibus sibi pertinentibus sub interdicto posuit, divina eis subtraxit, excommunicatos eos haberi denunciavit, damnum omne ecclesie resarcire et requirere et cetera preposito sancti Zenonis executioni mandare per apostolica scripta districte precepit</diploPart>).</p><p>Bei dem nicht namentlich genannten Propst des Augustiner-Chorherrenstifts St. Zeno in Reichenhall dürfte es sich um den 1169 nachweisbaren <persName>Adalhart I.</persName> oder aber um den um 1187 greifbaren <persName>Adalhart II.</persName> gehandelt haben (vgl. <bibl>Hartig, Die oberbayerischen Stifte, S. 229</bibl>).</p><p/>
             </diploDesc>
          </div>
          <div type="commentary">
             <head>Sachkommentar</head>
-            <p>Zum vorliegenden Konflikt um die Güter in den Salinen in Reichenhall vgl. auch ##FE Nr. 00416##; Plechl, Studien 3, S. 407-411.</p>
+            <p>Zum vorliegenden Konflikt um die Güter in den Salinen in Reichenhall vgl. auch ##FE Nr. 00416##; <bibl>Plechl, Studien 3, S. 407-411</bibl>.</p>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>
             <listBibl>
-               <bibl>[Werk 1]</bibl>
-               <bibl>[Werk 2]</bibl>
+               <bibl>-</bibl>
             </listBibl>
          </div>
          <div type="note">

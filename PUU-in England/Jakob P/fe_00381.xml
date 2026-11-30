@@ -7,7 +7,7 @@
                <resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp>
                <persName>JP</persName>
             </respStmt>
-           <respStmt><resp when="2024">Encoding:</resp><persName>JP, IB</persName></respStmt>
+           <respStmt><resp when="2024">Encoding:</resp><persName>JP, IB, CH</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -16,11 +16,12 @@
             </availability>
          </publicationStmt>
          <sourceDesc>
-            <bibl>PUU England 1, S. 437, Nr. 164</bibl><bibl type="jaffe">-</bibl>
+            <bibl type="main">PUU England 1, S. 437, Nr. 164</bibl><bibl type="jaffe">-</bibl>
             <diploDesc><p><authen type="formula" n="na">
                <p>-</p>
                <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
-            </authen></p><p><issued><placeName>Anagni</placeName><date type="issued" when="1160-10-15">(1160—79) Okt. 15</date><date type="issued" when="1161-10-15"/><date type="issued" when="1162-10-15"/><date type="issued" when="1163-10-15"/><date type="issued" when="1164-10-15"/><date type="issued" when="1165-10-15"/><date type="issued" when="1166-10-15"/><date type="issued" when="1167-10-15"/><date type="issued" when="1168-10-15"/><date type="issued" when="1169-10-15"/><date type="issued" when="1170-10-15"/><date type="issued" when="1171-10-15"/><date type="issued" when="1172-10-15"/><date type="issued" when="1173-10-15"/><date type="issued" when="1174-10-15"/><date type="issued" when="1175-10-15"/><date type="issued" when="1176-10-15"/><date type="issued" when="1177-10-15"/><date type="issued" when="1178-10-15"/><date type="issued" when="1179-10-15"/> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
+            </authen></p><p><issued><placeName>Anagni</placeName><date type="issued" when="1160-10-15">(1160/1173—76/1179) Okt. 15</date>
+          <date type="issued" when="1173-10-15"/><date type="issued" when="1174-10-15"/><date type="issued" when="1175-10-15"/><date type="issued" when="1176-10-15"/><date type="issued" when="1179-10-15"/> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
                </issued></p>
                <p><legalActor type="issuer">Alexander III.</legalActor></p>
                <p> <legalActor type="recipient">Templerorden</legalActor></p><p><legalActor type="recipient">Meister des Templerordens</legalActor></p> <!-- kann enthalten: persName/orgName, ggf roleName -->
@@ -40,7 +41,7 @@
    <text>
       <body>
          <div type="abstract"><head>Abstract:</head>
-            <p>Alexander III. bestätigt dem <persName>Meister</persName> und den <orgName>Brüdern des <orgName>Templerordens</orgName></orgName> ihre Besitzungen in <placeName>Thurrock</placeName> (Essex) und alle übrigen rechtmäßig besessenen Güter. <list> <item>Insbesondere bestätigt er ihnen den von <persName>Thomas de Briançon</persName> überlassenen G. von Thurrock samt dessen Besitzung und der Mühle von Thurrock.</item><item>Schlussformeln: Perturbationsverbot, Sanctio negativa</item></list></p>
+            <p><persName>Alexander III.</persName> verleiht dem <persName>Meister</persName> und den <orgName>Brüdern des <orgName>Templerordens</orgName></orgName> ein Privileg, bestätigt die folgenden Besitzungen und gewährt die folgenden Rechte:<list> <item>Bestätigung ihrer Besitzungen, insbesondere des ihnen von <persName>Thomas de Briançon</persName> überlassenen G. von Thurrock samt dessen Besitzung und der Mühle von <placeName>Thurrock</placeName></item><item>Perturbationsverbot</item></list>Schlussformel: Sanctio negativa</p>
          </div>
          <div><head>Incipit:</head><diploPart type="incipit" xml:lang="lat">Iustis petentium desideriis dignum est</diploPart></div>
          <div><head>Datatio:</head><diploPart type="datatio">Dat. Anagn. idus octobris.</diploPart></div>
@@ -48,9 +49,9 @@
              <head>Handschriftliche Überlieferung</head>
             <div>
             <listBibl>   
-               <bibl>Original: - </bibl>
-               <bibl>Kopie: Chartular der Johanniter (1442-1549), London, British Library, Cotton MS Nero E VI, fol. 201</bibl>
-               <bibl>[ggf. Druck]</bibl>
+               <bibl type="original">-</bibl>
+               <bibl type="msCopy">Templerchartular (13. Jh.), London, British Library, Add MS 49613 A, fol. 50v</bibl><bibl type="msCopy">Chartular der Johanniter (1442-1549), London, British Library, Cotton MS Nero E VI, fol. 201</bibl>
+               <bibl type="print">[ggf. Druck]</bibl>
             </listBibl>
          </div>
          </div>
@@ -70,8 +71,8 @@
          <div type="editions">
             <head>Editionen</head>
             <listBibl>
-               <bibl>Ch. Knights of St. John 2, S. 113, Nr. 102</bibl>
-               <bibl>PUU England 1, S. 437, Nr. 164</bibl>
+               <bibl>Chart. Knights of St. John 2, S. 113, Nr. 102</bibl>
+               <bibl/>
             </listBibl>
          </div>
          <div type="regesta">
@@ -81,9 +82,15 @@
                <bibl>[Regest 2]</bibl>
             </listBibl>
          </div>
+           <div>
+            <head>Diplomatischer Kommentar</head>
+            <diploDesc>
+               <p>Michael Gervers geht davon aus, dass die Urkunde um das Jahr 1175 ausgestellt wurde (vgl. <bibl>Chart. Knights of St. John 2, S. xlvii und 113</bibl>).</p>
+            </diploDesc>
+         </div>
          <div type="commentary">
             <head>Sachkommentar</head>
-            <p>Michael Gervers (vgl. <bibl>Ch. Knights of St. John 2, S. xlvii und 113</bibl>) geht davon aus, dass die Urkunde um das Jahr 1175 ausgestellt wurde.</p>
+            <p/>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>

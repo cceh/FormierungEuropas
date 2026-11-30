@@ -7,7 +7,7 @@
                <resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp>
                <persName>JP</persName>
             </respStmt>
-           <respStmt><resp when="2024">Encoding:</resp><persName>[Vorname und Nachname der Überarbeiter*in/Auszeichnung]</persName></respStmt>
+           <respStmt><resp when="2024">Encoding:</resp><persName>JP, IB</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -18,14 +18,20 @@
          <sourceDesc>
             <bibl>PUU England 1, S. 437-438, Nr. 165</bibl><bibl type="jaffe">-</bibl>
             <diploDesc><p><authen type="formula" n="na">
-               <p>[-]</p>
+               <p>-</p>
                <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
-            </authen></p><p><issued><placeName>Anagni</placeName><date type="issued" notBefore="1160-10-25" notAfter="1179-10-25">(1160—79) Okt. 25</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
+            </authen></p><p><issued><placeName>Anagni</placeName>
+            <date type="issued" when="1160-10-25">(1160/1173/1175—1176/1179) Okt. 25</date>  
+             <date type="issued" when="1173-10-25"/>
+             <date type="issued" when="1175-10-25"/>
+             <date type="issued" when="1176-10-25"/>
+             <date type="issued" when="1179-10-25"/><!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
                </issued></p>
                <p><legalActor type="issuer">Alexander III.</legalActor></p>
-               <p> <legalActor type="recipient">Prior und Brüder des Benediktinerpriorats St. Nicholas, Exeter</legalActor></p> <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><legalActor type="recipient">Cluniazenserpriorat St. Nicholas, Exeter</legalActor></p> 
+               <p><legalActor type="recipient">Prior des Cluniazenserpriorats St. Nicholas, Exeter</legalActor></p><!-- kann enthalten: persName/orgName, ggf roleName -->
                <p><objectType n="">Papsturkunde, litterae cum serico</objectType></p>
-                <p><objectType n="">Juristisches, Besitzbestätigung</objectType></p>
+                <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
 <!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
             <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>--></diploDesc>
          </sourceDesc>
@@ -40,7 +46,7 @@
    <text>
       <body>
          <div type="abstract"><head>Abstract:</head>
-            <p>Alexander III. bestätigt auf Bitten des Priors und der Brüder von St. Nicholas (D. Exeter) den Besitz der Kirche in Leigh (Dorsetshire) mit ihren Pertinenzen.<list><item>Schlussformeln: Perturbationsformel, Sanctio negativa.</item></list> </p><p/>
+            <p><legalActor><persName>Alexander III.</persName></legalActor> verleiht dem <orgName>Priorat St. Nicolas </orgName>(D. Exeter) ein Privileg, bestätigt die folgenden Besitzungen und gewährt die folgenden Rechte:<list><item>Bestätigung der Kirche in <placeName>Leigh</placeName> (Dorsetshire) mit ihren Pertinenzen</item><item>Perturbationsverbot</item></list>Schlussformel: Sanctio negativa</p>
          </div>
          <div><head>Incipit:</head><diploPart type="incipit" xml:lang="lat">Iustis petentium desideriis dignum est</diploPart></div>
          <div><head>Datatio:</head><diploPart type="datatio">Dat. Anagnie VIII kal. nouembris.</diploPart></div>
@@ -49,7 +55,7 @@
             <div>
             <listBibl>   
                <bibl>Original: -</bibl>
-               <bibl>Kopie: Chartular von St. Nicholas, Exeter,  British Library Cotton MS Vitellius D IX fol. 29v, (13. Jh.).</bibl>
+               <bibl>Kopie: Chartular von St. Nicholas, Exeter (1230-1499), London, British Library, Cotton MS Vitellius D IX, fol. 29v</bibl>
                <bibl>[ggf. Druck]</bibl>
             </listBibl>
          </div>
@@ -70,16 +76,22 @@
          <div type="editions">
             <head>Editionen</head>
             <listBibl>
-               <bibl>PUU England 1, S. 437-438, Nr. 165</bibl>
+               <bibl/>
                <bibl>[Edition 2]</bibl>
             </listBibl>
          </div>
          <div type="regesta">
             <head>Regesten</head> <!-- Konkordanzregesten -->
             <listBibl>
-               <bibl>CTG I, S. 61.</bibl>
+               <bibl>Nichols, Collectanea 1, S. 61, Nr. 16</bibl>
                <bibl>[Regest 2]</bibl>
             </listBibl>
+         </div>
+         <div>
+            <head>Diplomatischer Kommentar</head>
+            <diploDesc>
+               <p/>
+            </diploDesc>
          </div>
          <div type="commentary">
             <head>Sachkommentar</head>
@@ -94,7 +106,7 @@
          </div>
          <div type="note">
             <head>Notizen</head>
-            <p>Alexander episcopus seruus seruorum Dei. Dilectis filiis . .priori et fratribus ecclesie sancti Nicholai Exoniensis salutem etapostolicam benedictionem. Iustis petentium desideriis dignumest nos facilem prebere consensum et uota, que a rationis tramitenon discordant, effectu sunt prosequente complenda. Eapropter, di-leeti in domino filii, uestris iustis postulationibus grato eoneurrentesassensu ecclesiam de Legha uestre ecclesie ac uobis concessam etdatam cum omnibus pertinentiis suis deuotioni uestre auctoritateu)apostolica confirmamus et presentis scripti patrocinio communimus.</p>
+            <p>Nach Endkorrektur löschen:</p><p/><p>Alexander episcopus seruus seruorum Dei. Dilectis filiis . .priori et fratribus ecclesie sancti Nicholai Exoniensis salutem etapostolicam benedictionem. Iustis petentium desideriis dignumest nos facilem prebere consensum et uota, que a rationis tramitenon discordant, effectu sunt prosequente complenda. Eapropter, di-leeti in domino filii, uestris iustis postulationibus grato eoneurrentesassensu ecclesiam de Legha uestre ecclesie ac uobis concessam etdatam cum omnibus pertinentiis suis deuotioni uestre auctoritateu)apostolica confirmamus et presentis scripti patrocinio communimus.</p>
          </div>
       </body>
    </text>

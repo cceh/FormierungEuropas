@@ -1,8 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
-<TEI source="formierung-europas_pontificia" xmlns="http://www.tei-c.org/ns/1.0"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
    <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
    <teiHeader>
       <fileDesc>
@@ -14,7 +10,7 @@
             </respStmt>
             <respStmt>
                <resp when="2026">Encoding</resp>
-               <persName>JB</persName>
+               <persName>JB, NW</persName>
             </respStmt>
          </titleStmt>
          <publicationStmt>
@@ -26,17 +22,16 @@
          <sourceDesc>
             <bibl>Germ. Pont. 1, S. 408, Nr. 2</bibl>
             <bibl type="jaffe">–</bibl>
-            <bibl>[Weiteres Konkordanzregest]</bibl>
             <!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind -->
             <diploDesc>
                <p><authen type="formula" n="na">
                      <p>-</p>
                      <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
                   </authen></p>
-               <issued><placeName>Tusculanum</placeName><date type="issued" when="1171-02-04">(1171-1181) Februar 04</date>
-                  <date type="issued" when="1172-02-04"></date>
-                 <date type="issued" when="1179-02-04"></date>
-                  <date type="issued" when="1181-02-04"></date>
+               <issued><placeName>Tusculanum</placeName><date type="issued" when="1171-02-04">(1171/1172/1179/1181) Feb. 4</date>
+                  <date type="issued" when="1172-02-04"/>
+                  <date type="issued" when="1179-02-04"/>
+                  <date type="issued" when="1181-02-04"/>
                   <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
                </issued>
                <p><legalActor type="issuer">Alexander III.</legalActor></p>
@@ -44,27 +39,16 @@
                <p><legalActor type="recipient">Heinrich, Propst des Augustiner-Chorherrenstifts
                      Au</legalActor></p>
                <!-- kann enthalten: persName/orgName, ggf roleName -->
-               <p><objectType n="">Papsturkunde, Litterae cum serico</objectType></p>
+               <p><objectType n="">Papsturkunde, Litterae (cum serico)</objectType></p>
                <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
                <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
-               <p><objectType n="">Alexander III., Urheber</objectType></p>
                <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
             </diploDesc>
          </sourceDesc>
       </fileDesc>
 
-      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-            xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
-            xmlns:as="http://www.w3.org/ns/activitystreams#"
-            xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#"
-            xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/"
-            xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#"
-            xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/"
-            xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#"
-            xmlns:bf="http://www.openlinksw.com/schemas/bif#"
-            xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#"
-            xmlns:org="http://www.w3.org/ns/org#"/></xenoData>
-      <profileDesc>
+      
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
          <langUsage>
             <language ident="ger">German</language>
             <language ident="lat">Latin</language>
@@ -75,13 +59,7 @@
    <text>
       <body>
          <div type="abstract">
-            <head>Abstract</head>
-            <p><legalActor><persName>Alexander III.</persName></legalActor> nimmt
-                     <legalActor><persName>Heinrich, Propst des Augustiner-Chorherrenstiftes
-                     Au</persName></legalActor> (D. Trient), und seine Mitbrüder in Anerkennung der
-               Hingabe, die sie gegenüber dem heiligen Petrus und ihm selbst gezeigt haben, samt all
-               ihrem Besitz in den apostolischen Schutz und bestätigt ihnen die Regel des heiligen
-               Augustinus.</p>
+            <head>Abstract</head><p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName></legalActor> nimmt auf Bitten des <legalActor cert="high" type="recipient" xml:space="default"><persName>Propsts Heinrich </persName></legalActor>und in Anerkennung der Hingabe, die man gegenüber dem hl. Petrus und der Person Alexanders gezeigt hat, den Propst selbst, das <legalActor cert="high" type="beneficiary" xml:space="default"><orgName>Augustiner-Chorherrenstift Au</orgName></legalActor> (D. Trient) sowie alle Besitzungen und Güter, die das Stift in der Gegenwart rechtmäßig besitzt beziehungsweise in der Zukunft rechtmäßig erwerben wird, in den apostolischen Schutz und bestätigt die Einrichtung der religiösen Gemeinschaft nach der Regel des hl. Augustinus. Ferner legt er das Perturbationsverbot fest.</p><p>Schlussformeln: Sanctio negativa.</p>
          </div>
 
          <div>
@@ -92,8 +70,7 @@
          <div>
             <head>Subscriptiones</head>
             <diploPart type="subscriptio" xml:lang="lat"><list>
-                  <item>[Diplomatische Transkription der Zeugenlisten. Kardinalsunterschriften
-                     können auch in drei separaten Listen gruppiert werden.]</item>
+                  <item>-</item>
                </list></diploPart>
          </div>
          <div>
@@ -105,31 +82,23 @@
             <div>
                <listBibl>
                   <bibl type="original">-</bibl>
-                  <bibl type="msCopy">Muri-Gries, Stiftsarchiv, Liber copialis ecclesiae Owensis,
-                     fol. 34 (16. Jh.)</bibl>
-                  <bibl type="print">[Druck]</bibl>
+                  <bibl type="msCopy">Stiftsarchiv Muri-Gries, Kopialbuch des Augustiner-Chorherrenstifts Au-Gries (aus dem Jahr 1519), Litt. A. Ser. I. tit. I. fasc. I. num.16 a., fol. 34r-34v</bibl>
+                  <bibl type="print">-</bibl>
                </listBibl>
             </div>
          </div>
          <div type="decretals">
             <head>Dekretalen</head>
-            <listBibl>
-               <bibl>-</bibl>
-               <bibl/>
-            </listBibl>
+            <listBibl><bibl>-</bibl></listBibl>
          </div>
          <div type="historiography">
             <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
-            <listBibl>
-               <bibl>-</bibl>
-               <bibl/>
-            </listBibl>
+            <listBibl><bibl>-</bibl></listBibl>
          </div>
          <div type="editions">
             <head>Editionen</head>
             <listBibl>
-               <bibl>Brackmann, Studien und Vorarbeiten 1, S. 248, Nr. 20</bibl>
-               <bibl>[Edition 2]</bibl>
+               <bibl>Brackmann, Studien und Vorarbeiten 1, S. 248, Nr. 20</bibl><bibl>UB Tirol 1, 1, S. 162, Nr. 327</bibl>
             </listBibl>
          </div>
          <div type="regesta">
@@ -142,37 +111,27 @@
          <div>
             <head>Diplomatischer Kommentar</head>
             <diploDesc>
-               <p>Diese päpstliche Litterae ist nur im Kopialbuch des Stifts aus dem 16. Jahrhundert
-                  überliefert. Dem Wortlaut nach muss es sich um eine Litterae cum serico gehandelt
-                  haben.</p>
+               <p>Die päpstliche Littera ist nur im Kopialbuch des Stifts aus dem 16. Jahrhundert
+                  überliefert. Dem Wortlaut nach muss es sich um eine Littera cum serico gehandelt
+                  haben.</p><p>Ein Privileg Alexanders III. vom 30. Januar 1174 bestätigte dem Stift verschiedene Rechte und stellte es in den apostolischen Schutz (vgl. <bibl>Germ. Pont. 1, S. 408, Nr. 1</bibl>; ##FE Nr. 00430##). Die vorliegende Littera könnte entweder vor dem feierlichen Privileg am 4. Februar 1171 oder 1172 oder nach dem Frieden von Venedig am 4. Februar 1179 oder 1181 ausgestellt worden sein (vgl. <bibl>Brackmann, Studien und Vorarbeiten 1, S. 248</bibl>).</p>
             </diploDesc>
          </div>
          <div type="commentary">
             <head>Sachkommentar</head>
-            <p>Das Stift Au wurde um das Jahr 1160 durch den Graf Arnold und seine Frau Mathilde als
-               Kanonikerstift bei Bozen in den Eisackauen gegründet. Es war wie die Stifte St.
-               Michael an der Etsch und Neustift bei Brixen durch die unter Erzbischof Konrad I. von
-               Salzburg nach Südtirol ausstrahlenden Salzburger Regularkanonikerreform beeinflusst.
+            <p>Das Augustiner-Chorherrenstift Au wurde um das Jahr 1160 durch den <persName>Grafen Arnold</persName> und seine Frau <persName>Mathilde</persName> als
+               Kanonikerstift bei Bozen in den Eisackauen gegründet. Es war wie das <orgName>Augustiner-Chorherrenstift St. Michael an der Etsch</orgName> (D. Trient) und das <orgName>Augustiner-Chorherrenstift Neustift</orgName> (D. Brixen) bei Brixen durch die unter <persName>Konrad I., dem Erzbischof von Salzburg,</persName> nach Südtirol ausstrahlenden Salzburger Regularkanonikerreform beeinflusst.
                Aufgrund der Lage in den Eisackauen wurde das Kloster mehrfach überflutet. Die
-               Überschwemmung im Jahr 1405/1406 führte schließlich zum Umzug der Chorherren in deie
-               Burg Gries. Das Privileg Alexanders III. vom 30. Januar 1174 bestätigte dem Stift
-               verschiedene Rechte und stellte es in den apostolischen Schutz (##FE Nr. 00430##).
-               Die vorliegende Litterae könnte entweder vor dem feierlichen Privileg am 04. Februar
-               1171 oder 1172 oder nach dem Frieden von Venedig am 04. Februar 1179 oder 1181
-               ausgestellt worden sein. Vgl. <bibl>Brackmann, Studien und Vorarbeiten 1, S.
-                  248</bibl>.</p>
+               Überschwemmung im Jahr 1405/1406 führte schließlich zum Umzug der Chorherren in die Burg Gries (vgl. ###). </p>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>
             <listBibl>
-               <bibl>[Werk 1]</bibl>
-               <bibl>[Werk 2]</bibl>
+               <bibl>-</bibl>
             </listBibl>
          </div>
          <div type="note">
             <head>Notizen</head>
-            <p>Ausstellungsdatum könnte 1171 Feb. 04, 1172 Feb. 04, 1179 Feb. 04 oder 1181 Feb. 04
-               sein. Wie stelle ich das dar? Hannah fragen! </p>
+            <p/>
          </div>
          <!--  Bei den Dateien aus RI stehen hier der Inhalt aus der Tabellenspalte "footnote", Annotationen sind als <note> aufgenommen.-->
       </body>

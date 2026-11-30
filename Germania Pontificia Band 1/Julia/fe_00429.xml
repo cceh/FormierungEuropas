@@ -1,11 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
-<TEI source="formierung-europas_pontificia" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
    <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
    <teiHeader>
       <fileDesc><titleStmt><title>fe_00429</title><respStmt><resp>Datenquelle</resp><persName>JB</persName></respStmt>
-            <respStmt><resp when="2026">Encoding</resp><persName>JB</persName></respStmt>
+            <respStmt><resp when="2026">Encoding</resp><persName>JB, NW</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -15,22 +12,21 @@
          </publicationStmt>
          <sourceDesc>
             <bibl>Germ. Pont. 1, S. 406, Nr. 1</bibl><bibl type="jaffe">12914</bibl>
-            <bibl>[Weiteres Konkordanzregest]</bibl>
             <!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind -->
             <diploDesc>
                <p><authen type="formula" n="na">
                      <p>-</p>
                      <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
                   </authen></p>
-               <issued><placeName>Venedig</placeName><date type="issued" notBefore="1177-08-10" notAfter="1177-08-10">1177 Aug. 10</date>
+               <issued><placeName>Venedig</placeName><date type="issued" when="1177-08-10">1177 Aug. 10</date>
                   <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
                </issued>
                <p><legalActor type="issuer">Alexander III.</legalActor></p>
-               <p><legalActor type="recipient">Augustiner-Chorherrenstift St. Michael an der Etsch</legalActor></p><p><legalActor type="recipient">Engelbert, Propst des Augustiner-Chorherrenstiftes St. Michael</legalActor></p>
+               <p><legalActor type="recipient">Augustiner-Chorherrenstift St. Michael an der Etsch</legalActor></p><p><legalActor type="recipient">Engelbert, Propst des Augustiner-Chorherrenstifts St. Michael an der Etsch</legalActor></p>
                <!-- kann enthalten: persName/orgName, ggf roleName -->
                <p><objectType n="">Papsturkunde, feierliches Privileg</objectType></p>
                <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
-               <p><objectType n="">Juristisches, Recht- und Besitzbestätigung</objectType></p><p><objectType n="">Alexander III., Urheber</objectType></p>
+               <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
                <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
             </diploDesc>
          </sourceDesc>
@@ -48,10 +44,10 @@
       <body>
          <div type="abstract">
             <head>Abstract</head>
-            <p><legalActor><persName>Alexander III.</persName></legalActor> gewährt auf Bitten des <legalActor><persName>Propstes Engelbert</persName></legalActor> dem <legalActor><persName>Augustiner-Chorherrenstift St. Michael an der Etsch</persName></legalActor> (D. Trient) folgende Rechte: <list>
-                  <item>die Aufnahme in den apostolischen Schutz.</item><item>Bestätigung der Regel des heiligen Augustinus.</item><item>Bestätigung aller Besitzungen und Güter, die das Stift in der Gegenwart rechtmäßig besitzt beziehungsweise in der Zukunft rechtmäßig erwerben wird, darunter einige namentlich genannte Besitzungen.</item><item>Befreiung vom Novalzehnten für Eigenbau und für Tierfutter.</item><item>die ungehinderte Aufnahme von Klerikern und Laien, die der Welt entfliehen wollen.</item><item>Befreiung des Stifts vom allgemeinen Interdikt.</item><item>das freie Begräbnisrecht.</item></list></p>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName></legalActor> gewährt auf Bitten des <legalActor cert="high" type="recipient" xml:space="default"><persName>Propsts Engelbert</persName></legalActor> dem <legalActor cert="high" type="beneficiary" xml:space="default"><orgName>Augustiner-Chorherrenstift St. Michael an der Etsch</orgName></legalActor> (D. Trient) folgende Rechte: <list>
+                  <item>die Aufnahme in den apostolischen Schutz.</item><item>die Bestätigung der Einrichtung der religiösen Gemeinschaft nach der Regel des hl. Augustinus.</item><item>die Bestätigung aller Besitzungen und Güter, die das Stift in der Gegenwart rechtmäßig besitzt beziehungsweise in der Zukunft rechtmäßig erwerben wird, darunter einige namentlich genannte Besitzungen.</item><item>die Befreiung vom Novalzehnten für Eigenbau und für Tierfutter.</item><item>das Recht, Weltgeistliche und Laien aufzunehmen und, sofern niemand Widerspruch einlegt, zu halten.</item><item>die Befreiung des Stifts vom allgemeinen Interdikt.</item><item>das freie Begräbnisrecht.</item><item>die freie Wahl des Propsts gemäß der Regel des hl. Augustinus. </item></list></p>
             <p>Ferner legt er fest:
-               <list><item>das Verbot, nach Ablegung der Profess ohne die Erlaubnis des Propstes das Stift zu verlassen, außer bei Übertritt zur strengeren Lebensweise (<diploPart>arctior religio</diploPart>), und untersagt die Aufnahme des Ausscheidenden durch Dritte.</item><item>dass weder eine kirchliche noch eine weltliche Autorität die Auferlegung neuer Dienste und Abgaben, das Durchführen weltlicher Gerichtssitzungen, das Klären von Rechtsstreitigkeiten in weltlichen Angelegenheiten innerhalb der Grenzen des Stifts oder die Errichtung neuer Bauten, die der klösterlichen Disziplin und dem religiösen Leben des Stifts zuwiderlaufen könnten, beauftragen darf. </item><item>dass weder der Propst noch seine Nachfolger jemanden mit neuen Gütern oder Zehnten des Stifts belehnen dürfen. </item><item>dass die Brüder beim Tod des Propstes nach den Vorgaben der Regel des heiligen Augustinus ohne jeden Druck von außen gemeinschaftlich oder nach dem Votum der <diploPart>sanior pars</diploPart> einen Nachfolger wählen sollen.</item><item>das Perturbationsverbot.</item></list>
+               <list><item>das Verbot, nach Ablegung der Profess ohne die Erlaubnis des Propsts das Stift zu verlassen, außer bei Übertritt zur strengeren Lebensweise (<diploPart>arctior religio</diploPart>), und untersagt ohne schriftliche Erlaubnis die Aufnahme des Ausscheidenden durch Dritte.</item><item>das Verbot, dass weder eine kirchliche noch eine weltliche Autorität neue Dienste und Abgaben auferlegen, weltliche Gerichtssitzungen durchführen, Rechtsstreitigkeiten in weltlichen Angelegenheiten innerhalb der Grenzen des Stifts klären oder neue Bauten errichten darf, die der klösterlichen Disziplin (<diploPart>claustralis disciplina</diploPart>) und dem religiösen Leben des Stifts zuwiderlaufen könnten.</item><item>das Verbot, dass weder der Propst noch seine Nachfolger jemanden mit Zehnten oder Gütern des Stifts von neuem belehnen dürfen. </item><item>das Perturbationsverbot.</item></list>
                Schlussformeln: Sanctio negativa und positiva.
                </p>
          </div>
@@ -62,19 +58,19 @@
          <div>
             <head>Subscriptiones</head>
             <diploPart type="subscriptio" xml:lang="lat"><list>
-                  <item>(R.) Ego Alexander catholice ecclesie episcopus subscripsi. (BV.).</item><item>Ego Hubaldus Hostiensis episcopus subscripsi.</item><item>Ego Chunradus Salburgensis minister et Sabinensis episcopus subscripsi.</item><item>Ego Guillelmus episcopus Portuensis et sancte Rufine subscripsi.</item><item>Ego Manfredus Prenestinus episcopus subscripsi.</item><item>Ego Ildebrandus basilice XII apostolorum presbyter cardinalis subscripsi.</item><item>Ego Iohannes presbyter cardinalis tituli sancte Anastasie subscripsi.</item><item>Ego Boso presbyter cardinalis sancte Pudentiane tituli Pastoris subscripsi.</item><item>Ego Theodinus presbyter cardinalis sancti Vitalis tituli Vestine subscripsi.</item><item>Ego Petrus presbyter cardinalis tituli sancte Susanne subscripsi.</item><item>Ego Iacinthus diaconus cardinalis sancte Marie in Cosmidyn subscripsi.</item><item>Ego Cinthyus diaconus cardinalis sancti Adriani subscripsi.</item><item>Ego Hugo diaconus cardinalis sancti Eustachii iuxta templum Agrippe subscripsi.</item><item>Ego Hugo diaconus cardinalis sancti Angeli subscripsi.</item><item>Ego Laborans diaconus cardinalis sancte Marie in Porticu subscripsi.</item><item>Ego Rainerius diaconus cardinalis sancti Georgii ad velum aureum subscripsi.</item>
+                  <item>(R.) Ego Alexander catholice ecclesie episcopus subscripsi. (BV.)</item><item>Ego <persName>Hubaldus Hostiensis episcopus</persName> subscripsi.</item><item>Ego <persName>Chunradus Salburgensis minister et Sabinensis episcopus</persName> subscripsi.</item><item>Ego <persName>Guillelmus episcopus Portuensis et sancte Rufine</persName> subscripsi.</item><item>Ego <persName>Manfredus Prenestinus episcopus</persName> subscripsi.</item><item>Ego <persName>Ildebrandus basilice XII apostolorum presbyter cardinalis</persName> subscripsi.</item><item>Ego <persName>Iohannes presbyter cardinalis tituli sancte Anastasie</persName> subscripsi.</item><item>Ego <persName>Boso presbyter cardinalis sancte Pudentiane tituli Pastoris</persName> subscripsi.</item><item>Ego <persName>Theodinus presbyter cardinalis sancti Vitalis tituli Vestine</persName> subscripsi.</item><item>Ego <persName>Petrus presbyter cardinalis tituli sancte Susanne</persName> subscripsi.</item><item>Ego <persName>Iacinthus diaconus cardinalis sancte Marie in Cosmidyn</persName> subscripsi.</item><item>Ego <persName>Cinthyus diaconus cardinalis sancti Adriani</persName> subscripsi.</item><item>Ego <persName>Hugo diaconus cardinalis sancti Eustachii iuxta templum Agrippe</persName> subscripsi.</item><item>Ego <persName>Hugo diaconus cardinalis sancti Angeli</persName> subscripsi.</item><item>Ego <persName>Laborans diaconus cardinalis sancte Marie in Porticu</persName> subscripsi.</item><item>Ego <persName>Rainerius diaconus cardinalis sancti Georgii ad velum aureum</persName> subscripsi.</item>
                </list></diploPart>
          </div>
          <div>
-            <head>Datatio</head><diploPart type="datatio">Datum Venetie ad Rivo alto per manum <persName>Gratiani sancte Romane ecclesie subdiaconi et notarii</persName>, quarto Idus Augusti, indictione X, incarnationis Dominice anno MCLXXVII, pontificatus vero domni Alexandri pape III, anno XVIII.</diploPart>
+            <head>Datatio</head><diploPart type="datatio">Datum Venetie ad Rivo alto per manum <legalActor cert="high" type="notary" xml:space="default"><persName>Gratiani sancte Romane ecclesie subdiaconi et notarii</persName></legalActor>, quarto Idus Augusti, indictione X, incarnationis Dominice anno MCLXXVII, pontificatus vero domni Alexandri pape III, anno XVIII.</diploPart>
          </div>
          <div type="msSources">
             <head>Frühester Überlieferungsträger</head>
             <div>
                <listBibl>
-                  <bibl type="original">Original heute verloren</bibl>
-                  <bibl type="msCopy">[handschriftliche Kopie]</bibl>
-                  <bibl type="print">[Druck]</bibl>
+                  <bibl type="original">Original heute verloren##, im 18. Jhd. noch erhalten (vgl. Bonelli, Notizie 2, S. 458-461, Nr. 41)##</bibl>
+                  <bibl type="msCopy">-</bibl>
+                  <bibl type="print">-</bibl>
                </listBibl>
             </div>
          </div>
@@ -82,45 +78,44 @@
             <head>Dekretalen</head>
             <listBibl>
                <bibl>-</bibl>
-               <bibl/>
+               
             </listBibl>
          </div>
          <div type="historiography">
             <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
             <listBibl>
                <bibl>-</bibl>
-               <bibl/>
+               
             </listBibl>
          </div>
          <div type="editions">
             <head>Editionen</head>
             <listBibl>
                <bibl>Bonelli, Notizie 2, S. 458-461, Nr. 41</bibl>
-               <bibl/>
+               
             </listBibl>
          </div>
          <div type="regesta">
             <head>Regesten</head>
             <listBibl>
                <bibl>JL 12914</bibl>
-               <bibl>Germ. Pont. 1, S. 406, Nr. 1</bibl><bibl>UB Tirol 1, S. 180, Nr. 357</bibl>
+               <bibl>Germ. Pont. 1, S. 406, Nr. 1</bibl><bibl>UB Tirol 1, 1, S. 180, Nr. 357</bibl>
             </listBibl>
          </div>
          <div>
             <head>Diplomatischer Kommentar</head>
             <diploDesc>
-               <p>Originalüberlieferung nicht mehr erhalten. Der Druck von Bonelli bildet die Inschrift und Devise der Rota ab, macht aber keine Angaben zur Bulle. Rota, Inschrift: <diploPart>sanctus Petrus | sanctus Paulus | Alex | ander | pape |III</diploPart>, Devise: <diploPart>Vias tuas, domine, demonstra michi</diploPart>.</p>
+               <p>Originalüberlieferung heute nicht mehr erhalten. Der Druck von Bonelli aus dem 18. Jahrhundert bildet die Inschrift und Devise der Rota ab, macht aber keine Angaben zur Bulle. </p><p>Rota, Inschrift: <diploPart cert="high" type="rota" xml:space="default">s(an)c(tu)s Petrus | s(an)c(tu)s Paulus | Alex | ander | P(A)P(A) | III.</diploPart>, Devise: <diploPart cert="high" type="rota" xml:space="default">Vias tuas domine demonstra michi</diploPart>.</p>
             </diploDesc>
          </div>
          <div type="commentary">
             <head>Sachkommentar</head>
-            <p>Das Stift St. Michael wurde um 1144/1145 durch die Grafen von Eppan mit Unterstützung durch Bischof Altmann von Trient an der Etsch gegründet und am 29. September 1145 geweiht (vgl.<bibl> Bonelli, Notizie 2, S. 391-392, Nr. 21</bibl>). St. Michael war, wie auch Neustift bei Brixen und das Stift Au bei Gries-Bozen, durch die unter Erzbischof Konrad I. von Salzburg nach Südtirol ausstrahlenden Salzburger Regularkanonikerreform beeinflusst.</p>
+            <p>Das Augustiner-Chorherrenstift St. Michael an der Etsch wurde um 1144/1145 durch die Grafen von Eppan mit Unterstützung durch <persName>Altmann, den Bischof von Trient,</persName> an der Etsch gegründet und am 29. September 1145 geweiht (vgl.<bibl> Bonelli, Notizie 2, S. 391-392, Nr. 21</bibl>). </p><p>Das Stift war wie das <orgName>Augustiner-Chorherrenstift Neustift</orgName> (D. Brixen) bei Brixen und das <orgName>Augustiner-Chorherrenstift Au</orgName> (D. Trient) bei Gries-Bozen durch die unter <persName>Konrad I., dem Erzbischof von Salzburg,</persName> nach Südtirol ausstrahlenden Salzburger Regularkanonikerreform beeinflusst (vgl. ##).</p>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>
             <listBibl>
-               <bibl>[Werk 1]</bibl>
-               <bibl>[Werk 2]</bibl>
+               <bibl>-</bibl>
             </listBibl>
          </div>
          <div type="note">

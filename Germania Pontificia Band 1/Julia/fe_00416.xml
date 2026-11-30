@@ -2,7 +2,7 @@
    <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
    <teiHeader>
       <fileDesc><titleStmt><title>fe_00416</title><respStmt><resp>Datenquelle</resp><persName>JB</persName></respStmt>
-            <respStmt><resp when="2026">Encoding</resp><persName>JB</persName></respStmt>
+            <respStmt><resp when="2026">Encoding</resp><persName>JB, NW, MG</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -12,22 +12,21 @@
          </publicationStmt>
          <sourceDesc>
             <bibl>Germ. Pont. 1, S. 367, Nr. 13</bibl><bibl type="jaffe">12857</bibl>
-            <bibl>[Weiteres Konkordanzregest]</bibl>
             <!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind -->
             <diploDesc>
                <p><authen type="formula" n="na">
                      <p>-</p>
                      <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
                   </authen></p>
-               <issued><placeName>(Venedig)</placeName><date type="issued" notBefore="1177-06-14" notAfter="1177-06-14">(1177 Jun. 14)</date>
+               <issued><placeName>(Venedig)</placeName><date type="issued" when="1177-06-14">(1177 Jun. 14)</date>
                   <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
                </issued>
                <p><legalActor type="issuer">(Alexander III.)</legalActor></p>
-               <p><legalActor type="recipient">(Adalbert), Erzbischof von Salzburg</legalActor></p>
+               <p><legalActor type="recipient">(Adalbert,) Erzbischof von Salzburg</legalActor></p>
                <!-- kann enthalten: persName/orgName, ggf roleName -->
                <p><objectType n="">Papsturkunde, Litterae cum filo canapis</objectType></p>
                <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
-               <p><objectType n="">Anweisung, Wiederherstellung von Recht</objectType></p><p><objectType n="">Alexander III., Urheber</objectType></p>
+               <p><objectType n="">Anweisung, Wiederherstellung von Recht</objectType></p>
                <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
             </diploDesc>
          </sourceDesc>
@@ -45,7 +44,7 @@
       <body>
          <div type="abstract">
             <head>Abstract</head>
-            <p><legalActor><persName>Alexander III.</persName> </legalActor>weist <legalActor><persName>Adalbert, Erzbischof von Salzburg</persName></legalActor>, an, H., C. und deren Söhne zu ermahnen, das den Brüdern des Benediktinerklosters Tegernsee (D. Freising) gehörende Allodialgut in den Salinen zurückzugeben, gegebenenfalls unter Androhung der Exkommunikation. </p>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>(Alexander III.)</persName></legalActor> weist <legalActor cert="high" type="recipient" xml:space="default"><persName>(Adalbert,) den Erzbischof von Salzburg,</persName></legalActor> an, <persName>H.</persName>, <persName>C.</persName> und deren Söhne zu ermahnen, das dem <orgName>Benediktinerkloster Tegernsee</orgName> (D. Freising) gehörende Allodialgut in den Salinen zurückzugeben, gegebenenfalls unter Androhung der Exkommunikation.</p>
          </div>
 
          <div>
@@ -72,30 +71,24 @@
          </div>
          <div type="decretals">
             <head>Dekretalen</head>
-            <listBibl>
-               <bibl>-</bibl>
-               <bibl/>
-            </listBibl>
+            <listBibl><bibl>-</bibl></listBibl>
          </div>
          <div type="historiography">
             <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
-            <listBibl>
-               <bibl>-</bibl>
-               <bibl/>
-            </listBibl>
+            <listBibl><bibl>-</bibl></listBibl>
          </div>
          <div type="editions">
             <head>Editionen</head>
             <listBibl>
                <bibl>Plechl, Tegernseer Briefsammlung, S. 281-282, Nr. 252</bibl>
-               <bibl>Pez, Thesaurus anecdotorum VI, 1, S. 396, Nr. 12</bibl>
+               <bibl>Pez, Thesaurus anecdotorum 6, 1, S. 396, Nr. 12</bibl>
             </listBibl>
          </div>
          <div type="regesta">
             <head>Regesten</head>
             <listBibl>
                <bibl>JL 12857</bibl>
-               <bibl>Germ. Pont. 1, S. 367, Nr. 13</bibl><bibl>Plechl, Studien 3, S. 407-408, Nr. 290</bibl>
+               <bibl>Germ. Pont. 1, S. 367, Nr. 13</bibl><bibl/><bibl>Plechl, Studien 3, S. 407-408, Nr. 290</bibl>
             </listBibl>
          </div>
          <div>
@@ -106,7 +99,7 @@
          </div>
          <div type="commentary">
             <head>Sachkommentar</head>
-            <p>Das Kloster Tegernsee besaß in den Salinen bei Bad Reichenhall ein Allod, das die Brüder H. und C. sowie deren Söhne widerrechtlich in Besitz genommen hatten. Die beiden Brüder lassen sich nicht näher identifizieren. Alexander III. beauftragte schließlich den Propst von St. Zeno in Reichenhall zu überprüfen, ob seinen Anweisungen Folge geleistet wird (Germ. Pont. 1, S. 367-368, Nr. *14; ##FE Nr. 00417##). Vgl. Plechl, Studien 3, S. 410-411.</p>
+            <p>Das Benediktinerkloster Tegernsee besaß in den Salinen bei Bad Reichenhall ein Allod, das die Brüder H. und C. sowie deren Söhne widerrechtlich in Besitz genommen hatten. Die beiden Brüder lassen sich nicht näher identifizieren. </p><p>Alexander III. beauftragte schließlich den Propst des Augustiner-Chorherrenstifts St. Zeno in Reichenhall damit, zu überprüfen, ob seinen Anweisungen Folge geleistet wird (vgl. <bibl>Germ. Pont. 1, S. 367-368, Nr. *14</bibl>; ##FE Nr. 00417##). Vgl. hierzu <bibl>Plechl, Studien 3, S. 410-411</bibl>.</p>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>

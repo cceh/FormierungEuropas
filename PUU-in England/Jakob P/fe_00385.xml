@@ -7,7 +7,7 @@
                <resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp>
                <persName>JP</persName>
             </respStmt>
-           <respStmt><resp when="2024">Encoding:</resp><persName>[Vorname und Nachname der Überarbeiter*in/Auszeichnung]</persName></respStmt>
+           <respStmt><resp when="2024">Encoding:</resp><persName>JP, IB, CH</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -16,14 +16,15 @@
             </availability>
          </publicationStmt>
          <sourceDesc>
-            <bibl>PUU England 1, S. 438-439, Nr. 166</bibl><bibl type="jaffe">-</bibl>
+            <bibl type="main">PUU England 1, S. 438-439, Nr. 166</bibl><bibl type="jaffe">-</bibl>
             <diploDesc><p><authen type="formula" n="na">
-               <p>[-]</p>
+               <p>-</p>
                <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
-            </authen></p><p><issued><placeName>Laterano</placeName><date type="issued" notBefore="1178-05-29" notAfter="1179-05-29">(1178—79) Mai 29</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
+            </authen></p><p><issued><placeName>Lateran</placeName><date type="issued" when="1178-05-29">(1178—1179) Mai 29</date><date type="issued" when="1179-05-29"/> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
                </issued></p>
                <p><legalActor type="issuer">Alexander III.</legalActor></p>
-               <p> <legalActor type="recipient">Prior und Kanoniker des Augustinerpriorats Stone</legalActor></p> <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p> <legalActor type="recipient">Augustinerpriorat Stone</legalActor></p> 
+                <p> <legalActor type="recipient">Prior des Augustinerpriorats Stone</legalActor></p><!-- kann enthalten: persName/orgName, ggf roleName -->
                <p><objectType n="">Papsturkunde, litterae cum serico</objectType></p>
                <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
 <!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
@@ -40,17 +41,17 @@
    <text>
       <body>
          <div type="abstract"><head>Abstract:</head>
-            <p>Alexander III. bestätigt auf Bitten des Priors und der Kanoniker von Stone (D. Coventry)  den Besitz der Kirchen von Bradeley und Dilhorne mit ihren Pertinenzen sowie die ihnen von den Diözesanbischöfen (von Coventry) und anderen Personen verliehenen Freiheiten und Immunitäten.<list><item>Schlussformeln: Perturbationsformel, Sanctio negativa.</item></list></p>
+            <p><persName>Alexander III.</persName> verleiht dem <orgName>Augustinerpriorat Stone</orgName> (D. Coventry) ein Privileg, bestätigt die folgenden Besitzungen und gewährt die folgenden Rechte:</p><p><list><item>die Kirchen von <placeName>Bradeley</placeName> und <placeName>Dilhorne</placeName> sowie die ihnen von den Diözesanbischöfen und anderen Personen verliehenen Freiheiten und Immunitäten</item><item>Perturbationsverbot</item></list>Schlussformel: Sanctio negativa</p>
          </div>
          <div><head>Incipit:</head><diploPart type="incipit" xml:lang="lat">Iustis petentium desideriis dignum est</diploPart></div>
-         <div><head>Datatio:</head><diploPart type="datatio">Dat. Lat. IIII kal. iunii</diploPart></div>
+         <div><head>Datatio:</head><diploPart type="datatio">Dat. Lat. IIII kal. iunii.</diploPart></div>
          <div type="msSources">
              <head>Handschriftliche Überlieferung</head>
             <div>
             <listBibl>   
-               <bibl>Original: -</bibl>
-               <bibl>Kopie: Chartular von Stone, British Library Cotton MS Vespasian E  XXIV  fol. 17, (13. Jh.).</bibl><bibl>Kopie: Transkription von David Casley (1734): in British Library Stowe MS 943, fol. 36. </bibl>
-               <bibl>[ggf. Druck]</bibl>
+               <bibl type="original">-</bibl>
+               <bibl type="msCopy">Chartular von Stone (1230-1499), British Library, Cotton MS Vespasian E  XXIV, fol. 17</bibl><bibl type="msCopy">Transkription von David Casley (1734) London, British Library, Stowe MS 943, fol. 36</bibl>
+               <bibl type="print">[ggf. Druck]</bibl>
             </listBibl>
          </div>
          </div>
@@ -77,12 +78,18 @@
          <div type="regesta">
             <head>Regesten</head> <!-- Konkordanzregesten -->
             <listBibl>
-               <bibl>Chart. Stone, S. 15. </bibl>
+               <bibl>Chart. Stone, S. 15</bibl>
             </listBibl>
+         </div>
+         <div>
+            <head>Diplomatischer Kommentar</head>
+            <diploDesc>
+               <p>Holtzmann datiert die vorliegende Urkunde aufgrund einer von <persName>Kardinalpriester Manfred von S. Cecilia</persName> ausgestellten Urkunde bezüglich der Kirche von Bradeley in die späten 1170er Jahre (vgl.<bibl> PUU England 1, S. 399-400, Nr. 130 u. S. 438</bibl>).</p>
+            </diploDesc>
          </div>
          <div type="commentary">
             <head>Sachkommentar</head>
-            <p/><p>Holtzmann datiert diese Urkunde aufgrund einer Vorurkunde bezüglich der Kirche von Bradeley (PUU England 1, S. 399-400, Nr. 130) auf die späten 1170er Jahre. </p>
+            <p/>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>
@@ -93,7 +100,7 @@
          </div>
          <div type="note">
             <head>Notizen</head>
-            <p>Alexander episcopus seruus seruorum Dei. Dilectis filiis prioriet canonicis ecclesie de Stanis salutem et apostolicam benedictionem.Iustis petentium desideriis dignum est nos facilem prebere con-sensum et uota, que a rationis tramite non discordant, effectuprosequente complere. Eapropter, dilecti in domino filii, uestrisiustis postulationibus grato eoneurrentes assensu ecclesiam de Bra-deleia et ecclesiam de Duluernia cum pertinentiis suis, sicut eascanonice ac pacifice possidetis, libertates quoque et immunitates adiocesanis episcopis uel ab aliis rationabiliter uobis collatas uobiset ecclesie uestre auctoritate apostolica confirmamus et presentisscripti patrocinio communimus. Statuentes, ut nulli omnino etc.Si quis autem etc. Dat. Lat. IUI kal. iunii</p>
+            <p>Nach Endkorrektur löschen:</p><p/><p/><p>Alexander episcopus seruus seruorum Dei. Dilectis filiis prioriet canonicis ecclesie de Stanis salutem et apostolicam benedictionem.Iustis petentium desideriis dignum est nos facilem prebere con-sensum et uota, que a rationis tramite non discordant, effectuprosequente complere. Eapropter, dilecti in domino filii, uestrisiustis postulationibus grato eoneurrentes assensu ecclesiam de Bra-deleia et ecclesiam de Duluernia cum pertinentiis suis, sicut eascanonice ac pacifice possidetis, libertates quoque et immunitates adiocesanis episcopis uel ab aliis rationabiliter uobis collatas uobiset ecclesie uestre auctoritate apostolica confirmamus et presentisscripti patrocinio communimus. Statuentes, ut nulli omnino etc.Si quis autem etc. Dat. Lat. IUI kal. iunii</p>
          </div>
       </body>
    </text>

@@ -1,11 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
-<TEI source="formierung-europas_pontificia" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
    <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
    <teiHeader>
       <fileDesc><titleStmt><title>fe_00251</title><respStmt><resp>Datenquelle</resp><persName>NW</persName></respStmt>
-            <respStmt><resp when="2026">Encoding</resp><persName>NW, JB</persName></respStmt>
+            <respStmt><resp when="2026">Encoding</resp><persName>NW, JB, MG</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -48,7 +45,7 @@
       <body>
          <div type="abstract">
             <head>Abstract</head>
-            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName></legalActor> gewährt auf Bitten des <legalActor cert="high" type="recipient" xml:space="default"><persName>Abts Werner</persName></legalActor> dem <legalActor cert="high" type="beneficiary" xml:space="default"><orgName>Benediktinerkloster St. Lambrecht</orgName></legalActor> (D. Graz-Seckau) nach dem Vorbild seiner Vorgänger <persName>Paschalis II.</persName>, <persName>Honorius II.</persName> und <persName>Eugen III.</persName> folgende Rechte:<list>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName></legalActor> gewährt auf Bitten des <legalActor cert="high" type="recipient" xml:space="default"><persName>Abts Werner</persName></legalActor> dem <legalActor cert="high" type="beneficiary" xml:space="default"><orgName>Benediktinerkloster St. Lambrecht</orgName></legalActor> (D. Salzburg) nach dem Vorbild seiner Vorgänger <persName>Paschalis II.</persName>, <persName>Honorius II.</persName> und <persName>Eugen III.</persName> folgende Rechte:<list>
                   <item>die Aufnahme in den apostolischen Schutz.</item><item>die Bestätigung aller Besitzungen und Güter, die das Kloster in der Gegenwart besitzt beziehungsweise in der Zukunft rechtmäßig erwerben wird, darunter einige namentlich genannte Besitzungen und unter Nennung der jeweiligen Stifter.</item><item>das freie Begräbnisrecht.</item><item>die freie Wahl des Abts gemäß der Regel des hl. Benedikt. Es obliegt dem Papst, den Elekten zu bestätigen.</item></list></p>
             <p>Ferner legt er fest:<list><item>dass Altar- und Kirchweihen und das heilige Öl vom Erzbischof von Salzburg zu empfangen sind, sofern dieser in der Gnade des apostolischen Stuhls steht. Andernfalls steht es den Mönchen frei, einen ihnen genehmen Bischof um die Spende der Sakramente zu ersuchen.</item><item>dass weder der Erzbischof von Salzburg noch der Abt des Klosters die Güter des Klosters ohne die Zustimmung der leitenden Brüder (<diploPart>meliores fratres</diploPart>) anderen als Lehen auftragen oder sie anderweitig entfremden dürfen.</item><item>das Perturbationsverbot.</item></list></p>
             <p>Schlussformeln: Sanctio negativa und positiva.</p>
@@ -103,7 +100,7 @@
          <div>
             <head>Diplomatischer Kommentar</head>
             <diploDesc>
-               <p>Die Indiktion ist einen Zähler zu hoch angegeben, eigentlich müsste im Jahr 1178 die 11. Indiktion stehen. Rota; Inschrift: <diploPart cert="high" type="rota" xml:space="default">S(an)c(tu)s PETRUS | S(an)c(tu)s PAULUS | ALEXA | NDER p(a)p(a) III.</diploPart>; Devise fehlt.</p><p>Bulle an gelben und roten Seidenfäden; Avers-Seite: <diploPart>ALEX | ANDER | P(A)P(A) III.</diploPart>; Revers-Seite: <diploPart>S(anctus) PA(ULUS) S(anctus) PE(TRUS)</diploPart>, samt Portäts der Apostelfürsten. Die Edition von Josef von Zahn im ersten Band des Urkundenbuches der Steiermark gibt die Schreibweise der Kardinalpriester nicht immer korrekt an: statt <diploPart>Pamachii </diploPart>liest er <diploPart>Pimachii </diploPart>(vermutlich da das "a" in der Falz steht) und statt <diploPart>Vivianus</diploPart> liest er <diploPart>UUaarus </diploPart>(vgl. <bibl>UB Steiermark 1, S. 561</bibl>).</p>
+               <p>Die Indiktion ist einen Zähler zu hoch angegeben, eigentlich müsste im Jahr 1178 die 11. Indiktion stehen. Rota; Inschrift: <diploPart cert="high" type="rota" xml:space="default">S(an)c(tu)s PETRUS | S(an)c(tu)s PAULUS | ALEXA | NDER p(a)p(a) III.</diploPart>; Devise fehlt.</p><p>Bulle an gelben und roten Seidenfäden; Avers-Seite: <diploPart>ALEX | ANDER | P(A)P(A) III.</diploPart>; Revers-Seite: <diploPart>S(anctus) PA(ULUS) S(anctus) PE(TRUS)</diploPart>, samt Portäts der Apostelfürsten. Die Edition von Josef von Zahn im ersten Band des Urkundenbuches der Steiermark gibt die Schreibweise der Kardinalpriester nicht immer korrekt an: statt <diploPart>Pamachii </diploPart>liest er <diploPart>Pimachii </diploPart>(vermutlich da das "a" in der Falz steht) und statt <diploPart>Vivianus</diploPart> liest er <diploPart>Uuaarus </diploPart>(vgl. <bibl>UB Steiermark 1, S. 561</bibl>).</p>
             </diploDesc>
          </div>
          <div type="commentary">

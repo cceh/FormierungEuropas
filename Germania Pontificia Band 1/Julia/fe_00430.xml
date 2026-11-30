@@ -1,11 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
-<TEI source="formierung-europas_pontificia" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
    <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
    <teiHeader>
       <fileDesc><titleStmt><title>fe_00430</title><respStmt><resp>Datenquelle</resp><persName>JB</persName></respStmt>
-            <respStmt><resp when="2026">Encoding</resp><persName>JB</persName></respStmt>
+            <respStmt><resp when="2026">Encoding</resp><persName>JB, NW</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -15,14 +12,13 @@
          </publicationStmt>
          <sourceDesc>
             <bibl>Germ. Pont. 1, S. 408, Nr. 1</bibl><bibl type="jaffe">12339</bibl>
-            <bibl>[Weiteres Konkordanzregest]</bibl>
             <!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind -->
             <diploDesc>
                <p><authen type="formula" n="na">
                      <p>-</p>
                      <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
                   </authen></p>
-               <issued><placeName>Anagni</placeName><date type="issued" notBefore="1174-01-30" notAfter="1174-01-30">1174 Jan. 30</date>
+               <issued><placeName>Anagni</placeName><date type="issued" when="1174-01-30">1174 Jan. 30</date>
                   <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
                </issued>
                <p><legalActor type="issuer">Alexander III.</legalActor></p>
@@ -30,7 +26,7 @@
                <!-- kann enthalten: persName/orgName, ggf roleName -->
                <p><objectType n="">Papsturkunde, feierliches Privileg</objectType></p>
                <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
-               <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p><p><objectType n="">Alexander III., Urheber</objectType></p>
+               <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
                <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
             </diploDesc>
          </sourceDesc>
@@ -48,8 +44,9 @@
       <body>
          <div type="abstract">
             <head>Abstract</head>
-            <p><legalActor><persName>Alexander III.</persName> </legalActor>gewährt auf Bitten des <legalActor><persName>Propstes Heinrich</persName></legalActor> dem <legalActor><orgName>Augustiner-Chorherrenstift Au</orgName></legalActor> (<diploPart>Owe Pozani</diploPart>) (D. Trient) folgende Rechte: <list>
-                  <item>die Aufnahme in den apostolischen Schutz mitsamt allem, was der selige Arnulf und seine Gattin Mathilde, die Gründer des Ortes, ihr gestiftet haben.</item><item>Bestätigung aller Besitzungen und Güter, die das Stift in der Gegenwart rechtmäßig besitzt beziehungsweise in der Zukunft rechtmäßig erwerben wird, darunter einige namentlich genannte Besitzungen.</item><item>das freie Begräbnisrecht.</item><item>Befreiung des Stifts vom allgemeinen Interdikt.</item><item>Befreiung vom Novalzehnten für Eigenbau und für Tierfutter.</item><item>das Perturbationsverbot.</item></list>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName> </legalActor>gewährt auf Bitten des <legalActor cert="high" type="recipient" xml:space="default"><persName>Propsts Heinrich</persName></legalActor> dem <legalActor cert="high" type="beneficiary" xml:space="default"><orgName>Augustiner-Chorherrenstift Au</orgName></legalActor> (<diploPart>Owe Pozani</diploPart>) (D. Trient) folgende Rechte:<list>
+                  <item>die Aufnahme in den apostolischen Schutz mitsamt allem, was der selige <persName>Graf Arnulf</persName> und seine Gattin <persName>Mathilde</persName>, die Gründer des Stifts, diesem gestiftet haben.</item><item>die Bestätigung aller Besitzungen und Güter, die das Stift in der Gegenwart rechtmäßig besitzt beziehungsweise in der Zukunft rechtmäßig erwerben wird, darunter einige namentlich genannte Besitzungen.</item><item>das freie Begräbnisrecht.</item><item>die Befreiung des Stifts vom allgemeinen Interdikt.</item><item>die Befreiung vom Novalzehnten für Eigenbau und für Tierfutter.</item></list>
+                  Ferner legt er fest:<list><item>das Perturbationsverbot.</item></list>
                   Schlussformeln: Sanctio negativa und positiva.
                </p>
          </div>
@@ -60,19 +57,19 @@
          <div>
             <head>Subscriptiones</head>
             <diploPart type="subscriptio" xml:lang="lat"><list>
-                  <item>(R.) Ego Alexander catholice ecclesie episcopus subscripsi. (BV.).</item><item>Ego Hubaldus Hostiensis episcopus subscripsi.</item><item>Ego Bernardus Portuensis et sancte Rufine episcopus subscripsi.</item><item>Ego Iohannes presbyter cardinalis tituli sancte Anastasie subscripsi.</item><item>Ego Guillelmus presbyter cardinalis tituli sancti Petri ad Vincula subscripsi.</item><item>Ego Boso presbyter cardinalis sancte Pudentiane tituli Pastoris subscripsi.</item><item>Ego Petrus presbyter cardinalis tituli sancti Laurentii in Damaso subscripsi.</item><item>Ego Iohannes presbyter cardinalis tituli sancti Marci subscripsi.</item><item>Ego Manfredus presbyter cardinalis tituli sancte Cecilie subscripsi.</item><item>Ego Petrus presbyter cardinalis tituli sancti Crisogoni subscripsi.</item><item>Ego Oddo diaconus cardinalis sancti Nicholai in Carcere Tulliano subscripsi.</item><item>Ego Cinthyus diaconus cardinalis sancti Adriani subscripsi.</item><item>Ego Hugo Bononiensis diaconus cardinalis sancti Eustachii iuxta templum Agrippe subscripsi.</item><item>Ego Vitellius diaconus cardinalis sancti Sergii et Bachi subscripsi.</item>
+                  <item>(R.) Ego Alexander catholice ecclesie episcopus subscripsi. (BV.)</item><item>Ego <persName>Hubaldus Hostiensis episcopus</persName> subscripsi.</item><item>Ego <persName>Bernardus Portuensis et sancte Rufine episcopus</persName> subscripsi.</item><item>Ego <persName>Iohannes presbyter cardinalis tituli sancte Anastasie</persName> subscripsi.</item><item>Ego <persName>Guillelmus presbyter cardinalis tituli sancti Petri ad Vincula</persName> subscripsi.</item><item>Ego <persName>Boso presbyter cardinalis sancte Pudentiane tituli Pastoris</persName> subscripsi.</item><item>Ego <persName>Petrus presbyter cardinalis tituli sancti Laurentii in Damaso</persName> subscripsi.</item><item>Ego <persName>Iohannes presbyter cardinalis tituli sancti Marci</persName> subscripsi.</item><item>Ego <persName>Manfredus presbyter cardinalis tituli sancte Cecilie</persName> subscripsi.</item><item>Ego <persName>Petrus presbyter cardinalis tituli sancti Crisogoni</persName> subscripsi.</item><item>Ego <persName>Oddo diaconus cardinalis sancti Nicholai in Carcere Tulliano</persName> subscripsi.</item><item>Ego <persName>Cinthyus diaconus cardinalis sancti Adriani</persName> subscripsi.</item><item>Ego <persName>Hugo Bononiensis diaconus cardinalis sancti Eustachii iuxta templum Agrippe</persName> subscripsi.</item><item>Ego <persName>Vitellius diaconus cardinalis sancti Sergii et Bachi</persName> subscripsi.</item>
                </list></diploPart>
          </div>
          <div>
-            <head>Datatio</head><diploPart type="datatio">Datum Anagnie per manum <persName>Gratiani sancte Romane ecclesie subdiaconi et notarii</persName>, III. Kalendas Februarii, indictione VII, incarnationis Dominice anno MCLXXIII, pontificatus vero domni Alexandri pape III, anno XV.</diploPart>
+            <head>Datatio</head><diploPart type="datatio">Datum Anagnie per manum <legalActor cert="high" type="notary" xml:space="default"><persName>Gratiani sancte Romane ecclesie subdiaconi et notarii</persName></legalActor>, III. Kalendas Februarii, indictione VII, incarnationis Dominice anno MCLXXIII, pontificatus vero domni Alexandri pape III, anno XV.</diploPart>
          </div>
          <div type="msSources">
             <head>Frühester Überlieferungsträger</head>
             <div>
                <listBibl>
                   <bibl type="original">Nürnberg, Germanisches Nationalmuseum, Perg. Urk. 1174 I 30; digital verfügbar unter: https://urkundenrepositorium.uni-marburg.de/entities/urkunde/49f5e89a-cf77-4d92-94f9-b1adbde3a5ed</bibl>
-                  <bibl type="msCopy">[handschriftliche Kopie]</bibl>
-                  <bibl type="print">[Druck]</bibl>
+                  <bibl type="msCopy">Stiftsarchiv Muri-Gries, Kopialbuch des Augustiner-Chorherrenstifts Au-Gries (aus dem Jahr 1519), Litt. A. Ser. I. tit. I. fasc. I. num.16 a., fol. 29r-30r </bibl>
+                  <bibl type="print">-</bibl>
                </listBibl>
             </div>
          </div>
@@ -80,21 +77,20 @@
             <head>Dekretalen</head>
             <listBibl>
                <bibl>-</bibl>
-               <bibl/>
+               
             </listBibl>
          </div>
          <div type="historiography">
             <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
             <listBibl>
                <bibl>-</bibl>
-               <bibl/>
             </listBibl>
          </div>
          <div type="editions">
             <head>Editionen</head>
             <listBibl>
                <bibl>Bonelli, Notizie 3, S. 168-170</bibl>
-               <bibl>UB Tirol 1, S. 167-168, Nr. 336</bibl>
+               <bibl>UB Tirol 1, 1, S. 167-168, Nr. 336</bibl>
             </listBibl>
          </div>
          <div type="regesta">
@@ -107,18 +103,17 @@
          <div>
             <head>Diplomatischer Kommentar</head>
             <diploDesc>
-               <p>Rota, Inschrift: <diploPart>sanctus Petrus | sanctus Paulus | Alex | ander | pape |III</diploPart>, Devise: <diploPart>Vias tuas, domine, demonstra michi</diploPart>.  Bulle an gelben Seidenfäden. Aufschrift auf der Aversseite: <diploPart>Alex | ander papa III</diploPart>, auf der Reversseite sind die Köpfe der Apostelfürsten Petrus und Paulus abgebildet. Das Original gibt die Datierung mit dem Jahr 1173, 7. Indiktion, 30. Januar, 15. Pontifikatsjahr Alexanders III. an. Im Urkundenbuch Tirol ist die Jahreszahl ohne weitere Erklärung auf das Jahr MCLXXIIII korrigiert (vgl. <bibl>UB Tirol 1, S. 168</bibl>). Die Datierung des vorliegenden Stücks auf das Jahr 1174 ist mit dem in der päpstlichen Kanzlei verwendeten Annunziationsstil (25.3.) für den Jahresanfang zu erklären, dieser passt auch zur angegebenen 7. Indiktion und dem 15. Pontifikatsjahrs Alexanders III. (vgl. <bibl>Germ. Pont. 1, S. 408, Nr. 1</bibl>).</p>
+               <p>Rota, Inschrift: <diploPart cert="high" type="rota" xml:space="default">s(an)c(tu)s PETRUS | s(an)c(tu)s PAULUS | ALEXA | NDER | p(a)p(a) | III</diploPart>, Devise: <diploPart cert="high" type="rota" xml:space="default">Vias tuas domine demonstra michi</diploPart>. </p><p>Bulle an gelben Seidenfäden. Aufschrift auf der Aversseite: <diploPart>ALEX | ANDER | P(A)P(A) III</diploPart>, auf der Reversseite sind die Köpfe der Apostelfürsten Petrus und Paulus abgebildet. </p><p>Das Original gibt die Datierung mit dem Jahr 1173, 7. Indiktion, 30. Januar, 15. Pontifikatsjahr Alexanders III. an. Im Tiroler Urkundenbuch ist die Jahreszahl ohne weitere Erklärung auf das Jahr 1174 korrigiert worden (vgl. <bibl>UB Tirol 1, 1, S. 168</bibl>). Die Datierung des vorliegenden Stücks auf das Jahr 1174 ist mit dem in der päpstlichen Kanzlei verwendeten Annunziationsstil (25.3.) für den Jahresanfang zu erklären, dieser passt auch zur angegebenen 7. Indiktion und dem 15. Pontifikatsjahrs Alexanders III. (vgl. <bibl>Germ. Pont. 1, S. 408, Nr. 1</bibl>).</p>
             </diploDesc>
          </div>
          <div type="commentary">
             <head>Sachkommentar</head>
-            <p>Das Stift Au wurde um das Jahr 1160 durch den Graf Arnulf und seine Frau Mathilde als Kanonikerstift bei Bozen in den Eisackauen gegründet. Es war wie die Stifte St. Michael an der Etsch und Neustift bei Brixen durch die unter Erzbischof Konrad I. von Salzburg nach Südtirol ausstrahlenden Salzburger Regularkanonikerreform beeinflusst. Aufgrund der Lage in den Eisackauen wurde das Kloster mehrfach überflutet. Die Überschwemmung im Jahr 1405/1406 führte schließlich zum Umzug der Chorherren in deie Burg Gries. Das Privileg Alexanders III. wird durch Papst Urban III. am 11. April 1186 (Germ. Pont. 1, S. 409, Nr. 3; JL 15582) bestätigt.</p>
+            <p>Das Stift Au wurde um das Jahr 1160 durch Graf Arnulf und seine Frau Mathilde als Kanonikerstift bei Bozen in den Eisackauen gegründet. Es war wie das <orgName>Augustiner-Chorherrenstift St. Michael an der Etsch</orgName> (D. Trient) und das <orgName>Augustiner-Chorherrenstift Neustift</orgName> (D. Brixen) bei Brixen durch die unter <persName>Konrad I., dem Erzbischof von Salzburg,</persName> nach Südtirol ausstrahlenden Salzburger Regularkanonikerreform beeinflusst. Aufgrund der Lage in den Eisackauen wurde das Stift mehrfach überflutet. Die Überschwemmung im Jahr 1405/1406 führte schließlich zum Umzug der Chorherren in die Burg Gries (vgl. ##). </p><p>Das Privileg Alexanders III. wird durch <persName>Urban III.</persName> am 11. April 1186 bestätigt (vgl. <bibl>Germ. Pont. 1, S. 409, Nr. 3</bibl>; <bibl>JL 15582</bibl>).</p>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>
             <listBibl>
                <bibl>Landi/Hungerbühler, Augustiner-Chorherrenstift Au-Gries, S. 205-222</bibl>
-               <bibl>[Werk 2]</bibl>
             </listBibl>
          </div>
          <div type="note">
