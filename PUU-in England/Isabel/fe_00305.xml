@@ -1,39 +1,112 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
-<TEI source="formierung-europas_puu-in" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <!-- Ordnername hier ergänzen -->
+<TEI source="formierung-europas_puu-in" xmlns="http://www.tei-c.org/ns/1.0"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <!-- Ordnername hier ergänzen -->
    <teiHeader>
-      <fileDesc><titleStmt><title>fe_00305</title><respStmt><resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp><persName>IB</persName></respStmt><respStmt><resp when="2024">Encoding:</resp><persName>IB</persName></respStmt></titleStmt>
+      <fileDesc>
+         <titleStmt>
+            <title>fe_00305</title>
+            <respStmt>
+               <resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp>
+               <persName>IB</persName>
+            </respStmt>
+            <respStmt>
+               <resp when="2024">Encoding</resp>
+               <persName>IB, FL</persName>
+            </respStmt>
+         </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
-            <idno>PUU England 1, S. 344-345, Nr. 83</idno><availability>
+            <idno>PUU England 1, S. 344-345, Nr. 83</idno>
+            <availability>
                <licence>Lizenz</licence>
             </availability>
          </publicationStmt>
          <sourceDesc>
-            <bibl>PUU England 1, S. 344-345, Nr. 83</bibl><bibl type="jaffe">-</bibl>
-            <diploDesc><p><authen type="formula" n=""><p>-</p><!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel --></authen><issued><placeName>Anagni</placeName><date type="issued" when="1160-11-23">(1160) Nov. 23</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
-               </issued></p>
-               <p><legalActor type="issuer">Alexander III.</legalActor></p>
-               <p><legalActor type="recipient">R(oger), Erzbischof von York</legalActor></p><p><legalActor type="recipient">Archidiakone und Dekane des Erzbistums York</legalActor></p><p><legalActor type="recipient">H(ugo), Bischof von Durham</legalActor></p><p><legalActor type="recipient">Archidiakone und Dekane des Bistums Durham</legalActor></p> <!-- kann enthalten: persName/orgName, ggf roleName -->
-               <p><objectType n="">Papsturkunde, litterae cum filo canapis</objectType></p><p><objectType n="">Anweisung, Einhaltung von Recht</objectType></p>
-<!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
-            <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>--></diploDesc>
+            <bibl type="jaffe">-</bibl>
+            <bibl type="main">PUU England 1, S. 344-345, Nr. 83</bibl>        
+            <diploDesc>
+               <p>
+                  <authen type="formula" n="na">
+                     <p>-</p>
+                     <!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel -->
+                  </authen>
+                  <issued>
+                     <placeName>Anagni</placeName>
+                     <date type="issued" when="1160-11-23">(1160) Nov. 23</date>
+                     <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
+                  </issued>
+               </p>
+               <p>
+                  <legalActor type="issuer">Alexander III.</legalActor>
+               </p>
+               <p>
+                  <legalActor type="recipient">R(oger), Erzbischof von York</legalActor>
+               </p>
+               <p>
+                  <legalActor type="recipient">Archidiakone und Dekane des Erzbistums
+                     York</legalActor>
+               </p>
+               <p>
+                  <legalActor type="recipient">H(ugo), Bischof von Durham</legalActor>
+               </p>
+               <p>
+                  <legalActor type="recipient">Archidiakone und Dekane des Bistums
+                     Durham</legalActor>
+               </p>
+               <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p>
+                  <objectType n="">Papsturkunde, litterae cum filo canapis</objectType>
+               </p>
+               <p>
+                  <objectType n="">Anweisung, Einhaltung von Recht</objectType>
+               </p>
+               <!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
+            <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>-->
+            </diploDesc>
          </sourceDesc>
       </fileDesc>
-      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+      <xenoData>
+         <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+            xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+            xmlns:as="http://www.w3.org/ns/activitystreams#"
+            xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#"
+            xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/"
+            xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#"
+            xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/"
+            xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#"
+            xmlns:bf="http://www.openlinksw.com/schemas/bif#"
+            xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#"
+            xmlns:org="http://www.w3.org/ns/org#"/>
+      </xenoData>
+      <profileDesc>
          <langUsage>
             <language ident="ger">German</language>
             <language ident="lat">Latin</language>
             <language ident="en-GB">English</language>
-         </langUsage></profileDesc>
+         </langUsage>
+      </profileDesc>
    </teiHeader>
    <text>
       <body>
-         <div type="abstract"><head>Abstract:</head>
-            <p>Alexander III. fordert <persName>R(oger), Erzbischof von York</persName>, und <persName>H(ugo), Bischof von Durham</persName>, sowie die Archidiakone und Dekane in ihren Diözesen auf:<list><item>ihre Pfarrmitglieder von der Belästigung der <orgName>Mönche des <orgName>Zisterzienserklosters Rievaulx</orgName></orgName> abzuhalten</item><item>alle, die das Gebot missachten, zu Wiedergutmachung und Genugtuung binnen dreißig Tagen aufzufordern</item><item>alle, die beides ablehnen, zu exkommunizieren</item></list></p><p/>
+         <div type="abstract">
+            <head>Abstract</head>
+            <p>Alexander III. fordert <persName>R(oger), Erzbischof von York</persName>, und
+                  <persName>H(ugo), Bischof von Durham</persName>, sowie die Archidiakone und Dekane
+               in ihren Diözesen auf:<list><item>ihre Pfarrmitglieder von der Belästigung der
+                        <orgName>Mönche des <orgName>Zisterzienserklosters
+                        Rievaulx</orgName></orgName> abzuhalten</item><item>alle, die das Gebot
+                     missachten, zu Wiedergutmachung und Genugtuung binnen dreißig Tagen
+                     aufzufordern</item><item>alle, die beides ablehnen, zu
+                  exkommunizieren</item></list></p>
+            <p/>
          </div>
-                  <div><head>Incipit:</head><diploPart type="incipit" xml:lang="lat">Paci et quieti religiosorum uirorum</diploPart></div>
+         <div>
+            <head>Incipit</head>
+            <diploPart type="incipit" xml:lang="lat">Paci et quieti religiosorum uirorum</diploPart>
+         </div>
          <div>
             <head> Subscriptiones </head>
             <diploPart type="subscriptio" xml:lang="lat">
@@ -41,17 +114,21 @@
                   <item/>
                </list>
             </diploPart>
-         </div> 
-         <div><head>Datatio:</head><diploPart type="datatio">Dat. Anagn. VIIII kal. decembris.</diploPart></div>
-         <div type="msSources">
-             <head>Handschriftliche Überlieferung</head>
-            <div>
-            <listBibl>   
-               <bibl>[Original]</bibl>
-               <bibl>Kopie: Chartular von Rievaulx (1175-1399), London, British Library, Cotton MS Julius  D I, fol. 178v, Nr. 218</bibl>
-               <bibl>[ggf. Druck]</bibl>
-            </listBibl>
          </div>
+         <div>
+            <head>Datatio</head>
+            <diploPart type="datatio">Dat. Anagn. VIIII kal. decembris.</diploPart>
+         </div>
+         <div type="msSources">
+            <head>Handschriftliche Überlieferung</head>
+            <div>
+               <listBibl>
+                  <bibl type="original">-</bibl>
+                  <bibl type="msCopy">Chartular von Rievaulx (1175-1399), London, British Library, Cotton
+                     MS Julius D I, fol. 178v, Nr. 218</bibl>
+                  <bibl type="print">[Ggf. Druck]</bibl>
+               </listBibl>
+            </div>
          </div>
          <div type="decretals">
             <head>Dekretalen</head>
@@ -74,15 +151,18 @@
             </listBibl>
          </div>
          <div type="regesta">
-            <head>Regesten</head> <!-- Konkordanzregesten -->
+            <head>Regesten</head>
+            <!-- Konkordanzregesten -->
             <listBibl>
                <bibl>[Regest 1]</bibl>
                <bibl>[Regest 2]</bibl>
             </listBibl>
          </div>
-          <div>
+         <div>
             <head>Diplomatischer Kommentar</head>
-            <diploDesc><p/></diploDesc>
+            <diploDesc>
+               <p/>
+            </diploDesc>
          </div>
          <div type="commentary">
             <head>Sachkommentar</head>
@@ -90,14 +170,28 @@
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>
-         <listBibl>
-            <bibl>[Titel 1]</bibl>
-            <bibl>[Titel 2]</bibl>
-         </listBibl>
+            <listBibl>
+               <bibl>[Titel 1]</bibl>
+               <bibl>[Titel 2]</bibl>
+            </listBibl>
          </div>
          <div type="note">
             <head>Notizen</head>
-            <p>[Nach Endkorrektur löschen:</p><p/><p>Alexander episcopus, servus servorum Dei. Venerabilibus fratribus R. Eboracensi archiepiscopo et H. Dunelmensi episcopo et dilectis filiis archidiaconis et decanis in eorum episcopatibus constitutis salutem et apostolicam benedictionem.Paci et quieti religiosorum virorum intendere et eorum iura integra et illibata servare officium nos invitat suscepti regiminis et debitum admonet pietatis. Inde est, quod tranquillitati dilectorum filiorum nostrorum fratrum videlicet Rievall(ensis) monasterii utiliter providere volentes per apostolica vobis scripta mandamus, quatinus, si qui parrochianorum vestrorum iura et possessiones ipsorum invadere et perturbare presumpserint, eos ad restitutionem et satisfactionem exinde faciendam vel ad plenam iustitiam exhibendam infra triginta dies, postquam querela inde ad vos pervenerit, convenire et commonefacere studeatis. Si vero ipsi malefactores neutrum facere forte voluerint, ipsos ex tunc excommunicationis vinculo innodetis.Dat. Anagn(ie) VIII kal. decembris.]</p>
+            <p>[Nach Endkorrektur löschen:</p>
+            <p/>
+            <p>Alexander episcopus, servus servorum Dei. Venerabilibus fratribus R. Eboracensi
+               archiepiscopo et H. Dunelmensi episcopo et dilectis filiis archidiaconis et decanis
+               in eorum episcopatibus constitutis salutem et apostolicam benedictionem.Paci et
+               quieti religiosorum virorum intendere et eorum iura integra et illibata servare
+               officium nos invitat suscepti regiminis et debitum admonet pietatis. Inde est, quod
+               tranquillitati dilectorum filiorum nostrorum fratrum videlicet Rievall(ensis)
+               monasterii utiliter providere volentes per apostolica vobis scripta mandamus,
+               quatinus, si qui parrochianorum vestrorum iura et possessiones ipsorum invadere et
+               perturbare presumpserint, eos ad restitutionem et satisfactionem exinde faciendam vel
+               ad plenam iustitiam exhibendam infra triginta dies, postquam querela inde ad vos
+               pervenerit, convenire et commonefacere studeatis. Si vero ipsi malefactores neutrum
+               facere forte voluerint, ipsos ex tunc excommunicationis vinculo innodetis.Dat.
+               Anagn(ie) VIII kal. decembris.]</p>
          </div>
       </body>
    </text>

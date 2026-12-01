@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
+   <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>fe_00232</title><respStmt>
+               <resp>Datenquelle</resp>
+               <persName>NW</persName>
+            </respStmt>
+            <respStmt>
+               <resp when="2026">Encoding</resp>
+               <persName>NW</persName>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Die Formierung Europas</publisher>
+            <availability>
+               <licence>Lizenz</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl type="jaffe">–</bibl>
+            <bibl type="main">Germ. Pont. 1, S. 37-38, Nr. 121</bibl>
+            <!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind -->
+            <diploDesc>
+               <p><authen type="formula" n="na">
+                     <p>-</p>
+                     <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
+                  </authen></p>
+               <issued><placeName>(Raab)</placeName><date type="issued" notBefore="1176-08-01" notAfter="1176-08-31">(1176 Aug.)</date>
+                  <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
+               </issued>
+               <p><legalActor type="issuer">Gualterius, Kardinalbischof von Albano</legalActor></p>
+               <p><legalActor type="recipient">Salzburg, Domkapitel</legalActor></p><p><legalActor type="recipient">Dompropst zu Salzburg</legalActor></p><p><legalActor type="recipient">Äbte des Erzbistums Salzburg</legalActor></p><p><legalActor type="recipient">Pröpste des Erzbistums Salzburg</legalActor></p><p><legalActor type="recipient">Prälaten des Erzbistums Salzburg</legalActor></p><p><legalActor type="recipient">Klerus des Erzbistums Salzburg</legalActor></p><p><legalActor type="recipient">Volk des Erzbistums Salzburg</legalActor></p>
+               <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><objectType n="">Brief</objectType></p>
+               <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
+               <p><objectType n="">Anweisung, Gehorsam</objectType></p><p><objectType n="">Alexander III., Beauftragung durch ...</objectType></p>
+               <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
+            </diploDesc>
+         </sourceDesc>
+      </fileDesc>
+      
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+         <langUsage>
+            <language ident="ger">German</language>
+            <language ident="lat">Latin</language>
+            <language ident="en-GB">English</language>
+         </langUsage>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="abstract">
+            <head>Abstract</head>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Gualterius, der Kardinalbischof von Albano und zugleich päpstlicher Legat,</persName></legalActor> unterrichtet den Dompropst zu Salzburg, das Salzburger Domkapitel, die Äbte des Erzbistums Salzburg, die Pröpste des Erzbistums Salzburg sowie weitere Prälaten des Erzbistums Salzburg und ferner den gesamten Klerus des Erzbistums Salzburg und das Volk des Erzbistums Salzburg über seine Legationsreise nach Ungarn, mit der er durch <persName>Alexander III.</persName> beaufragt worden ist, um den Fall der Salzburger Kirche (<diploPart>causa Salzburgensis ecclesiae</diploPart>) zu untersuchen, indem er sich selbst ein Bild der Lage vor Ort macht, beide Seiten anhört und gemäß dem kanonischen Recht ein Urteil fällt. Er führt aus:<list><item>dass er zunächst kein sicheres Geleit erhalten hat.</item><item>dass er sich schlussendlich vom König von Ungarn selbst sicheres Geleit zusichern lassen hat.</item><item>dass er <persName>Adalbert, dem Erzbischof von Salzburg,</persName> <persName>(Heinrich I.,) dem Propst des Augustiner-Chorherrenstifts Berchtesgaden,</persName> sowie den Kanonikern und Ministerialen der Salzburger Erzdiözese samt Zeugen und Bevollmächtigten mit päpstlicher Autorität (<diploPart>ex parte domni pape</diploPart>) wiederholt aufgetragen hat, zur Klärung der Angelegenheiten vor ihm in Raab zu erscheinen.</item><item>dass Adalbert der Aufforderung Folge geleistet hat, aber aus Angst um sein Leben mit einem großen Gefolge aus Pröpsten und Äbten dorthin gereist ist, während Heinrich sowie andere Gegner Adalberts nicht erschienen sind, keine Vertreter geschickt haben und ihr Fehlen auch nicht mitgeteilt haben.</item><item>dass Adalbert, dessen Verteidigung auf viele, religiöse Leumundszeugen baut, sich deshalb zunächst nicht gegen die Vorwürfe verteidigt hat, die gegen ihn vorgebracht worden sind, weil die Gegenseite ja noch gefehlt hat und man auf diese noch länger gewartet hat.</item><item>dass Gualterius schlussendlich, weil die Gegenseite nie erschienen ist und keine Vertreter geschickt hat, zugunsten Adalberts entschieden hat und dem ihm vorgesetzten Propst Heinrich samt seiner Anhängerschaft wegen ihrer Eigensinnigkeit und der offenen Auflehnung (<diploPart>pro contumacia et rebellione</diploPart>) mit päpstlicher Autorität alle geistlichen Ämter und Pfründen entzogen hat.</item><item>Gualterius erinnert alle an den geschuldeten Gehorsam gegenüber Adalbert als rechtmäßigem Erzbischof und die gemeinsame Bruderschaft in Jesus Christus (<diploPart>fraternitas in domino Iesu Christo</diploPart>) und weist alle wiederholt an, Adalbert Gehorsam zu leisten und ihm die gebürtige Ehre zu erweisen. Wenn sie seinen Anweisung mit Auflehnung begegnen, wird Gualterius das kanonische Urteil, das Adalbert bereits über sie gefällt hat, billigen und Alexander III. wird dessen Durchsetzung mit päpstlicher Autorität überwachen.</item></list></p>
+         </div>
+
+         <div><head>Incipit</head><diploPart type="incipit" xml:lang="lat">Ad noticiam vestram pervenisse iam</diploPart></div>
+         <div>
+            <head>Subscriptiones</head>
+            <diploPart type="subscriptio" xml:lang="lat"><list>
+                  <item>-</item>
+               </list></diploPart>
+         </div>
+         <div>
+            <head>Datatio</head>
+            <diploPart type="datatio">-</diploPart>
+         </div>
+         <div type="msSources">
+            <head>Frühester Überlieferungsträger</head>
+            <div>
+               <listBibl>
+                  <bibl type="original">-</bibl>
+                  <bibl type="msCopy">-</bibl>
+                  <bibl type="print">-</bibl>
+               </listBibl>
+            </div>
+         </div>
+         <div type="decretals">
+            <head>Dekretalen</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="historiography">
+            <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
+            <listBibl>
+               <bibl>Chronicon Magni presbiteri, ed. Wattenbach (MGH SS 17), S. 476-523, hier S. 502 Z. 47 - S. 503 Z. 27</bibl>
+            </listBibl>
+         </div>
+         <div type="editions">
+            <head>Editionen</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="regesta">
+            <head>Regesten</head>
+            <listBibl>
+               <bibl>JL –</bibl>
+               <bibl>Germ. Pont. 1, S. 37-38, Nr. 121</bibl><bibl>Germ. Pont. 1, S. 50, Nr. 11</bibl><bibl>Schmidt, Stellung der Erzbischöfe, S. 142, Nr. 89</bibl><bibl>Böhmer, Fontes 3, S. 543-544</bibl>
+            </listBibl>
+         </div>
+         <div>
+            <head>Diplomatischer Kommentar</head>
+            <diploDesc>
+               <p>Bei dem Brief Gualterius' handelt es sich größtenteils um eine gekürzte Fassung des ausführlichen Berichts seiner Legationsreise an Alexander III. Neu ist die aus seinem Urteil abgeleitete Anweisung, Adalbert als rechtmäßigem Erzbischof von Salzburg Gehorsam zu leisten. Die Datierung des vorliegenden Briefs orientiert sich an dem Bericht Gualterius' selbst, der in den August 1176 zu datieren sein dürfte (vgl. <bibl>Germ. Pont. 4, S. 172, Nr. 406</bibl>; ##FE Nr. 00266##).</p>
+            </diploDesc>
+         </div>
+         <div type="commentary">
+            <head>Sachkommentar</head>
+            <p/><p>Bei dem Fall der Salzburger Kirche (<diploPart>causa Salzburgensis ecclesiae</diploPart>) handelte es sich um ein Bischofsschisma in der Erzdiözese Salzburg selbst, im Rahmen dessen Heinrich I., ehemals Propst des Augustiner-Chorherrenstifts Berchtesgaden, auf Betreiben <persName>Kaiser Friedrichs I. Barbarossa</persName> zum Gegenbischof erhoben wurde und nun mithilfe verschiedener Anschuldigungen die Position Adalberts, des (Gegen-)Erzbischofs von Salzburg, zu untergraben versuchte (vgl. <bibl>Germ. Pont. 4, S. 172, Nr. 406</bibl>; ##FE Nr. 00266##).</p>
+         </div>
+         <div type="bibliography">
+            <head>Bibliographie</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="note">
+            <head>Notizen</head>
+            <p>[Projektinterne Kommentare zu Bearbeitungsstand, offenen Fragen, Hinweisen etc.]</p>
+         </div>
+         <!--  Bei den Dateien aus RI stehen hier der Inhalt aus der Tabellenspalte "footnote", Annotationen sind als <note> aufgenommen.-->
+      </body>
+   </text>
+</TEI>
