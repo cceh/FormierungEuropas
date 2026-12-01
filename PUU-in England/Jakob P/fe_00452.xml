@@ -17,10 +17,11 @@
          </publicationStmt>
          <sourceDesc>
             <bibl>PUU England 1, S. 427-430, Nr. 155</bibl><bibl type="jaffe">13122</bibl>
-            <diploDesc><p><issued><placeName>Tusculanum</placeName><date type="issued" notBefore="1178-12-08" notAfter="1178-12-08">1178 Dezember 8.</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
+            <diploDesc><p><authen type="formula" n=""><p>[-]</p><!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel --></authen><issued><placeName>Tusculanum</placeName><date type="issued" notBefore="1178-12-08" notAfter="1178-12-08">1178 Dezember 8.</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
                </issued></p>
                <p><legalActor type="issuer">Alexander III.</legalActor></p>
-               <p> <legalActor type="recipient">Kloster St. Oswald's in Bardney</legalActor></p> <p> <legalActor type="recipient">Badulf, Abt des Klosters St. Oswald's</legalActor></p> <p/>  <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p> <legalActor type="recipient">Kloster St. Oswald's in Bardney</legalActor></p> <p> <legalActor type="recipient">Badulf, Abt des Klosters St. Oswald's</legalActor></p>   <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><objectType n="">[Typisierung 1]</objectType></p>
                <p><objectType n="">[Typisierung 1]</objectType></p>
 <!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
             <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>--></diploDesc>
@@ -38,8 +39,7 @@
          <div type="abstract"><head>Abstract:</head>
             <p>Alex ander III. nimmt das Kloster St. Oswald:s in Bardney unter dem Abt Badulf in den päpstlichen Schute, bestätigt die Bene- diktinerregel, namentlich aufgeführte Besitzungen und Bechte.</p>
          </div>
-         <div type="other"><head>Echtheitskriterien:</head>
-            <authen type="formula" n=""><p>[*+?-]</p><!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel --></authen></div>
+         
          <div><head>Incipit:</head><diploPart type="incipit" xml:lang="lat">[Lorem ipsum dolor sit amet]</diploPart></div>
          <div><head>Datatio:</head><diploPart type="datatio">-</diploPart></div>
          <div type="msSources">
@@ -78,6 +78,10 @@
                <bibl>JL: 13122 nach Mitteilung von K. Pertz. </bibl>
                <bibl>[Regest 2]</bibl>
             </listBibl>
+         </div>
+          <div type="commentary">
+            <head>Sachkommentar</head>
+            <p/><p/><p/><p>Der bekannte Jurist und Verfasser des <bibl>Liber pauperum</bibl>, Magister Vacarius, wurde zwischen 1176 und 1180 in sieben Angelegenheiten von Alexander III. als delegierter Richter eingesetzt (vgl. <bibl>Taliadoros, Master Vacarius, S. 50</bibl>).  </p>
          </div>
          <div type="commentary">
             <head>Sachkommentar</head>
