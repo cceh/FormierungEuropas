@@ -7,7 +7,7 @@
                <resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp>
                <persName>JP</persName>
             </respStmt>
-           <respStmt><resp when="2024">Encoding:</resp><persName>JP, IB</persName></respStmt>
+           <respStmt><resp when="2024">Encoding:</resp><persName>JP, IB, CH</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -20,7 +20,7 @@
             <diploDesc><p><issued><authen type="formula" n="na">
                      <p>-</p>
                      <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
-                  </authen><placeName>Anagni</placeName><date type="issued" notBefore="1160-03-30" notAfter="1176-03-30">(1160—1161/1173—1174/1176) Mär. 30</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
+                  </authen><placeName>Anagni</placeName><date type="issued" when="1160-03-30">(1160—1161/1173—1174/1176) Mär. 30</date><date type="issued" when="1161-03-30"/><date type="issued" when="1173-03-30"/><date type="issued" when="1174-03-30"/><date type="issued" when="1176-03-30"/> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
                </issued></p>
                <p><legalActor type="issuer">Alexander III.</legalActor></p>
                <p><legalActor type="recipient">Templerorden</legalActor></p><p><legalActor type="recipient">Meister des Templerordens</legalActor></p> <!-- kann enthalten: persName/orgName, ggf roleName -->
@@ -40,10 +40,10 @@
    <text>
       <body>
          <div type="abstract"><head>Abstract:</head>
-            <p><persName>Alexander III.</persName> verleiht dem Meister und den <orgName>Brüdern des <orgName>Templerordens</orgName></orgName> ein Privileg, bestätigt die folgenden Besitzungen und gewährt die folgenden Rechte: <list><item>Besitzbestätigung von Land in <placeName>Becke</placeName>, das ihnen von dem <persName>Kämmerer Georg</persName> geschenkt und von seinem Herrn <persName>Galfrid, dem Graf von Richmond,</persName> und <persName>Heinrich (II. Plantagenêt), dem König von England</persName>, bestätigt wurde</item><item>Perturbationsverbot</item></list>Schlussformel: Sanctio negativa</p>
+            <p><persName>Alexander III.</persName> verleiht dem Meister und den <orgName>Brüdern des <orgName>Templerordens</orgName></orgName> ein Privileg, bestätigt die folgenden Besitzungen und gewährt die folgenden Rechte:<list><item>Besitzbestätigung von Land in <placeName>Becke</placeName>, das ihnen von dem <persName>Kämmerer Georg</persName> geschenkt und von seinem Herrn <persName>Galfrid, dem Graf von Richmond,</persName> und <persName>Heinrich (II. Plantagenêt), dem König von England</persName>, bestätigt wurde</item><item>Perturbationsverbot</item></list>Schlussformel: Sanctio negativa</p>
          </div>
          
-         <div><head>Incipit:</head><diploPart type="incipit" xml:lang="lat">Iustis petentium desideriis dignum est.</diploPart></div>
+         <div><head>Incipit:</head><diploPart type="incipit" xml:lang="lat">Iustis petentium desideriis dignum est</diploPart></div>
           <div>
             <head>Subscriptiones</head>
             <diploPart type="subscriptio" xml:lang="lat"><list>
@@ -56,9 +56,9 @@
              <head>Handschriftliche Überlieferung</head>
             <div>
             <listBibl>   
-               <bibl>[Original]</bibl><bibl>Kopie: Templerchartular (1248-1258), London, British Library, Add MS 49613 A, fol. 50v</bibl>
-               <bibl>Kopie: Templerchartular (15. Jh.),  London, British Library, Cotton MS Nero C IX, fol. 24</bibl><bibl>Kopie: Templerchartular, Paris, Bibliothèque nationale, Nal 1, fol. 279</bibl>
-               <bibl>[ggf. Druck]</bibl>
+               <bibl type="original">[Original]</bibl><bibl type="msCopy">Templerchartular (1248-1258), London, British Library, Add MS 49613 A, fol. 50v</bibl>
+               <bibl type="msCopy">Templerchartular (15. Jh.), London, British Library, Cotton MS Nero C IX, fol. 24</bibl><bibl type="msCopy">Templerchartular, Paris, Bibliothèque nationale, Nal 1, fol. 279</bibl>
+               <bibl type="print">[ggf. Druck]</bibl>
             </listBibl>
          </div>
          </div>
