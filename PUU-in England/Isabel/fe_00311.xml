@@ -1,59 +1,147 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
-<TEI source="formierung-europas_puu-in" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <!-- Ordnername hier ergänzen -->
+<TEI source="formierung-europas_puu-in" xmlns="http://www.tei-c.org/ns/1.0"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <!-- Ordnername hier ergänzen -->
    <teiHeader>
-      <fileDesc><titleStmt><title>fe_00311</title><respStmt><resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp><persName>IB</persName></respStmt>
-           <respStmt><resp when="2024">Encoding:</resp><persName>IB</persName></respStmt>
+      <fileDesc>
+         <titleStmt>
+            <title>fe_00311</title>
+            <respStmt>
+               <resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp>
+               <persName>IB</persName>
+            </respStmt>
+            <respStmt>
+               <resp when="2024">Encoding</resp>
+               <persName>IB, FL</persName>
+            </respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
-            <idno>PUU England 1, S. 348-350, Nr. 89</idno><availability>
+            <idno>PUU England 1, S. 348-350, Nr. 89</idno>
+            <availability>
                <licence>Lizenz</licence>
             </availability>
          </publicationStmt>
          <sourceDesc>
-            <bibl>PUU England 1, S. 348-350, Nr. 89</bibl><bibl type="jaffe">-</bibl>
-            <diploDesc><p><authen type="formula" n=""><p>-</p><!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel --></authen><issued><placeName>Montpellier</placeName><date type="issued" when="1162-06-06">1162 Jun. 6</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
-               </issued></p>
-               <p><legalActor type="issuer">Alexander III.</legalActor></p>
-               <p><legalActor type="recipient">Augustinerpriorat St. Mary's in Llanthony</legalActor></p><p><legalActor type="recipient">Clemens, Prior des Augustinerpriorats St. Mary's in Llanthony</legalActor></p> <!-- kann enthalten: persName/orgName, ggf roleName -->
-               <p><objectType n="">Papsturkunde, feierliches Privileg</objectType></p><p><objectType n="">Juristisches, Rechts- und Besitzbestätigungen</objectType></p>
-<!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
-            <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>--></diploDesc>
+            <bibl type="jaffe">-</bibl>
+            <bibl type="main">PUU England 1, S. 348-350, Nr. 89</bibl>
+            <diploDesc>
+               <p>
+                  <authen type="formula" n="na">
+                     <p>-</p>
+                     <!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel -->
+                  </authen>
+                  <issued>
+                     <placeName>Montpellier</placeName>
+                     <date type="issued" when="1162-06-06">1162 Jun. 6</date>
+                     <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
+                  </issued>
+               </p>
+               <p>
+                  <legalActor type="issuer">Alexander III.</legalActor>
+               </p>
+               <p>
+                  <legalActor type="recipient">Augustinerpriorat St. Mary's in
+                     Llanthony</legalActor>
+               </p>
+               <p>
+                  <legalActor type="recipient">Clemens, Prior des Augustinerpriorats St. Mary's in
+                     Llanthony</legalActor>
+               </p>
+               <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p>
+                  <objectType n="">Papsturkunde, feierliches Privileg</objectType>
+               </p>
+               <p>
+                  <objectType n="">Juristisches, Rechts- und Besitzbestätigungen</objectType>
+               </p>
+               <!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
+            <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>-->
+            </diploDesc>
          </sourceDesc>
       </fileDesc>
-      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+      <xenoData>
+         <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+            xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+            xmlns:as="http://www.w3.org/ns/activitystreams#"
+            xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#"
+            xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/"
+            xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#"
+            xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/"
+            xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#"
+            xmlns:bf="http://www.openlinksw.com/schemas/bif#"
+            xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#"
+            xmlns:org="http://www.w3.org/ns/org#"/>
+      </xenoData>
+      <profileDesc>
          <langUsage>
             <language ident="ger">German</language>
             <language ident="lat">Latin</language>
             <language ident="en-GB">English</language>
-         </langUsage></profileDesc>
+         </langUsage>
+      </profileDesc>
    </teiHeader>
    <text>
       <body>
-         <div type="abstract"><head>Abstract:</head>
-            <p><persName>Alexander III.</persName> bestätigt dem<orgName> Augustinerpriorat St. Mary's in Llanthony</orgName> (D. Gloucester) unter <persName>Clemens, Prior von St. Mary's</persName>, folgende Rechte und Besitzungen:<list>
-		<item>Aufnahme in den apostolischen Schutz</item><item>Bestätigung der Regel des hl. Augustinus</item><item>Bestätigung aller gegenwärtigen und zukünftigen Besitzungen, darunter teils namentlich benannte Land, Kirchen und Kapellen, Weiden und Wiesen, Dörfer sowie eine Fischerei und das Wehr unterhalb der Burg Gloucester. Als Stifter werden der Gründer <persName>Milo (von Gloucester), Graf (von Hereford)</persName>, sowie dessen Söhne <persName>Walter von Hereford </persName>und <persName>Heinrich von Hereford</persName>, <persName>Heinrich II. (Plantagenêt), König (von England)</persName>, der <persName>Constable Walter</persName>, <persName>Robert Crochun</persName>, <persName>Gerard de Limesay</persName>, <persName>Hugo de Lacy</persName>, <persName>Gilbert de Lacy</persName>, <persName>Wilhelm Brito</persName>, <persName>Wilhelm de Braose</persName>, <persName>Margarete Maltravers</persName>, <persName>Robert de Chandos</persName> und dessen Bruder <persName>Roger de Chandos</persName>, namentlich benannt</item><item>Bestätigung des Tausches des Landes von <placeName>Brockworth</placeName> (D. Gloucester) gegen <placeName>Kenchester</placeName> (D. Hereford)</item><item>freies Begräbnisrecht</item><item>Perturbationsverbot</item></list></p>
-      <p>Schlussformeln: Sanctio negativa und positiva</p>
+         <div type="abstract">
+            <head>Abstract</head>
+            <p><persName>Alexander III.</persName> bestätigt dem <orgName>Augustinerpriorat St.
+                  Mary's in Llanthony</orgName> (D. Gloucester) unter <persName>Clemens, Prior von
+                  St. Mary's</persName>, folgende Rechte und Besitzungen:<list>
+                  <item>Aufnahme in den apostolischen Schutz</item><item>Bestätigung der Regel des
+                     hl. Augustinus</item><item>Bestätigung aller gegenwärtigen und zukünftigen
+                     Besitzungen, darunter teils namentlich benannte Land, Kirchen und Kapellen,
+                     Weiden und Wiesen, Dörfer sowie eine Fischerei und das Wehr unterhalb der Burg
+                        <placeName>Gloucester</placeName>. Als Stifter werden der Gründer <persName>Milo (von Gloucester),
+                        Graf (von Hereford)</persName>, sowie dessen Söhne <persName>Walter von
+                        Hereford</persName> und <persName>Heinrich von Hereford</persName>,
+                        <persName>Heinrich II. (Plantagenêt), König (von England)</persName>, der
+                        <persName>Constable Walter</persName>, <persName>Robert Crochun</persName>,
+                        <persName>Gerard de Limesay</persName>, <persName>Hugo de Lacy</persName>,
+                        <persName>Gilbert de Lacy</persName>, <persName>Wilhelm Brito</persName>,
+                        <persName>Wilhelm de Braose</persName>, <persName>Margarete
+                        Maltravers</persName>, <persName>Robert de Chandos</persName> und dessen
+                     Bruder <persName>Roger de Chandos</persName>, namentlich
+                     benannt</item><item>Bestätigung des Tausches des Landes von
+                        <placeName>Brockworth</placeName> (D. Gloucester) gegen
+                        <placeName>Kenchester</placeName> (D. Hereford)</item><item>freies
+                     Begräbnisrecht</item><item>Perturbationsverbot</item></list></p>
+            <p>Schlussformeln: Sanctio negativa und positiva</p>
          </div>
-         
-         <div><head>Incipit:</head><diploPart type="incipit" xml:lang="lat">Effectum iusta postulantibus indulgere et</diploPart></div>
-         <div><head>Datatio:</head><diploPart type="datatio">Dat. apud Montempessulanum per manum <persName>Hermanni sancte Romane ecclesie subdiaconi et notarii</persName>, VIII idus iunii, indictione X, incarnationis dominice anno MCLXII, pontificatus uero domni ALEXANDRI pape III anno tertio.</diploPart></div>
-          <div>
-            <head>Subscriptiones: -</head>
-            <diploPart type="subscriptio" xml:lang="lat"><list>
+
+         <div>
+            <head>Incipit</head>
+            <diploPart type="incipit" xml:lang="lat">Effectum iusta postulantibus indulgere
+               et</diploPart>
+         </div>
+         <div>
+            <head>Subscriptiones</head>
+            <diploPart type="subscriptio" xml:lang="lat">
+               <list>
                   <item>[Kardinalsunterschriften. Diese können in Listen gruppiert werden.]</item>
-               </list></diploPart>
-         </div><div type="msSources">
-             <head>Handschriftliche Überlieferung</head>
-            <div>
-            <listBibl>   
-               <bibl>[Original]</bibl>
-               <bibl>Kopie: Chartular von Lanthony (ca. 1350), London, The National Archives, C 115/75, General cartulary of Llanthony Priory Gloucestershire Vol. A 2, Teil XXVI, Nr. 26</bibl>
-               <bibl>[ggf. Druck]</bibl>
-            </listBibl>
+               </list>
+            </diploPart>
          </div>
+         <div>
+            <head>Datatio</head>
+            <diploPart type="datatio">Dat. apud Montempessulanum per manum <persName>Hermanni sancte
+                  Romane ecclesie subdiaconi et notarii</persName>, VIII idus iunii, indictione X,
+               incarnationis dominice anno MCLXII, pontificatus uero domni ALEXANDRI pape III anno
+               tertio.</diploPart>
+         </div>
+         <div type="msSources">
+            <head>Handschriftliche Überlieferung</head>
+            <div>
+               <listBibl>
+                  <bibl type="original">[Original]</bibl>
+                  <bibl type="msCopy">Chartular von Lanthony (ca. 1350), London, The National Archives, C
+                     115/75, General cartulary of Llanthony Priory Gloucestershire Vol. A 2, Teil
+                     XXVI, Nr. 26</bibl>
+                  <bibl type="print">[ggf. Druck]</bibl>
+               </listBibl>
+            </div>
          </div>
          <div type="decretals">
             <head>Dekretalen</head>
@@ -76,31 +164,90 @@
             </listBibl>
          </div>
          <div type="regesta">
-            <head>Regesten</head> <!-- Konkordanzregesten -->
+            <head>Regesten</head>
+            <!-- Konkordanzregesten -->
             <listBibl>
                <bibl>[Regest 1]</bibl>
                <bibl>[Regest 2]</bibl>
             </listBibl>
          </div>
-        <div>
+         <div>
             <head>Diplomatischer Kommentar</head>
             <diploDesc>
-               <p>Papstname und In-Perpetuum hervorgehoben. Zweifaches Amen. Subskriptionen fehlen.</p><p/>
+               <p>Papstname und In-Perpetuum hervorgehoben. Zweifaches Amen. Subskriptionen
+                  fehlen.</p>
+               <p/>
             </diploDesc>
-         </div> <div type="commentary">
+         </div>
+         <div type="commentary">
             <head>Sachkommentar</head>
-            <p>Nach Holtzmann folgt die Urkunde im Allgemeinen dem großen Privileg <persName>Hadrians IV.</persName> (vgl. <bibl>PUU England 1, S. 329-333, Nr. 72</bibl>), wobei in der Güterliste die Urkunde <persName>Eugens III.</persName> (vgl. <bibl>PUU England 1, S. 295-296, Nr. 53</bibl>) genutzt wurde. Die Vorurkunde König Heinrichs II. ist <bibl>Vincent, Letters and Charters 3, S. 240-241, Nr. 1604</bibl>. Zu den Vorurkunden der Grafen von Hereford vgl <bibl>Walter, Earldom</bibl>.</p>
+            <p>Nach Holtzmann folgt die Urkunde im Allgemeinen dem großen Privileg
+                  <persName>Hadrians IV.</persName> (vgl. <bibl>PUU England 1, S. 329-333, Nr.
+                  72</bibl>), wobei in der Güterliste die Urkunde <persName>Eugens III.</persName>
+               (vgl. <bibl>PUU England 1, S. 295-296, Nr. 53</bibl>) genutzt wurde. Die Vorurkunde
+               König Heinrichs II. ist <bibl>Vincent, Letters and Charters 3, S. 240-241, Nr.
+                  1604</bibl>. Zu den Vorurkunden der Grafen von Hereford vgl. <bibl>Walter,
+                  Earldom</bibl>.</p>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>
-         <listBibl>
-            <bibl>[Titel 1]</bibl>
-            <bibl>[Titel 2]</bibl>
-         </listBibl>
+            <listBibl>
+               <bibl>[Titel 1]</bibl>
+               <bibl>[Titel 2]</bibl>
+            </listBibl>
          </div>
          <div type="note">
             <head>Notizen</head>
-            <p/><p/><p>Nach Endkorrektur bitte löschen:</p><p/><p>ALEXANDER episcopus, seruus seruorum Dei, dilectis filiis Clementi priori ecclesie sancte Marie de Lanthonia eiusque fratribus tam presentibus quam futuris regularem uitam professis IN PERPETUUM.Effectum iusta postulantibus indulgere et uigor equitatis et ordo exigit rationis, presertim quando petentium uoluntatem et pietas adiuuat et ueritas non relinquit. Quocirca, dilecti in domino filii, uestris iustis postulationibus clementer annuimus et prefatam ecclesiam, in qua diuino mancipati estis obsequio, sub beati Petri et nostra protectione suscipimus et presentis scripti priuilegio communimus. In primis siquidem statuentes, ut ordo canonicus, qui secundum Deum et beati Augustini regulam in eodem loco noscitur institutus, perpetuis ibidem temporibus inuiolabiliter obseruetur. Preterea quascumque possessiones, quecumque bona eadem ecclesia in presentiarum iuste et canonice possidet aut in futurum iustis modis prestante domino poterit adipisci, firma uobis uestrisque successoribus et illibata permaneant. In quibus hec propriis duximus exprimenda uocabulis:de dono Milonis comitis unam hidam terre, in qua ecclesia uestra fundata est, ecclesiam sancti Audoeni, ecclesiam de Burchulla, ecclesiam de Bertona iuxta Winternam cum dimidia hida terre, pratum Lagara, Hechamstede cum piscaria de Hersepol et terram quandam inter Elmoure et Sabrinam; ex dono regis Henrici secundi quatuor libratas terre in Bernitona; ex dono Walteri constabularii medietatem uille de Berniton(a) et ecclesiam cum pertinentiis suis, scilicet capellam de Wenrich et capellam minoris Bernintone cum una dimidia hida terre antiquitus data et alia dimidia hida, quam dedit Robertus Crochun; ex dono Girardi Limisi terram Rogeri Siluani apud Ramwordwic; ex dono Hugonis de Laci ecclesiam de Wica et ecclesiam de Staunton(a) cum pertinentiis suis et uillam de Landwara cum ecclesia et pertinentiis suis, scilicet capella de Labirich, capella de Baldingesham et capella de Cari; ex dono Gileberti de Laci ecclesiam de Wibelay et ecclesiam sancti Claudauci; ex dono Walteri de Hereford(ia) uillam, que dicitur Eluentona, et unam uirgatam terre de Sutgraua; ex dono Willelmi Britonis et concessione Willelmi Brause unam uirgatam terre in Quedesleya; ex dono Margarete Maltrauers octo acras, que sunt inter prata eius et Sabrinam, et croftam inter capellam et uirgultum eius et sex acras iuxta regiam uiam et totam decimam pratorum de dominio eius; ex dono Henrici de Hereford(ia) ecclesiam de Caldecota, ecclesiam de Hersefeld(e) et dimidium prati de Presteham, gortum sub castello de Gloucestrie; ex dono Roberti de Chandos ecclesiam de Begendene; ex dono Rogeri fratris eius unam uirgatam terre de quadraginta duobus acris cum aliis octo acris in Brocwordin et exartum totum, quod fuit Garmundi, et quindecim acras iuxta exartum et unam uirgatam terre, que fuit Ricardi, et totum halgartum ex parte orientali iuxta cimiterium et terram, que dicitur Ketelehille, et Eglauesridinge et Pilemede, unam uirgatam terre, que fuit Lefwini de Strete, et Smertemore totam cum tribus acris terre iuxta, unam acram de hospitali et pasturam dominicam et preter hanc communionem communis pasture totius uille; terram de Brocwordin, quam habetis in excambio pro Kenecestria, eadem omnino perpetua libertate tenendam, sicut in scripto exinde facto continetur, qua prius Kenecestriam tenebatis.Sepulturam quoque ipsius loci liberam esse concedimus, ut eorum, qui se illic sepeliri deliberauerint, deuotioni et extreme uoluntati, nisi forte excommunicati uel interdicti sint, nullus obsistat, salua tamen iustitia matricis ecclesie. Decernimus ergo etc., salua nimirum in omnibus apostolice sedis auctoritate et diocesani episcopi canonica iustitia. Si qua igitur etc. Cunctis autem etc. Amen. Amen.</p>
+            <p/>
+            <p/>
+            <p>Nach Endkorrektur bitte löschen:</p>
+            <p/>
+            <p>ALEXANDER episcopus, seruus seruorum Dei, dilectis filiis Clementi priori ecclesie
+               sancte Marie de Lanthonia eiusque fratribus tam presentibus quam futuris regularem
+               uitam professis IN PERPETUUM.Effectum iusta postulantibus indulgere et uigor
+               equitatis et ordo exigit rationis, presertim quando petentium uoluntatem et pietas
+               adiuuat et ueritas non relinquit. Quocirca, dilecti in domino filii, uestris iustis
+               postulationibus clementer annuimus et prefatam ecclesiam, in qua diuino mancipati
+               estis obsequio, sub beati Petri et nostra protectione suscipimus et presentis scripti
+               priuilegio communimus. In primis siquidem statuentes, ut ordo canonicus, qui secundum
+               Deum et beati Augustini regulam in eodem loco noscitur institutus, perpetuis ibidem
+               temporibus inuiolabiliter obseruetur. Preterea quascumque possessiones, quecumque
+               bona eadem ecclesia in presentiarum iuste et canonice possidet aut in futurum iustis
+               modis prestante domino poterit adipisci, firma uobis uestrisque successoribus et
+               illibata permaneant. In quibus hec propriis duximus exprimenda uocabulis:de dono
+               Milonis comitis unam hidam terre, in qua ecclesia uestra fundata est, ecclesiam
+               sancti Audoeni, ecclesiam de Burchulla, ecclesiam de Bertona iuxta Winternam cum
+               dimidia hida terre, pratum Lagara, Hechamstede cum piscaria de Hersepol et terram
+               quandam inter Elmoure et Sabrinam; ex dono regis Henrici secundi quatuor libratas
+               terre in Bernitona; ex dono Walteri constabularii medietatem uille de Berniton(a) et
+               ecclesiam cum pertinentiis suis, scilicet capellam de Wenrich et capellam minoris
+               Bernintone cum una dimidia hida terre antiquitus data et alia dimidia hida, quam
+               dedit Robertus Crochun; ex dono Girardi Limisi terram Rogeri Siluani apud Ramwordwic;
+               ex dono Hugonis de Laci ecclesiam de Wica et ecclesiam de Staunton(a) cum
+               pertinentiis suis et uillam de Landwara cum ecclesia et pertinentiis suis, scilicet
+               capella de Labirich, capella de Baldingesham et capella de Cari; ex dono Gileberti de
+               Laci ecclesiam de Wibelay et ecclesiam sancti Claudauci; ex dono Walteri de
+               Hereford(ia) uillam, que dicitur Eluentona, et unam uirgatam terre de Sutgraua; ex
+               dono Willelmi Britonis et concessione Willelmi Brause unam uirgatam terre in
+               Quedesleya; ex dono Margarete Maltrauers octo acras, que sunt inter prata eius et
+               Sabrinam, et croftam inter capellam et uirgultum eius et sex acras iuxta regiam uiam
+               et totam decimam pratorum de dominio eius; ex dono Henrici de Hereford(ia) ecclesiam
+               de Caldecota, ecclesiam de Hersefeld(e) et dimidium prati de Presteham, gortum sub
+               castello de Gloucestrie; ex dono Roberti de Chandos ecclesiam de Begendene; ex dono
+               Rogeri fratris eius unam uirgatam terre de quadraginta duobus acris cum aliis octo
+               acris in Brocwordin et exartum totum, quod fuit Garmundi, et quindecim acras iuxta
+               exartum et unam uirgatam terre, que fuit Ricardi, et totum halgartum ex parte
+               orientali iuxta cimiterium et terram, que dicitur Ketelehille, et Eglauesridinge et
+               Pilemede, unam uirgatam terre, que fuit Lefwini de Strete, et Smertemore totam cum
+               tribus acris terre iuxta, unam acram de hospitali et pasturam dominicam et preter
+               hanc communionem communis pasture totius uille; terram de Brocwordin, quam habetis in
+               excambio pro Kenecestria, eadem omnino perpetua libertate tenendam, sicut in scripto
+               exinde facto continetur, qua prius Kenecestriam tenebatis.Sepulturam quoque ipsius
+               loci liberam esse concedimus, ut eorum, qui se illic sepeliri deliberauerint,
+               deuotioni et extreme uoluntati, nisi forte excommunicati uel interdicti sint, nullus
+               obsistat, salua tamen iustitia matricis ecclesie. Decernimus ergo etc., salua nimirum
+               in omnibus apostolice sedis auctoritate et diocesani episcopi canonica iustitia. Si
+               qua igitur etc. Cunctis autem etc. Amen. Amen.</p>
          </div>
       </body>
    </text>
