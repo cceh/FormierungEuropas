@@ -27,8 +27,8 @@
                <issued><placeName>–</placeName><date type="issued" notBefore="1177-06-01" notAfter="1177-05-31">(Juni-Mai? 1177)</date>
                   <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
                </issued>
-               <p><legalActor type="issuer">Alexander III.</legalActor></p>
-               <p><legalActor type="recipient">[Empfänger]</legalActor></p>
+               <p><legalActor type="issuer">A(lexander III.)</legalActor></p>
+               <p><legalActor type="recipient">A(dalbert,) Erzbischof von Salzburg</legalActor></p>
                <!-- kann enthalten: persName/orgName, ggf roleName -->
                <p><objectType n="">Brief</objectType></p>
                <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
@@ -50,25 +50,21 @@
       <body>
          <div type="abstract">
             <head>Abstract</head>
-            <p>[Regestentext. Quellenzitate (diploPart) sind zulässig.]<list>
-                  <item>[Listeneintrag 1]</item>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>A(lexander III.)</persName></legalActor> teilt <legalActor cert="high" type="recipient" xml:space="default"><persName>A(dalbert,) dem Erzbischof von Salzburg,</persName></legalActor> mit, dass er von <persName>H., einem getreuen Verwandten des Erzbischofs,</persName> unterrichtet worden ist, dass Adalbert versichert worden sei, dass Alexander seine Absetzung als Erzbischof betreibe. Ferner führt er aus:<list>
+                  <item>dass er hierüber verwundert ist und sich nicht erklären kann, woher dieses Gerücht stammt, da er Adalbert wie einen ehrwürdigen Bruder liebt.</item><item>x</item><item>dass er ihm </item>
                </list></p>
          </div>
 
-         <div>
-            <head>Incipit</head>
-            <diploPart type="incipit" xml:lang="lat">[Lorem ipsum dolor sit amet]</diploPart>
-         </div>
+         <div><head>Incipit</head><diploPart type="incipit" xml:lang="lat">Significavit nobis nobilis vir H.</diploPart></div>
          <div>
             <head>Subscriptiones</head>
             <diploPart type="subscriptio" xml:lang="lat"><list>
-                  <item>[Diplomatische Transkription der Zeugenlisten. Kardinalsunterschriften können auch in drei separaten Listen gruppiert werden.]</item>
+                  <item>-</item>
                </list></diploPart>
          </div>
          <div>
             <head>Datatio</head>
-            <diploPart type="datatio">[Diplomatische Transkription der Datierungszeile]</diploPart>
-         </div>
+            <diploPart type="datatio">-</diploPart></div>
          <div type="msSources">
             <head>Frühester Überlieferungsträger</head>
             <div>
@@ -88,8 +84,7 @@
          <div type="historiography">
             <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
             <listBibl>
-               <bibl>[Quelle 1]</bibl>
-               <bibl>[Quelle 2]</bibl>
+               <bibl>-</bibl>
             </listBibl>
          </div>
          <div type="editions">
