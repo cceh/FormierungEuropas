@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
-<TEI source="formierung-europas_puu-in" xmlns="http://www.tei-c.org/ns/1.0"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<TEI source="formierung-europas_puu-in" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <!-- Ordnername hier ergänzen -->
    <teiHeader>
       <fileDesc>
@@ -60,20 +59,8 @@
             </diploDesc>
          </sourceDesc>
       </fileDesc>
-      <xenoData>
-         <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-            xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
-            xmlns:as="http://www.w3.org/ns/activitystreams#"
-            xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#"
-            xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/"
-            xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#"
-            xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/"
-            xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#"
-            xmlns:bf="http://www.openlinksw.com/schemas/bif#"
-            xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#"
-            xmlns:org="http://www.w3.org/ns/org#"/>
-      </xenoData>
-      <profileDesc>
+      
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
          <langUsage>
             <language ident="ger">German</language>
             <language ident="lat">Latin</language>
@@ -114,7 +101,7 @@
                <listBibl>
                   <bibl type="original">[Original]</bibl>
                   <bibl type="msCopy">Chartular von St. Mary's, Warwick (15.-16. Jh.), London, The National
-                     Archives, Kew, E 164/22, fol. XIX, Nr. 26</bibl>
+                     Archives, Kew, E 164/22, fol. 19, Nr. 26</bibl>
                   <bibl type="print">[ggf. Druck]</bibl>
                </listBibl>
             </div>
@@ -170,7 +157,7 @@
          </div>
          <div type="note">
             <head>Notizen</head>
-            <p>[@PL: Holtzmann emendiert eine Korruption des Datums unverständlicherweise zu "V.X."
+            <p>@PL: Holtzmann emendiert eine Korruption des Datums unverständlicherweise zu "V.X."
                (vgl. PUU England 1, S. 350-351), errechnet aber die Datierung ohne diese Emendation
                auf den 23. August, gibt diese aber nicht als erschlossen an, sondern versieht sie
                mit einem Fragezeichen? Wie gehen wir damit um?</p>
@@ -184,7 +171,7 @@
                da das Datum nicht eindeutig zu erschließen ist? Spielen wir die möglichen
                Datumskonstellationen durch und präzisieren so die möglichen Ausstellungsdaten?</p>
             <p/>
-            <p/>
+            <p>Noch einfügen: The Cartulary of St. Mary's Collegiate Church, Warwick (FL bestellt) -&amp;gt; andere folio-Nummer? DAtumsfrage mit "c." gelöst</p>
             <p/>
             <p>Nach Endkorrektur löschen:</p>
             <p>Alexander episcopus, seruus seruorum Dei, venerabili fratri G(ilberto) Herefordensi
