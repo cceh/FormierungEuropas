@@ -1,47 +1,109 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
-<TEI source="formierung-europas_puu-in" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <!-- Ordnername hier ergänzen -->
+<TEI source="formierung-europas_puu-in" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <!-- Ordnername hier ergänzen -->
    <teiHeader>
-      <fileDesc><titleStmt><title>fe_00312</title><respStmt><resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp><persName>IB</persName></respStmt>
-           <respStmt><resp when="2024">Encoding:</resp><persName>IB</persName></respStmt>
+      <fileDesc>
+         <titleStmt>
+            <title>fe_00312</title>
+            <respStmt>
+               <resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp>
+               <persName>IB</persName>
+            </respStmt>
+            <respStmt>
+               <resp when="2024">Encoding</resp>
+               <persName>IB, FL</persName>
+            </respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
-            <idno>PUU England 1, S. 350-351, Nr. 90</idno><availability>
+            <idno>PUU England 1, S. 350-351, Nr. 90</idno>
+            <availability>
                <licence>Lizenz</licence>
             </availability>
          </publicationStmt>
          <sourceDesc>
-            <bibl type="main">PUU England 1, S. 350-351, Nr. 90</bibl><bibl type="jaffe">-</bibl>
-            <diploDesc><p><authen type="formula" n=""><p>-</p><!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel --></authen><issued><placeName>Clermont</placeName><date type="issued" when="1162-08-23">(1162) Aug. 23 (?)</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
-               </issued></p><p><legalActor type="issuer">Alexander III.</legalActor></p><p> <legalActor type="recipient">G(ilbert), Bischof von Hereford</legalActor></p><p><legalActor type="recipient">Got(fried), Archidiakon von Worcester</legalActor></p><!-- kann enthalten: persName/orgName, ggf roleName --><p><objectType n="">Papsturkunde, litterae cum filo canapis</objectType></p><p><objectType n="">Juristisches, Rechtsstreit</objectType></p><!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
-            <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>--></diploDesc>
+            <bibl type="jaffe">-</bibl>
+            <bibl type="main">PUU England 1, S. 350-351, Nr. 90</bibl>
+            <diploDesc>
+               <p>
+                  <authen type="formula" n="na">
+                     <p>-</p>
+                     <!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel -->
+                  </authen>
+                  <issued>
+                     <placeName>Clermont</placeName>
+                     <date type="issued" when="1162-08-23">(1162) Aug. 23 (?)</date>
+                     <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
+                  </issued>
+               </p>
+               <p>
+                  <legalActor type="issuer">Alexander III.</legalActor>
+               </p>
+               <p>
+                  <legalActor type="recipient">G(ilbert), Bischof von Hereford</legalActor>
+               </p>
+               <p>
+                  <legalActor type="recipient">Got(fried), Archidiakon von Worcester</legalActor>
+               </p>
+               <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p>
+                  <objectType n="">Papsturkunde, litterae cum filo canapis</objectType>
+               </p>
+               <p>
+                  <objectType n="">Juristisches, Rechtsstreit</objectType>
+               </p>
+               <!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
+            <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>-->
+            </diploDesc>
          </sourceDesc>
       </fileDesc>
+      
       <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
          <langUsage>
             <language ident="ger">German</language>
             <language ident="lat">Latin</language>
             <language ident="en-GB">English</language>
-         </langUsage></profileDesc>
+         </langUsage>
+      </profileDesc>
    </teiHeader>
    <text>
       <body>
-         <div type="abstract"><head>Abstract:</head>
-            <p>Alexander III. bestätigt die von <persName>G(ilbert), Bischof von Hereford</persName>, und<persName> Got(fried), Archidiakon von Worcester, </persName>im Streit zwischen den <persName>Kanonikern des <orgName>Priorats St. Sepulcre</orgName></persName> (D. Worcester) und dem <orgName>Kollegiatsstift St. Mary's</orgName> (D. Worcester) um Pfarrrechte sowie eine jährliche Abgabe von 30 Denaren getroffene Entscheidung zugunsten des Kollegiatsstifts St. Mary's und weist die Richter an, die Befolgung des Urteils zu überwachen.</p>
+         <div type="abstract">
+            <head>Abstract</head>
+            <p><persName>Alexander III.</persName> bestätigt die von <persName>G(ilbert), Bischof von
+               Hereford</persName>, und <persName>Got(fried), Archidiakon von Worcester</persName>, im Streit zwischen den <orgName>Kanonikern des <orgName>Priorats St.
+                     Sepulchre</orgName></orgName> (D. Worcester) und dem <orgName>Kollegiatsstift
+                  St. Mary's</orgName> (D. Worcester) um Pfarrrechte sowie eine jährliche Abgabe von
+               30 Denaren getroffene Entscheidung zugunsten des Kollegiatsstifts St. Mary's. Er weist die delegierten Richter an, die Befolgung des Urteils zu überwachen.</p>
          </div>
-                <div><head>Incipit:</head><diploPart type="incipit" xml:lang="lat">Causam que inter ecclesiam beate</diploPart></div>
-         <div><head>Datatio:</head><diploPart type="datatio">Dat. apud Clarummontem X. kal. septembris.</diploPart></div>
+         <div>
+            <head>Incipit</head>
+            <diploPart type="incipit" xml:lang="lat">Causam que inter ecclesiam beate</diploPart>
+         </div>
+         <div>
+            <head>Subscriptiones</head>
+            <diploPart type="subscriptio" xml:lang="lat">
+               <list>
+                  <item>[Kardinalsunterschriften. Diese können in Listen gruppiert werden.]</item>
+               </list>
+            </diploPart>
+         </div>
+         <div>
+            <head>Datatio</head>
+            <diploPart type="datatio">Dat. apud Clarummontem X. kal. septembris.</diploPart>
+         </div>
          <div type="msSources">
-             <head>Handschriftliche Überlieferung</head>
+            <head>Handschriftliche Überlieferung</head>
             <div>
-            <listBibl>   
-               <bibl>[Original]</bibl>
-               <bibl>Kopie: Chartular von St. Mary's, Warwick (15.-16. Jh.), London, The National Archives, Kew, E 164/22, fol. XIX, Nr. 26</bibl>
-               <bibl>[ggf. Druck]</bibl>
-            </listBibl>
-         </div>
+               <listBibl>
+                  <bibl type="original">[Original]</bibl>
+                  <bibl type="msCopy">Chartular von St. Mary's, Warwick (15.-16. Jh.), London, The National
+                     Archives, Kew, E 164/22, fol. 19, Nr. 26</bibl>
+                  <bibl type="print">[ggf. Druck]</bibl>
+               </listBibl>
+            </div>
          </div>
          <div type="decretals">
             <head>Dekretalen</head>
@@ -64,30 +126,70 @@
             </listBibl>
          </div>
          <div type="regesta">
-            <head>Regesten</head> <!-- Konkordanzregesten -->
+            <head>Regesten</head>
+            <!-- Konkordanzregesten -->
             <listBibl>
                <bibl>Chart. St. Mary's, S. 44, Nr. 37</bibl>
                <bibl>[Regest 2]</bibl>
             </listBibl>
          </div>
-          <div>
+         <div>
             <head>Diplomatischer Kommentar</head>
-            <diploDesc><p>Das Tagesdatum ist in der Handschrift verderbt. Datierung folgt einem nicht näher erläutertem Emendationsvorschlag von Holtzmann (vgl.<bibl> PUU England 1, S. 350-351</bibl>).</p></diploDesc>
+            <diploDesc>
+               <p>Das Tagesdatum ist in der Handschrift verderbt. Die Datierung folgt einem nicht näher
+                  erläutertem Emendationsvorschlag von Holtzmann (vgl. <bibl>PUU England 1, S.
+                     350-351</bibl>).</p>
+            </diploDesc>
          </div>
          <div type="commentary">
             <head>Sachkommentar</head>
-            <p>Zur Ernennung der delegierten Richter is <bibl>fe_00306</bibl>. In der Handschrift (vgl. <bibl>London, The National Archives, Kew, E 164/22, fol. XVIII, Nr. 27</bibl>) folgt die Sentenz der Richter unmittelbar auf das Delegationsmandat.</p>
+            <p>Zur Ernennung der delegierten Richter ist fe_00306. In der Handschrift
+               (vgl. <bibl>London, The National Archives, Kew, E 164/22, fol. XVIII, Nr. 27</bibl>)
+               folgt die Sentenz der Richter unmittelbar auf das Delegationsmandat.</p>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>
-         <listBibl>
-            <bibl>[Titel 1]</bibl>
-            <bibl>[Titel 2]</bibl>
-         </listBibl>
+            <listBibl>
+               <bibl>[Titel 1]</bibl>
+               <bibl>[Titel 2]</bibl>
+            </listBibl>
          </div>
          <div type="note">
             <head>Notizen</head>
-            <p>[@PL: Holtzmann emendiert eine Korruption des Datums unverständlicherweise zu "V.X." (vgl. PUU England 1, S. 350-351), errechnet aber die Datierung ohne diese Emendation auf den 23. August, gibt diese aber nicht als erschlossen an, sondern versieht sie mit einem Fragezeichen? Wie gehen wir damit um?</p><p/><p>Fragen/Möglichkeiten:</p><p>a) Datatio: Geben wir die vor dem "X" stehende Korruption in der Datatio an? Falls ja, in welcher Form (z.B. "[?]")? Übernehmen wir Holtzmanns Emendation? Erkundigen wir uns bei den National Archives, um die Frage zu klären?</p><p>b) Diplomatischer Kommentar: auf jeden Fall Kommentar zur Sachlage hinterlegen. </p><p>c) Datierung im Header: Lassen wir das "(?)" stehen? Verbessern wir auf "1162 Aug.", da das Datum nicht eindeutig zu erschließen ist? Spielen wir die möglichen Datumskonstellationen durch und präzisieren so die möglichen Ausstellungsdaten?</p><p/><p/><p/><p>Nach Endkorrektur löschen:</p><p>Alexander episcopus, seruus seruorum Dei, venerabili fratri G(ilberto) Herefordensi episcopo et dilecto filio Got(efrido) Wigorn(iensi) archidiacono salutem et apostolicam benedictionem.Causam, que inter ecclesiam beate Marie et Omnium Sanctorum et canonicos sancti Sepulchri de Warguic super parte cuiusdam parrochie et annua triginta denariorum pensione uertebatur, discretioni uestre commisisse nos meminimus audiendam et absque appellationis obstaculo fine canonico terminandam. Unde uos iuxta mandatum nostrum utraque parte ante uestram presentiam conuocata in negotio ipso debita diligentia processistis et rationibus tandem hinc inde auditis diligenter et cognitis partem ipsam parochie et triginta denariorum pensionem, sicut ex autentico scripto sententie uestre percepimus, predicte ecclesie sancte Marie et Omnium Sanctorum adiudicastis. Nos itaque eandem sententiam a uobis super eadem causa canonice promulgatam ratam et firmam habemus et eam auctoritate apostolica confirmamus, discretioni uestre per apostolica confirmamus, discretioni uestre per apostolica scripta mandantes, quatinus ipsam obseruari faciatis et executioni mandari, ita quidem, quod prefati canonici sancti Sepulchri nichil propter hoc ultra constitutam summam illis indebite soluere compellantur. Dat(um) apud Clarummontem X[?]VI kal(endas) septembris.Anmerkungen, Notizen und Fragen der Bearbeiter*in.]</p>
+            <p>@PL: Holtzmann emendiert eine Korruption des Datums unverständlicherweise zu "V.X."
+               (vgl. PUU England 1, S. 350-351), errechnet aber die Datierung ohne diese Emendation
+               auf den 23. August, gibt diese aber nicht als erschlossen an, sondern versieht sie
+               mit einem Fragezeichen? Wie gehen wir damit um?</p>
+            <p/>
+            <p>Fragen/Möglichkeiten:</p>
+            <p>a) Datatio: Geben wir die vor der Ziffer "X" stehende Korruption in der Datatio an? Falls
+               ja, in welcher Form (z.B. "[?]")? Übernehmen wir Holtzmanns Emendation? Erkundigen
+               wir uns bei den National Archives, um die Frage zu klären?</p>
+            <p>b) Diplomatischer Kommentar: auf jeden Fall Kommentar zur Sachlage hinterlegen. </p>
+            <p>c) Datierung im Header:</p><p>- Lassen wir das "(?)" stehen?</p><p>- Ändern wir auf breite Zeitspanne "1162 Aug.",
+               da das Datum nicht eindeutig zu erschließen ist?</p><p>- Engen wir die Zeitspanne ein (z.B. durch "um" oder "ca.")? Im Tag wurde das in WÜ bisher meines Wissens nach so geregelt, dass jeweils der vorhergehende und nachfolgende Tag mit hinterlegt wurden.</p><p>- Spielen wir die möglichen
+               Datumskonstellationen durch und präzisieren so die möglichen Ausstellungsdaten?</p>
+            <p/>
+            <p>Noch einfügen: The Cartulary of St. Mary's Collegiate Church, Warwick (FL bestellt) -&amp;gt; andere folio-Nummer? DAtumsfrage mit "c." gelöst</p>
+            <p/>
+            <p>Nach Endkorrektur löschen:</p>
+            <p>Alexander episcopus, seruus seruorum Dei, venerabili fratri G(ilberto) Herefordensi
+               episcopo et dilecto filio Got(efrido) Wigorn(iensi) archidiacono salutem et
+               apostolicam benedictionem.Causam, que inter ecclesiam beate Marie et Omnium Sanctorum
+               et canonicos sancti Sepulchri de Warguic super parte cuiusdam parrochie et annua
+               triginta denariorum pensione uertebatur, discretioni uestre commisisse nos meminimus
+               audiendam et absque appellationis obstaculo fine canonico terminandam. Unde uos iuxta
+               mandatum nostrum utraque parte ante uestram presentiam conuocata in negotio ipso
+               debita diligentia processistis et rationibus tandem hinc inde auditis diligenter et
+               cognitis partem ipsam parochie et triginta denariorum pensionem, sicut ex autentico
+               scripto sententie uestre percepimus, predicte ecclesie sancte Marie et Omnium
+               Sanctorum adiudicastis. Nos itaque eandem sententiam a uobis super eadem causa
+               canonice promulgatam ratam et firmam habemus et eam auctoritate apostolica
+               confirmamus, discretioni uestre per apostolica confirmamus, discretioni uestre per
+               apostolica scripta mandantes, quatinus ipsam obseruari faciatis et executioni
+               mandari, ita quidem, quod prefati canonici sancti Sepulchri nichil propter hoc ultra
+               constitutam summam illis indebite soluere compellantur. Dat. apud Clarummontem
+               X. kal. septembris.</p>
          </div>
       </body>
    </text>
