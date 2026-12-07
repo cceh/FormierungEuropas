@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
+   <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
+   <teiHeader>
+      <fileDesc><titleStmt><title>fe_00201</title><respStmt><resp>Datenquelle</resp><persName>JM</persName></respStmt>
+            <respStmt><resp when="2026">Encoding</resp><persName>JM, JB, MG</persName></respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Die Formierung Europas</publisher>
+            <availability>
+               <licence>Lizenz</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl>Germ. Pont. 1, S. 27-28, Nr. 87</bibl><bibl type="jaffe">10645</bibl>
+            <!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind -->
+            <diploDesc>
+               <p><authen type="formula" n="na">
+                     <p>-</p>
+                     <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
+                  </authen></p>
+               <issued><placeName>Anagni</placeName><date type="issued" when="1161-01-20">(1161) Jan. 20 </date>
+                  <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
+               </issued>
+               <p><legalActor type="issuer">Alexander III.</legalActor></p>
+               <p><legalActor type="recipient">Eberhard, Erzbischof von Salzburg</legalActor></p>
+               <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><objectType n="">Papsturkunde, Litterae cum filo canapis</objectType></p><p><objectType n="">Kommentar zum Schisma, zeitgenössisch</objectType></p><p><objectType n="">Alexander III., Urheber</objectType></p>
+               <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
+            </diploDesc>
+         </sourceDesc>
+      </fileDesc>
+      
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+         <langUsage>
+            <language ident="ger">German</language>
+            <language ident="lat">Latin</language>
+            <language ident="en-GB">English</language>
+         </langUsage>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="abstract">
+            <head>Abstract</head>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName></legalActor> lobt <legalActor cert="high" type="recipient" xml:space="default"><persName>Eberhard, Erzbischof von Salzburg,</persName></legalActor> für seine Standhaftigkeit im Schisma und seinen unerschütterlichen Einsatz für die Einheit der römischen Kirche.<list>
+                  <item>Er verkündet, dass sowohl die Kirche des lateinischen Ostens, wo eigens dafür in <placeName>Nazareth</placeName> eine Synode abgehalten wurde, als auch die französische, englische, spanische und gesamte abendländische Kirche ihn als spirituellen Vater und Papst anerkannt sowie <persName>Octavian</persName> und <persName>Kaiser Friedrich</persName> exkommuniziert hätten.</item><item> Alexander ruft Eberhard auf, weiter standhaft zu bleiben und außerdem seine Suffragane und benachbarten Bischöfe wie auch den Kaiser zur Rückkehr zur Einheit der Kirche zu bewegen. </item><item>Zuletzt fordert er den Erbischof auf, Berichte über den Zustand der Salzburger Kirche und des Reiches an seine Kurie zu senden.</item>
+               </list></p>
+         </div>
+
+         <div><head>Incipit</head><diploPart type="incipit" xml:lang="lat">Ad hereses et scismata resecanda</diploPart></div>
+         <div>
+            <head>Subscriptiones</head>
+            <diploPart type="subscriptio" xml:lang="lat"><list>
+                  <item>-</item>
+               </list></diploPart>
+         </div>
+         <div><head>Datatio</head><diploPart type="datatio">Dat. Anagnie, XIII. K. Febr.</diploPart></div>
+         <div type="msSources">
+            <head>Frühester Überlieferungsträger</head>
+            <div>
+               <listBibl>
+                  <bibl type="original">-</bibl>
+                  <bibl type="msCopy">Wien, Österreichische Nationalbibliothek, Codex Vindobonensis Palatinus (CVP) 629, fol. 49r-50r</bibl><bibl type="msCopy">Hannover, Niedersächsische Landesbibliothek, Codex XI 671, fol. 469r-470v</bibl>
+                  <bibl type="print">-</bibl>
+               </listBibl>
+            </div>
+         </div>
+         <div type="decretals">
+            <head>Dekretalen</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="historiography">
+            <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
+            <listBibl>
+               <bibl>Willelmi Tyrensis Archiepiscopi Chronicon, lib. 18, cap. 29 (über das Konzil in Nazareth)</bibl>
+            </listBibl>
+         </div>
+         <div type="editions">
+            <head>Editionen</head>
+            <listBibl>
+               <bibl/>
+               <bibl>Hödl/Classen, Admonter Briefsammlung, S. 118-121, Nr. 65, S. 118–121; digital verfügbar unter: https://www.dmgh.de/mgh_briefe_d_dt_kaiserzeit_6/index.htm#page/118/mode/1up</bibl><bibl>Migne PL 200, Sp. 101c–103b, Nr. 30</bibl>
+            </listBibl>
+         </div>
+         <div type="regesta">
+            <head>Regesten</head>
+            <listBibl>
+               <bibl>JL 10645</bibl>
+               <bibl>Germ. Pont. 1, S. 27-28, Nr. 87</bibl>
+            </listBibl>
+         </div>
+         <div>
+            <head>Diplomatischer Kommentar</head>
+            <diploDesc>
+               <p>Das päpstliche Schreiben ist nur noch in kopialer Form überliefert. Dem Inhalt und Wortlaut (<diploPart>per apostolica scripta fraternitatem tuam rogamus, monemus et exhortamur ...</diploPart>) nach zu urteilen, muss es sich jedoch um eine Litterae cum filo canapis gehandelt haben. Zur Datierung vgl. Hödl/Classen, Admonter Briefsammlung, S. 118, Anm. 64).</p>
+            </diploDesc>
+         </div>
+         <div type="commentary">
+            <head>Sachkommentar</head>
+            <p>Dieser päpstlichen Litterae waren fünf weitere Schreiben beigelegt: Ein Schreiben des <persName>Kardinalbischofs Hubald von Ostia</persName> an den Erzbischof Eberhard von Salzburg (<bibl>Hödl/Classen, Admonter Briefsammlung, S. 121, Nr. 66</bibl>; ##FE Nr. 00202##), ein Schreiben des <persName>Patriarchen Amalrich von Jerusalem</persName> an Alexander III. (<bibl>Hödl/Classen, Admonter Briefsammlung, S. 122-123, Nr. 67</bibl>; ##FE Nr. ##), das Anerkennungsschreiben <persName>König Heinrichs II. von England</persName> an Alexander III. (<bibl>Hödl/Classen, Admonter Briefsammlung, S. 123-124, Nr. 68</bibl>; ##FE Nr. ##), das Anerkennungsschreiben <persName>König Ferdinands II. von Spanien</persName> an Alexander III. (<bibl>Hödl/Classen, Admonter Briefsammlung, S. 124-125, Nr. 69;</bibl> ##FE Nr. ##) und ein Schreiben des <persName>Abtes Fastrad von Clairvaux</persName> an den <persName>Bischof Omnibonus von Verona</persName>, in dem er über die Synode von <placeName>Beauvais</placeName> (Juli 1160) berichtet (<bibl>Hödl/Classen, Admonter Briefsammlung, S. 125-127, Nr. 70</bibl>; ##FE Nr. ##). Zum Inhalt und zur Datierung vgl. <bibl>Hödl, Admonter Briefsammlung, S. 454-457</bibl>. </p>
+         </div>
+         <div type="bibliography">
+            <head>Bibliographie</head>
+            <listBibl>
+               <bibl>Hödl, Admonter Briefsammlung, S. 454-457</bibl><bibl>Wollmann, Alexandrinisches Bollwerk, S. ##</bibl><bibl>Classen, Konzil von Toulouse, S. 220-223</bibl>
+            </listBibl>
+         </div>
+         <div type="note">
+            <head>Notizen</head>
+            <p>##Evtl. Wollmann, Ein alexandrinisches Bollwerk, nach Erscheinen des Aufsatzes zitieren?##</p>
+         </div>
+         <!--  Bei den Dateien aus RI stehen hier der Inhalt aus der Tabellenspalte "footnote", Annotationen sind als <note> aufgenommen.-->
+      </body>
+   </text>
+</TEI>

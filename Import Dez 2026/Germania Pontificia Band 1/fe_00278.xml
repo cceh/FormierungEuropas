@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
+   <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>fe_00278</title><respStmt>
+               <resp>Datenquelle</resp>
+               <persName>NW</persName>
+            </respStmt>
+            <respStmt>
+               <resp when="2026">Encoding</resp>
+               <persName>NW, JB</persName>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Die Formierung Europas</publisher>
+            <availability>
+               <licence>Lizenz</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl>Germ. Pont. 1, S. 87-88, Nr. 1</bibl><bibl type="jaffe">12800</bibl>
+            <!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind -->
+            <diploDesc>
+               <p><authen type="formula" n="na">
+                     <p>-</p>
+                     <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
+                  </authen></p>
+               <issued><placeName>Venedig</placeName><date type="issued" when="1177-04-07">1177 Apr. 7</date>
+                  <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
+               </issued>
+               <p><legalActor type="issuer">Alexander III.</legalActor></p>
+               <p><legalActor type="recipient">Benediktinerkloster St. Veit</legalActor></p>
+               <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><objectType n="">Papsturkunde, feierliches Privileg</objectType></p>
+               <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
+               <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
+               <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
+            </diploDesc>
+         </sourceDesc>
+      </fileDesc>
+      
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+         <langUsage>
+            <language ident="ger">German</language>
+            <language ident="lat">Latin</language>
+            <language ident="en-GB">English</language>
+         </langUsage>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="abstract">
+            <head>Abstract</head>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName></legalActor> gewährt auf Bitten des Abts dem <legalActor cert="high" type="beneficiary" xml:space="default"><orgName>Benediktinerkloster St. Veit</orgName></legalActor> (D. Salzburg) folgende Rechte:<list>
+                  <item>die Aufnahme in den apostolischen Schutz.</item><item>die Bestätigung der Einrichtung der religiösen Gemeinschaft nach der Regel des hl. Benedikt.</item><item>die Bestätigung aller Besitzungen und Güter, die das Kloster in der Gegenwart rechtmäßig besitzt beziehungsweise in der Zukunft rechtmäßig erwerben wird, darunter einige namentlich genannte Besitzungen sowie insbesondere die Kirchen, die <persName>Eberhard I., der Erzbischof von Salzburg,</persName> und <persName>Konrad I., der Erzbischof von Salzburg,</persName> dem Kloster übereignet haben.</item><item>die Bestätigung der Einrichtung und der Verlegung des Klosters an einen geeigneteren Ort.</item><item>das Recht, freie und ungebundene Personen (<diploPart>liberas et absolutas personas</diploPart>) aufzunehmen, sofern niemand Widerspruch einlegt.</item><item>das freie Begräbnisrecht.</item>
+               </list></p>
+            <p>Ferner legt er fest:<list><item>dass es dem Kloster freisteht, Weihegaben und Oblationen gottesfürchtiger Menschen anzunehmen.</item><item>das Perturbationsverbot.</item></list></p>
+            <p>Schlussformeln: Sanctio negativa und positiva.</p>
+         </div>
+
+         <div><head>Incipit</head><diploPart type="incipit" xml:lang="lat">Religiosam vitam eligentibus apostolicum convenit</diploPart></div>
+         <div>
+            <head>Subscriptiones</head>
+            <diploPart type="subscriptio" xml:lang="lat"><list>
+                  <item>(R.) Ego Alexander catholice ecclesie episcopus subscripsi. (BV.)</item><item>Ego <persName>Manfredus Prenestinus episcopus</persName> subscripsi.</item><item>Ego <persName>Iohannes presbyter cardinalis tituli sancte Anastasie</persName> subscripsi.</item><item>Ego <persName>Boso presbyter cardinalis sancte Pudentiane tituli Pastoris</persName> subscripsi.</item><item>Ego <persName>Cinthyus diaconus cardinalis sancti Adriani</persName> subscripsi.</item><item>Ego <persName>Hugo diaconus cardinalis sancti Eustachii iuxta templum Agrippe</persName> subscripsi.</item><item>Ego <persName>Hugo diaconus cardinalis sancti Angeli</persName> subscripsi.</item><item>Ego <persName>Raynerius diaconus cardinalis sancti Georgii ad Velum aureum</persName> subscripsi.</item>
+               </list></diploPart>
+         </div>
+         <div>
+            <head>Datatio</head>
+            <diploPart type="datatio">Datum Venetiis in Rivo alto per manum <legalActor cert="high" type="notary" xml:space="default"><persName>Gerardi sancte Romane ecclesie subdiaconi et notarii,</persName></legalActor> VII idus Aprilis, indictione X, incarnationis dominice anno MCLXXVIII, pontificatus vero domni Alexandri pape III, anno octavo decimo.</diploPart></div>
+         <div type="msSources">
+            <head>Frühester Überlieferungsträger</head>
+            <div>
+               <listBibl>
+                  <bibl type="original">Leipzig, Universitätsbibliothek, ##??##</bibl>
+                  <bibl type="msCopy">-</bibl>
+                  <bibl type="print">-</bibl>
+               </listBibl>
+            </div>
+         </div>
+         <div type="decretals">
+            <head>Dekretalen</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="historiography">
+            <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="editions">
+            <head>Editionen</head><listBibl>
+               <bibl>UB St. Veit, S. 7-9, Nr. 7</bibl><bibl>Monumenta Boica 5, S. 239-241, Nr. 4</bibl>
+            </listBibl>
+         </div>
+         <div type="regesta">
+            <head>Regesten</head>
+            <listBibl>
+               <bibl>JL 12800</bibl>
+               <bibl>Germ. Pont. 1, S. 87-88, Nr. 1</bibl><bibl>UB Steiermark 3, S. 9, Nr. 7</bibl>
+            </listBibl>
+         </div>
+         <div>
+            <head>Diplomatischer Kommentar</head>
+            <diploDesc>
+               <p>-</p>
+            </diploDesc>
+         </div>
+         <div type="commentary">
+            <head>Sachkommentar</head>
+            <p>Der Abt des Benediktinerkloster St. Veit wird nicht namentlich genannt. Möglicherweise handelt es sich um <persName>Heinrich I., den Abt des Benediktinerklosters St. Veit,</persName> dessen Abbatiat 1171 und dessen Tod 1190 belegt sind (vgl. <bibl>Hartig, Die oberbayerischen Stifte 1, S. 67</bibl>).</p><p>Dass es sich bei dem genannten Salzburger Erzbischof Konrad um Konrad I. von Abenberg gehandelt haben dürfte, legt seine Nennung als <diploPart>Conradus senior</diploPart> nahe.</p><p>Durch Eberhard I. erfolgten mehrere Zuwendungen an das Kloster (vgl. <bibl>Monumenta Boica 5, S. 235-236, Nr. 1, und S. 236-237, Nr. 2</bibl>)</p><p>Die hier von Alexander III. bestätigte Verlegung des Klosters erfolgte bereits 1171 mit Genehmigung der Stifterfamilie, da am ursprünglichen Standort Wasser und somit Mühlen fehlten. Das Kloster wurde auf dem Veitsberg über der Rott neu errichtet (vgl. <bibl>Hartig, Die oberbayerischen Stifte 1, S. 64</bibl>).</p>
+         </div>
+         <div type="bibliography">
+            <head>Bibliographie</head>
+            <listBibl>
+               <bibl>Hartig, Die oberbayerischen Stifte 1, S. 64-68</bibl>
+            </listBibl>
+         </div>
+         <div type="note">
+            <head>Notizen</head>
+            <p>[Aufteilen von Verlegung + Stiftung durch EB überdenken / Signatur klären -&amp;gt; UB Leipzig gehackt // Das Original datiert auf das Jahr 1178, Indiktion und Pontifikatsjahr deuten aber auf das Jahr 1177 hin. Am 7. April 1178 war Alexander III. außerdem laut Itinerar nicht in Venedig, sondern in Rom. Sollte das im diplomatischen Kommentar diskutiert werden?]</p>
+         </div>
+         <!--  Bei den Dateien aus RI stehen hier der Inhalt aus der Tabellenspalte "footnote", Annotationen sind als <note> aufgenommen.-->
+      </body>
+   </text>
+</TEI>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
+   <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
+   <teiHeader>
+      <fileDesc><titleStmt><title>fe_00273</title><respStmt>
+               <resp>Datenquelle</resp>
+               <persName>NW</persName>
+            </respStmt>
+            <respStmt>
+               <resp when="2026">Encoding</resp>
+               <persName>NW, JB</persName>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Die Formierung Europas</publisher>
+            <availability>
+               <licence>Lizenz</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl>Germ. Pont. 1, S. 67, Nr. 5</bibl><bibl type="jaffe">11630</bibl>
+            <!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind -->
+            <diploDesc>
+               <p><authen type="formula" n="na">
+                     <p>-</p>
+                     <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
+                  </authen></p>
+               <issued><placeName>Benevent</placeName><date type="issued" when="1169-07-01">1169 Jul. 1 </date>
+                  <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
+               </issued>
+               <p><legalActor type="issuer">Alexander III.</legalActor></p>
+               <p><legalActor type="recipient">Augustiner-Chorherrenstift St. Zeno</legalActor></p><p><legalActor type="recipient">Alhard, Propst des Augustiner-Chorherrenstifts St. Zeno</legalActor></p>
+               <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><objectType n="">Papsturkunde, feierliches Privileg</objectType></p>
+               <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
+               <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
+               <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
+            </diploDesc>
+         </sourceDesc>
+      </fileDesc>
+      
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+         <langUsage>
+            <language ident="ger">German</language>
+            <language ident="lat">Latin</language>
+            <language ident="en-GB">English</language>
+         </langUsage>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="abstract">
+            <head>Abstract</head>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName></legalActor> gewährt auf Bitten des <legalActor cert="high" type="recipient" xml:space="default"><persName>Propsts Alhard</persName></legalActor> dem <legalActor cert="high" type="beneficiary" xml:space="default"><orgName>Augustiner-Chorherrenstift St. Zeno</orgName></legalActor> (D. Salzburg) nach dem Vorbild seiner Vorgänger <persName>Eugen III.</persName> und <persName>Hadrian IV.</persName> folgende Rechte:<list>
+                  <item>die Aufnahme in den apostolischen Schutz.</item><item>die Bestätigung der Einrichtung der religiösen Gemeinschaft nach der Regel des hl. Augustinus.</item><item>die Bestätigung aller Besitzungen und Güter, die das Stift einst von seinem Gründer, <persName>Konrad I., dem Erzbischof von Salzburg,</persName> und anderen erhalten hat und in der Gegenwart rechtmäßig besitzt beziehungsweise in der Zukunft rechtmäßig erwerben wird, darunter einige namentlich genannte Besitzungen und unter Nennung der jeweiligen Stifter.</item><item>die freie Wahl des Propsts gemäß der Regel des hl. Augustinus.</item>
+               </list></p>
+            <p>
+               Ferner legt er fest:
+               <list><item>das Verbot, nach Ablegung der Profess ohne die Erlaubnis des Konvents das Stift zu verlassen, außer bei Übertritt zur strengeren Lebensweise (<diploPart>maior religio</diploPart>), und untersagt die Aufnahme des Ausscheidenden durch Dritte.</item><item>dass die Pfarrei von Reichenhall (<diploPart>plebs hallensis</diploPart>) – so wie es vom Erzbischof Konrad festgelegt wurde – von keinem seiner Nachfolger vom Stift entzogen werden darf, sondern unter der Autorität des Propsts verbleiben soll.</item><item>dass die Kapellen, die auf dem Gebiet des Stifts gegründet worden sind, der Salzburger Kirche unterstehen.</item><item>dass der Propst und die ihm anvertraute Kirche exempt von den Archidiakonen des Erzbistums Salzburg sind.</item><item>das Verbot, auf dem Gebiet des Stifts ohne Zustimmung des Erzbischofs von Salzburg und des Propsts neue Kapellen zu errichten.</item><item>das Perturbationsverbot.</item>
+               </list>
+               Schlussformeln: Sanctio negativa und positiva.</p>
+
+         </div>
+
+         <div>
+            <head>Incipit</head>
+            <diploPart type="incipit" xml:lang="lat"><diploPart type="datatio">Quoniam sine vere cultu religionis</diploPart></diploPart>
+         </div>
+         <div>
+            <head>Subscriptiones</head>
+            <diploPart type="subscriptio" xml:lang="lat"><list>
+                  <item>(R.) Ego Alexander catholice ecclesie episcopus subscripsi. (BV.)</item><item>Ego <persName>Hvbaldus Hostiensis episcopus</persName> subscripsi.</item><item>Ego <persName>Bernardus Portuensis et sancte Rufine episcopus</persName> subscripsi.</item><item>Ego <persName>Hvbaldus presbyter cardinalis tituli sancte Crucis in Ierusalem</persName> subscripsi</item><item>Ego <persName>Iohannes presbyter cardinalis sanctorum Iohannis et Pauli tituli Pamachii</persName> subscripsi.</item><item>Ego <persName>Iohannes presbyter cardinalis tituli sancte Anastasie</persName> subscripsi.</item><item>Ego <persName>Albertus presbyter cardinalis tituli sancti Laurentii in Lucina</persName> subscripsi.</item><item>Ego <persName>Boso presbyter cardinalis sancte Pudentiane tituli Pastoris</persName> subscripsi</item><item>Ego <persName>Petrus presbyter cardinalis tituli sancti Laurentii in Damaso</persName> subscripsi.</item><item>Ego <persName>Iacintus diaconus cardinalis sancte Marie in Cosmydyn</persName> subscripsi.</item><item>Ego <persName>Arditio diaconus cardinalis sancti Theodori</persName> subscripsi.</item><item>Ego <persName>Cinthius diaconus cardinalis sancti Adriani</persName> subscripsi.</item><item>Ego <persName>Hugo diaconus cardinalis sancti Eustachii iuxta templum Agrippe</persName> subscripsi.</item><item>Ego <persName>Petrus diaconus cardinalis sancte Marie in Aquiro</persName> subscripsi.</item>
+               </list></diploPart>
+         </div>
+         <div><head>Datatio</head><diploPart type="datatio">Datum Benevent. per manum <legalActor cert="high" type="notary" xml:space="default"><persName>Gerhardi sancte Romane ecclesie notarii,</persName></legalActor> kalendas Iulii, indictione secunda, incarnationis dominice anno MCLXVIIII, pontificatus vero domni Alexandri papa III. anno decimo.</diploPart></div>
+         <div type="msSources">
+            <head>Frühester Überlieferungsträger</head>
+            <div>
+               <listBibl>
+                  <bibl type="original">München, Bayerisches Hauptstaatsarchiv, Kloster St. Zeno Urkunden 10; digital verfügbar unter: https://dfg-viewer.de/show?tx_dlf%5bid%5d=https://www.gda.bayern.de/mets/bd780809-c3b0-4d5f-b8a6-eb588fefb4a3</bibl>
+                  <bibl type="msCopy">-</bibl>
+                  <bibl type="print">-</bibl>
+               </listBibl>
+            </div>
+         </div>
+         <div type="decretals">
+            <head>Dekretalen</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="historiography">
+            <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="editions">
+            <head>Editionen</head>
+            <listBibl>
+               
+               <bibl>Monumenta Boica 3, S. 544-545, Nr. 13 (mit Auslassungen und ohne Subskribenten)</bibl>
+            </listBibl>
+         </div>
+         <div type="regesta">
+            <head>Regesten</head>
+            <listBibl><bibl>Germ. Pont. 1, S. 67, Nr. 5</bibl><bibl>JL 11630</bibl>
+               <bibl>Lang, Regesta 1, S. 266</bibl>
+            </listBibl>
+         </div>
+         <div>
+            <head>Diplomatischer Kommentar</head>
+            <diploDesc>
+               <p>Rota; Inschrift: <diploPart cert="high" type="rota" xml:space="default">s(an)c(tu)s PETRUS | s(an)c(tu)s PAULUS | ALEXA | NDER | p(a)p(a) | III.</diploPart>, Devise: <diploPart cert="high" type="rota" xml:space="default">vias tuas domine [demonstra] michi</diploPart>.  </p><p>Bulle an gelben und roten Seidenfäden; Avers-Seite: <diploPart>ALEX | ANDER| P(A)P(A) III.</diploPart>; Revers-Seite: <diploPart>S(ANCTUS) P(AULUS) S(ANCTUS) PE(TRUS)</diploPart>, samt den Porträts der Apostelfürsten.</p>
+            </diploDesc>
+         </div>
+         <div type="commentary">
+            <head>Sachkommentar</head>
+            <p>Alexander III. greift hier die Vorurkunden seiner Amtsvorgänger, Eugens III. (vgl. <bibl>Germ. Pont. 1, S. 66-67, Nr. 3; JL 8949</bibl>) und Hadrians IV. (vgl. <bibl>Germ. Pont. 1, S. 67, Nr. 4; JL 10257</bibl>), für das Augustiner-Chorherrenstift St. Zeno wieder auf. Allesamt beziehen sich auf die Gründung des Augustiner-Chorherrenstifts St. Zeno durch Konrad I., den Erzbischof von Salzburg, Anfang April 1136 (vgl. <bibl>Meiller, Regesta, S. 30, Nr. 167</bibl>). Die Seelsorge über die Pfarrei Reichenhall unterstand seit der Gründung des Stifts dem Propst von St. Zeno (vgl. <bibl>Lang, Augustiner-Chorherrenstift St. Zeno, S. 252-253</bibl>).</p>
+         </div>
+         <div type="bibliography">
+            <head>Bibliographie</head>
+            <listBibl>
+               <bibl>Lang, Augustiner-Chorherrenstift St. Zeno, S. 124-146</bibl>
+            </listBibl>
+         </div>
+         <div type="note">
+            <head>Notizen</head>
+            <p/>
+         </div>
+         <!--  Bei den Dateien aus RI stehen hier der Inhalt aus der Tabellenspalte "footnote", Annotationen sind als <note> aufgenommen.-->
+      </body>
+   </text>
+</TEI>
