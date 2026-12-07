@@ -1,59 +1,130 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
-<TEI source="formierung-europas_puu-in" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <!-- Ordnername hier ergänzen -->
+<TEI source="formierung-europas_puu-in" xmlns="http://www.tei-c.org/ns/1.0"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <!-- Ordnername hier ergänzen -->
    <teiHeader>
-      <fileDesc><titleStmt><title>fe_00315</title><respStmt><resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp><persName>IB</persName></respStmt><respStmt><resp when="2024">Encoding:</resp><persName>IB</persName></respStmt></titleStmt>
+      <fileDesc>
+         <titleStmt>
+            <title>fe_00315</title>
+            <respStmt>
+               <resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp>
+               <persName>IB</persName>
+            </respStmt>
+            <respStmt>
+               <resp when="2024">Encoding</resp>
+               <persName>IB, FL</persName>
+            </respStmt>
+         </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
-            <idno>PUU England 1, S. 354-355, Nr. 93</idno><availability>
+            <idno>PUU England 1, S. 354-355, Nr. 93</idno>
+            <availability>
                <licence>Lizenz</licence>
             </availability>
          </publicationStmt>
          <sourceDesc>
-            <bibl type="main">PUU England 1, S. 354-355, Nr. 93</bibl><bibl type="jaffe">-</bibl>
-            <diploDesc><p><authen type="formula" n=""><p>-</p><!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel --></authen><issued><placeName>Tours</placeName><date type="issued" when="1162-10-28">(1162) Okt. 28</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
-               </issued></p>
-               <p><legalActor type="issuer">Alexander III.</legalActor></p>
-               <p> <legalActor type="recipient">Johann, Prior der Augustinerpriorei Trentham</legalActor></p><p><legalActor type="recipient">Domkapitel des Klosters Trentham</legalActor></p> <!-- kann enthalten: persName/orgName, ggf roleName -->
-               <p><objectType n="">Papsturkunde, Litterae cum serico</objectType></p><p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
-<!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
-            <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>--></diploDesc>
+            <bibl type="jaffe">-</bibl>
+            <bibl type="main">PUU England 1, S. 354-355, Nr. 93</bibl>
+            <diploDesc>
+               <p>
+                  <authen type="formula" n="na">
+                     <p>-</p>
+                     <!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel -->
+                  </authen>
+                  <issued>
+                     <placeName>Tours</placeName>
+                     <date type="issued" when="1162-10-28">(1162) Okt. 28</date>
+                     <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
+                  </issued>
+               </p>
+               <p>
+                  <legalActor type="issuer">Alexander III.</legalActor>
+               </p>
+               <p>
+                  <legalActor type="recipient">Johann, Prior der Augustinerpriorei
+                     Trentham</legalActor>
+               </p>
+               <p>
+                  <legalActor type="recipient">Domkapitel des Klosters Trentham</legalActor>
+               </p>
+               <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p>
+                  <objectType n="">Papsturkunde, Litterae cum serico</objectType>
+               </p>
+               <p>
+                  <objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType>
+               </p>
+               <!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
+            <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>-->
+            </diploDesc>
          </sourceDesc>
       </fileDesc>
-      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+      <xenoData>
+         <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+            xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+            xmlns:as="http://www.w3.org/ns/activitystreams#"
+            xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#"
+            xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/"
+            xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#"
+            xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/"
+            xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#"
+            xmlns:bf="http://www.openlinksw.com/schemas/bif#"
+            xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#"
+            xmlns:org="http://www.w3.org/ns/org#"/>
+      </xenoData>
+      <profileDesc>
          <langUsage>
             <language ident="ger">German</language>
             <language ident="lat">Latin</language>
             <language ident="en-GB">English</language>
-         </langUsage></profileDesc>
+         </langUsage>
+      </profileDesc>
    </teiHeader>
    <text>
       <body>
-         <div type="abstract"><head>Abstract:</head>
-            <p>Alexander III. bestätigt <persName>Johann, Prior der <orgName>Augustinerpriorei Trentham</orgName></persName> (D. Coventry-Lichfield), und den <orgName>Kanonikern von Trentham</orgName> folgende Rechte:</p><p><list>
-		<item>die Freiheit von Synodalabgabe samt Immunität, wie sie <persName>Walter, Bischof von Coventry</persName>, erlassen hat</item>
-		</list></p>
-		<p>Schlussformel: Sanctio negativa</p>
+         <div type="abstract">
+            <head>Abstract</head>
+            <p><persName>Alexander III.</persName> bestätigt <persName>Johann, Prior der <orgName>Augustinerpriorei
+                     Trentham</orgName></persName> (D. Coventry-Lichfield), und den
+                  <orgName>Kanonikern von Trentham</orgName> folgende Rechte:</p>
+            <p>
+               <list>
+                  <item>die Freiheit von Synodalabgabe samt Immunität, wie sie <persName>Walter,
+                        Bischof von Coventry</persName>, erlassen hat</item>
+               </list>
+            </p>
+            <p>Schlussformel: Sanctio negativa</p>
          </div>
-        <div><head>Incipit:</head><diploPart type="incipit" xml:lang="lat">Iustis petentium desideriis dignum est</diploPart></div>
+         <div>
+            <head>Incipit</head>
+            <diploPart type="incipit" xml:lang="lat">Iustis petentium desideriis dignum
+               est</diploPart>
+         </div>
          <div>
             <head>Subscriptiones</head>
-            <diploPart type="subscriptio" xml:lang="lat"><list>
+            <diploPart type="subscriptio" xml:lang="lat">
+               <list>
                   <item>[Diplomatische Transkription der Zeugenlisten. Kardinalsunterschriften
                      können auch in drei separaten Listen gruppiert werden.]</item>
-               </list></diploPart>
+               </list>
+            </diploPart>
          </div>
-         <div><head>Datatio</head><diploPart type="datatio">Dat. Turon. V kal. nouembris.</diploPart></div>
+         <div>
+            <head>Datatio</head>
+            <diploPart type="datatio">Dat. Turon. V kal. nouembris.</diploPart>
+         </div>
          <div type="msSources">
-             <head>Handschriftliche Überlieferung</head>
+            <head>Handschriftliche Überlieferung</head>
             <div>
-            <listBibl>   
-               <bibl>[Original]</bibl>
-               <bibl>Kopie: Chartular der Kathedrale von Lichfield (12.-13. Jh), London, British Library, Harley MS 3868,  fol. 35</bibl>
-               <bibl>[ggf. Druck]</bibl>
-            </listBibl>
-         </div>
+               <listBibl>
+                  <bibl type="original">[Original]</bibl>
+                  <bibl type="msCopy">Chartular der Kathedrale von Lichfield (12.-13. Jh), London, British
+                     Library, Harley MS 3868, fol. 35</bibl>
+                  <bibl type="print">[ggf. Druck]</bibl>
+               </listBibl>
+            </div>
          </div>
          <div type="decretals">
             <head>Dekretalen</head>
@@ -76,30 +147,48 @@
             </listBibl>
          </div>
          <div type="regesta">
-            <head>Regesten</head> <!-- Konkordanzregesten -->
+            <head>Regesten</head>
+            <!-- Konkordanzregesten -->
             <listBibl>
                <bibl>[Regest 1]</bibl>
                <bibl>[Regest 2]</bibl>
             </listBibl>
          </div>
-          <div>
+         <div>
             <head>Diplomatischer Kommentar</head>
-            <diploDesc><p/></diploDesc>
+            <diploDesc>
+               <p/>
+            </diploDesc>
          </div>
          <div type="commentary">
             <head>Sachkommentar</head>
-            <p>Die Vorurkunde <persName>Walter (Durdent), Bischof von Coventry</persName> (1149-1159) ist in derselben Handschrift überliefert: <bibl>London, British Library, Harley MS 3868, fol. 34</bibl>; ediert in: <bibl>Chart. Trentham, S. 301</bibl>. Holtzmann (<bibl>PUU England 1, S. 354</bibl>) verortet Walters Tod (7. Dezember 1159, vgl. <bibl>Powicke/Fryde, British Chronology, S. 233</bibl>) irrtümlich im Jahr 1161.</p>
+            <p>Die Vorurkunde <persName>Walter (Durdent), Bischof von Coventry</persName>
+               (1149-1159) ist in derselben Handschrift überliefert: <bibl>London, British Library,
+                  Harley MS 3868, fol. 34</bibl>; ediert in: <bibl>Chart. Trentham, S. 301</bibl>.
+               Holtzmann (<bibl>PUU England 1, S. 354</bibl>) verortet Walters Tod (7. Dezember
+               1159, vgl. <bibl>Powicke/Fryde, British Chronology, S. 233</bibl>) irrtümlich im Jahr
+               1161.</p>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>
-         <listBibl>
-            <bibl>[Titel 1]</bibl>
-            <bibl>[Titel 2]</bibl>
-         </listBibl>
+            <listBibl>
+               <bibl>[Titel 1]</bibl>
+               <bibl>[Titel 2]</bibl>
+            </listBibl>
          </div>
          <div type="note">
             <head>Notizen</head>
-            <p>Nach Endkorrektur löschen:</p><p/><p>Alexander episcopus servus servorum Dei. Dilectis filiis Iohanni priori et canonicis de Trentham salutem et apostolicam benedictionem.Iustis petentium desideriis dignum est nos facilem prebere consensum et vota, que a rationis tramite non discordant, effectu sunt prosequente complenda. Eapropter, dilecti in domino filii, vestris iustis postulationibus grato concurrentes assensu synodalem pensionem et immunitatem, quam bone memorie W. quondam Coventrensis episcopus vobis remisit, sicut in autentico scripto eius continetur, devotioni vestre auctoritate apostolica confirmamus et presentis scripti patrocinio communimus. Statuentes, ut nulli omnino etc. Si quis autem etc.Dat. Turon. V kal. novembris.</p>
+            <p>Nach Endkorrektur löschen:</p>
+            <p/>
+            <p>Alexander episcopus servus servorum Dei. Dilectis filiis Iohanni priori et canonicis
+               de Trentham salutem et apostolicam benedictionem.Iustis petentium desideriis dignum
+               est nos facilem prebere consensum et vota, que a rationis tramite non discordant,
+               effectu sunt prosequente complenda. Eapropter, dilecti in domino filii, vestris
+               iustis postulationibus grato concurrentes assensu synodalem pensionem et immunitatem,
+               quam bone memorie W. quondam Coventrensis episcopus vobis remisit, sicut in autentico
+               scripto eius continetur, devotioni vestre auctoritate apostolica confirmamus et
+               presentis scripti patrocinio communimus. Statuentes, ut nulli omnino etc. Si quis
+               autem etc.Dat. Turon. V kal. novembris.</p>
          </div>
       </body>
    </text>
