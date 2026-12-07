@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
+   <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>fe_00271</title><respStmt>
+               <resp>Datenquelle</resp>
+               <persName>NW</persName>
+            </respStmt>
+            <respStmt>
+               <resp when="2026">Encoding</resp>
+               <persName>NW, JB, MG</persName>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Die Formierung Europas</publisher>
+            <availability>
+               <licence>Lizenz</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl>Germ. Pont. 1, S. 54, Nr. 3</bibl><bibl type="jaffe">11363</bibl>
+            <!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind -->
+            <diploDesc>
+               <p><authen type="formula" n="na">
+                     <p>-</p>
+                     <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
+                  </authen></p>
+               <issued><placeName>Benevent</placeName><date type="issued" when="1167-09-24">(1167) Sep. 24</date>
+                  <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
+               </issued>
+               <p><legalActor type="issuer">Alexander III.</legalActor></p>
+               <p><legalActor type="recipient">Heinrich, Abt des Benediktinerklosters Biburg</legalActor></p>
+               <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><objectType n="">Papsturkunde, Litterae (cum filo canapis)</objectType></p>
+               <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
+               <p><objectType n="">Anweisung, Translation</objectType></p>
+               <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
+            </diploDesc>
+         </sourceDesc>
+      </fileDesc>
+      
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+         <langUsage>
+            <language ident="ger">German</language>
+            <language ident="lat">Latin</language>
+            <language ident="en-GB">English</language>
+         </langUsage>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="abstract">
+            <head>Abstract</head>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName> </legalActor>weist <legalActor cert="high" type="recipient" xml:space="default"><persName>Heinrich, den Abt des Benediktinerklosters Biburg,</persName></legalActor> an, das Abbatiat im <orgName>Benediktinerkloster St. Peter in Salzburg</orgName> (D. Salzburg) anzutreten. Er begründet die Translation mit dem schriftlichen Ersuchen der Brüder des Klosters und des Salzburger Erzbischofs, die Heinrich einstimmig zum Abt und Magister des Klosters gewählt haben, weil er dort aufgewachsen ist.  Heinrich soll daher die Brüder des <orgName>Benediktinerklosters Biburg</orgName> (D. Regensburg) von ihrem Gehorsam entbinden, damit sie sich einen neuen Abt wählen können und er sein neues Abbatiat antreten kann.</p>
+         </div>
+
+         <div><head>Incipit</head><diploPart type="incipit" xml:lang="lat">Dilecti filii nostri monasterii S.</diploPart></div>
+         <div>
+            <head>Subscriptiones</head>
+            <diploPart type="subscriptio" xml:lang="lat"><list>
+                  <item>-</item>
+               </list></diploPart>
+         </div>
+         <div><head>Datatio</head><diploPart type="datatio">Dat. Beneventi 1167, VIII. Kal. Octobr.</diploPart></div>
+         <div type="msSources">
+            <head>Frühester Überlieferungsträger</head>
+            <div>
+               <listBibl>
+                  <bibl type="original">-</bibl>
+                  <bibl type="msCopy">-</bibl>
+                  <bibl type="print">-</bibl>
+               </listBibl>
+            </div>
+         </div>
+         <div type="decretals">
+            <head>Dekretalen</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="historiography">
+            <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="editions">
+            <head>Editionen</head>
+            <listBibl>
+               
+               <bibl>Pez, Thesaurus anecdotorum 6, 1, Sp. 394-395, Nr. 10</bibl><bibl/>
+            </listBibl>
+         </div>
+         <div type="regesta">
+            <head>Regesten</head>
+            <listBibl>
+               <bibl>JL 11363</bibl>
+               <bibl>Germ. Pont. 1, S. 54, Nr. 3</bibl>
+            </listBibl>
+         </div>
+         <div>
+            <head>Diplomatischer Kommentar</head>
+            <diploDesc>
+               <p>Der Mandatscharakter der Littera (vgl. <bibl>Pez, Thesaurus anecdotorum 6, 1, Sp. 394-395, Nr. 10, hier Sp. 395</bibl>: <diploPart>per apostolica scripta [...] mandamus, quatenus</diploPart>) macht wahrscheinlich, dass es sich um eine Littera cum filo canapis gehandelt haben dürfte.</p><p>Die Datierung auf das Jahr 1167 ist zwar von späterer Hand eingetragen (vgl. <bibl>Pez, Thesaurus anecdotorum 6, 1, Sp. 394-395, Nr. 10</bibl>; <bibl>Germ. Pont. 1, S. 54, Nr. 3</bibl>), wird jedoch bis heute geteilt, da Heinrich, der damalige Abt des Benediktinerklosters St. Peter in Salzburg, noch vor Ende August 1167 zum Bischof von Gurk gewählt worden ist (vgl. <bibl>Monumenta historica ducatus Carinthiae 1, S. 191, Nr. 248</bibl>). </p><p>Die Datierung ist zum Teil unkommentiert und nicht nachvollziehbar verändert worden, was zu vernachlässigen ist (vgl. <bibl>Germ. Pont. 1, S. 54, Nr. 3</bibl>: <diploPart>Dat. Beneventi 8 kal. dec.</diploPart>).</p></diploDesc></div>
+         <div type="commentary">
+            <head>Sachkommentar</head>
+            <p>In dieser Sache erging ein weiteres Mandat Alexanders III. an das Benediktinerkloster Biburg (vgl. <bibl>Germ. Pont. 1, S. 54-55, Nr. 4</bibl>; ##FE Nr. 00272##).</p>
+         </div>
+         <div type="bibliography">
+            <head>Bibliographie</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="note">
+            <head>Notizen</head>
+            <p>[Refpoint 2???? /// Überlieferung??????]</p>
+         </div>
+         <!--  Bei den Dateien aus RI stehen hier der Inhalt aus der Tabellenspalte "footnote", Annotationen sind als <note> aufgenommen.-->
+      </body>
+   </text>
+</TEI>

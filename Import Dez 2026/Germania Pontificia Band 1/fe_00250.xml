@@ -1,43 +1,34 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
-<TEI source="formierung-europas_pontificia" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
    <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>fe_00247</title><respStmt>
-               <resp>Datenquelle</resp>
-               <persName>NW</persName>
-            </respStmt>
-            <respStmt>
-               <resp when="2026">Encoding</resp>
-               <persName>NW</persName>
-            </respStmt>
+            <title>fe_00250</title><respStmt><resp>Datenquelle</resp><persName>NW</persName></respStmt>
+            <respStmt><resp when="2026">Encoding</resp><persName>NW, JB, MG</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
             <availability>
-               <licence>Lizenz</licence>
-            </availability>
+               <licence>Lizenz</licence></availability>
          </publicationStmt>
          <sourceDesc>
-            <bibl>Germ. Pont. 1, S. 127, Nr. *16</bibl><bibl type="jaffe">–</bibl>
+            <bibl>Germ. Pont. 1, S. 93, Nr. *15</bibl><bibl type="jaffe">–</bibl>
+            
             <!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind -->
             <diploDesc>
                <p><authen type="formula" n="deperditum">
                      <p>*</p>
                      <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
                   </authen></p>
-               <issued><placeName>–</placeName><date type="issued" notBefore="1176-01-01" notAfter="1176-12-31">(1176)</date>
+               <issued><placeName>Venedig</placeName><date type="issued" notBefore="1177-01-01" notAfter="1177-12-31">(1177)</date>
                   <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
                </issued>
-               <p><legalActor type="issuer">Gualterius, Bischof von Albano</legalActor></p>
-               <p><legalActor type="recipient">Alexander III.</legalActor></p>
+               <p><legalActor type="issuer">Alexander III.</legalActor></p>
+               <p><legalActor type="recipient">Benediktinerkloster Admont</legalActor></p>
                <!-- kann enthalten: persName/orgName, ggf roleName -->
-               <p><objectType n="">[Typisierung 1]</objectType></p>
+               <p><objectType n="">Papsturkunde, unklassifizierbar</objectType></p>
                <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
-               <p><objectType n="">[Typisierung 2]</objectType></p>
+               <p><objectType n="">Administration, Diözesen</objectType></p>
                <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
             </diploDesc>
          </sourceDesc>
@@ -55,9 +46,7 @@
       <body>
          <div type="abstract">
             <head>Abstract</head>
-            <p>Gualterius, der Bischof von Albano,  .<list>
-                  <item>[Listeneintrag 1]</item>
-               </list></p>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName></legalActor> verweigert der Wahl <persName>Werners</persName> zum Abt des <legalActor cert="high" type="recipient" xml:space="default"><orgName>Benediktinerklosters Admont</orgName></legalActor> (D. Salzburg) seine Bestätigung, um die er ersucht worden ist. Werner war zuvor Abt des <orgName>Benediktinerklosters St. Lambrecht</orgName> (D. Salzburg) und wurde nun auf das Betreiben <persName>Romans II., des Bischofs von Gurk,</persName> zum Abt von Admont gewählt. Alexander verweist stattdessen auf die Zuständigkeit des Salzburger Erzbischofs, in dessen Erzdiözese beide Klöster liegen.</p>
          </div>
 
          <div>
@@ -66,9 +55,7 @@
          </div>
          <div>
             <head>Subscriptiones</head>
-            <diploPart type="subscriptio" xml:lang="lat"><list>
-                  <item>-</item>
-               </list></diploPart>
+            <diploPart type="subscriptio" xml:lang="lat"><list><item>-</item></list></diploPart>
          </div>
          <div>
             <head>Datatio</head>
@@ -92,44 +79,39 @@
          </div>
          <div type="historiography">
             <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
-            <listBibl>
-               <bibl>[Quelle 1]</bibl>
-            </listBibl>
+            <listBibl><bibl>Gesta Archiepiscoporum Salisburgensium (MGH SS 11), S. 48, cap. 28</bibl></listBibl>
          </div>
          <div type="editions">
             <head>Editionen</head>
             <listBibl>
-               
                <bibl>-</bibl>
             </listBibl>
          </div>
          <div type="regesta">
             <head>Regesten</head>
             <listBibl>
-               <bibl>JL –</bibl>
-               <bibl>Germ. Pont. 1, S. 127, Nr. *16</bibl>
+               <bibl>JL –</bibl><bibl>Germ. Pont. 1, S. 93, Nr. *15</bibl><bibl>Germ. Pont. 1, S. 105, Nr. *8</bibl>
             </listBibl>
          </div>
          <div>
             <head>Diplomatischer Kommentar</head>
             <diploDesc>
-               <p>[Angaben zu inneren und äußeren Merkmalen (Siegel, graphische Zeichen), Datierung und Echtheit. Literaturangaben (bibl) und Quellenzitate (diploPart) sind zulässig.]</p>
+               <p>Das Deperditum basiert auf der Erwähnung eines schriftlichen Ersuchens des Benediktinerklosters St. Lambrecht an Alexander III. um die Bestätigung der Wahl des neuen Abts in der Historiographie (vgl. <bibl>Gesta Archiepiscoporum Salisburgensium (MGH SS 11), S. 48, cap. 28</bibl>: <diploPart>missus est nuncius cum litteris supplicatoriis congregationis ad apostolicum Alexandrum qui tunc Venetiae [...] morabatur</diploPart>). Die Datierung auf das Jahr 1177 basiert auf dem Itinerar Alexanders III. (vgl. <bibl>JL 12836-12956</bibl>).</p>
             </diploDesc>
          </div>
          <div type="commentary">
             <head>Sachkommentar</head>
-            <p>[Kommentare zur Identifizierung von Personen, Institutionen und Orten, zu Vor- und Nachurkunden, Konfliktverläufen etc. Literaturnageben (bibl) sind zulässig]</p>
+            <p>-</p>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>
             <listBibl>
-               <bibl>[Werk 1]</bibl>
-               <bibl>[Werk 2]</bibl>
+               <bibl>-</bibl>
             </listBibl>
          </div>
          <div type="note">
             <head>Notizen</head>
-            <p>[Projektinterne Kommentare zu Bearbeitungsstand, offenen Fragen, Hinweisen etc.]</p>
+            <p>[Refpoints?]</p>
          </div>
          <!--  Bei den Dateien aus RI stehen hier der Inhalt aus der Tabellenspalte "footnote", Annotationen sind als <note> aufgenommen.-->
       </body>

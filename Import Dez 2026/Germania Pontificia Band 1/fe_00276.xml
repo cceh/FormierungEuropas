@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
+   <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>fe_00276</title><respStmt>
+               <resp>Datenquelle</resp>
+               <persName>NW</persName>
+            </respStmt>
+            <respStmt>
+               <resp when="2026">Encoding</resp>
+               <persName>NW, JB</persName>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Die Formierung Europas</publisher>
+            <availability>
+               <licence>Lizenz</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl>Germ. Pont. 1, S. 82-83, Nr. 2</bibl><bibl type="jaffe">13022</bibl>
+            <!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind -->
+            <diploDesc>
+               <p><authen type="formula" n="na">
+                     <p>-</p>
+                     <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
+                  </authen></p>
+               <issued><placeName>Anagni</placeName><date type="issued" when="1178-02-07">1178 Feb. 7</date>
+                  <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
+               </issued>
+               <p><legalActor type="issuer">Alexander III.</legalActor></p>
+               <p><legalActor type="recipient">Augustiner-Chorherrenstift Au</legalActor></p><p><legalActor type="recipient">Lothar, Propst des Augustiner-Chorherrenstifts Au</legalActor></p>
+               <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><objectType n="">Papsturkunde, feierliches Privileg</objectType></p>
+               <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
+               <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
+               <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
+            </diploDesc>
+         </sourceDesc>
+      </fileDesc>
+      
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+         <langUsage>
+            <language ident="ger">German</language>
+            <language ident="lat">Latin</language>
+            <language ident="en-GB">English</language>
+         </langUsage>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="abstract">
+            <head>Abstract</head>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName></legalActor> gewährt auf Bitten des <legalActor cert="high" type="recipient" xml:space="default"><persName>Propsts Lothar</persName></legalActor> dem <legalActor cert="high" type="beneficiary" xml:space="default"><persName>Augustiner-Chorherrenstift Au (am Inn)</persName></legalActor> (D. Salzburg) folgende Rechte:<list>
+                  <item>die Aufnahme in den apostolischen Schutz, wie schon durch seinen Vorgänger <persName>Hadrian IV.</persName></item><item>die Bestätigung der Einrichtung der religiösen Gemeinschaft nach der Regel des hl. Augustinus.</item><item>die Bestätigung aller Besitzungen und Güter, die das Stift in der Gegenwart rechtmäßig besitzt beziehungsweise in der Zukunft rechtmäßig erwerben wird, darunter einige namentlich genannte Besitzungen.</item><item>das freie Begräbnisrecht.</item><item>die freie Wahl des Propsts gemäß der Regel des hl. Augustinus.</item>
+               </list></p>
+            <p>Ferner legt er fest:<list><item>das Verbot, nach Ablegung der Profess ohne die Erlaubnis des Konvents das Stift zu verlassen, außer bei Übertritt zur strengeren Lebensweise (<diploPart>arctior religio</diploPart>), und untersagt ohne schriftliche Erlaubnis des Kovents die Aufnahme des Ausscheidenden durch Dritte. Sollte der Ausscheidende auch nach dreimaliger Aufforderung durch den Propst nicht zurückkehren, steht es dem Propst frei, nach kanonischem Recht über ihn zu urteilen (<diploPart>canonicam in eum proferre sententiam</diploPart>).</item><item>das Perturbationsverbot.</item></list></p>
+            <p>Schlussformeln: Sanctio negativa und positiva.</p>
+         </div>
+
+         <div>
+            <head>Incipit</head>
+            <diploPart type="incipit" xml:lang="lat">Quoniam sine vero cultu religionis</diploPart></div>
+         <div>
+            <head>Subscriptiones</head>
+            <diploPart type="subscriptio" xml:lang="lat"><list>
+                  <item>(R.) Ego Alexander catholicae ecclesiae episcopus subscripsi. (BV.)</item><item>Ego <persName>Hubaldus Hostiensis episcopus </persName>subscripsi.</item><item>Ego <persName>Ioannes presbyter cardinalis tituli sanctorum Iohannis et Pauli tituli Pamachii</persName> subscripsi.</item><item>Ego <persName>Albertus presbyter cardinalis tituli sancti Laurentii in Lucina</persName> subscripsi.</item><item>Ego <persName>Bono presbyter cardinalis sancte Pudentiane tituli sancti Pastoris</persName> subscripsi.</item><item>Ego <persName>Iohannes presbyter cardinalis tituli sancti Marci</persName> subscripsi.</item><item>Ego <persName>Petrus presbyter cardinalis tituli sancte Susanne</persName> subscripsi.</item><item>Ego <persName>Iacobus diaconus cardinalis sancte Marie in Cosmydin</persName> subscripsi.</item><item>Ego <persName>Ardicio diaconus cardinalis tituli sancti Theodori</persName> subscripsi.</item><item>Ego <persName>Cinthyus diaconus cardinalis sancti Adriani</persName> subscripsi.</item><item>Ego <persName>Huguicio (?) sancti Angeli diaconus cardinalis</persName> subscripsi.</item><item>Ego <persName>Laborans diaconus cardinalis sancte Marie in Porticu</persName> subscripsi. </item><item>Ego <persName>Rainerius diaconus cardinalis Sancti Georgii ad velum aureum</persName> subscripsi.</item>
+               </list></diploPart>
+         </div>
+         <div>
+            <head>Datatio</head>
+            <diploPart type="datatio">Dat(um) Anagni per manum <legalActor cert="high" type="notary" xml:space="default"><persName>Gratiani sancte Romane ecclesie subdiaconi et notarii,</persName></legalActor> VII. Idus Februarii, indictione XI., incarnationis dominice anno MCLXXVII, pontificatus vero Alexandri pape III., anno XVIIII.</diploPart></div>
+         <div type="msSources">
+            <head>Frühester Überlieferungsträger</head>
+            <div>
+               <listBibl>
+                  <bibl type="original">München, Bayerisches Hauptstaatsarchiv, Kloster Au Urkunden 9; digital verfügbar unter: https://urkundenrepositorium.uni-marburg.de/handle/lba/8616</bibl>
+                  <bibl type="msCopy">-</bibl>
+                  <bibl type="print">-</bibl>
+               </listBibl>
+            </div>
+         </div>
+         <div type="decretals">
+            <head>Dekretalen</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="historiography">
+            <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="editions">
+            <head>Editionen</head>
+            <listBibl><bibl>Bullarium Lateranense, Anhang, S. 1-2</bibl><bibl>Monumenta Boica 1, S. 221-222, Nr. 7 (?) </bibl></listBibl>
+         </div>
+         <div type="regesta">
+            <head>Regesten</head>
+            <listBibl>
+               <bibl>JL 13022</bibl>
+               <bibl>Germ. Pont. 1, S. 82-83, Nr. 2</bibl><bibl>Lang, Regesta 1, S. 300</bibl>
+            </listBibl>
+         </div>
+         <div>
+            <head>Diplomatischer Kommentar</head>
+            <diploDesc>
+               <p>Rota vorhanden; Inschrift: <diploPart cert="high" type="rota" xml:space="default">S(an)c(tu)s PETRUS | S(an)c(tu)s PAULUS | ALEXA | NDER | p(a)p(a) | III</diploPart>; Devise: <diploPart cert="high" type="rota" xml:space="default">vias tuas domine demonstra michi</diploPart>.</p><p>Das Original gibt die Datierung mit dem Jahr 1177, 11. Indiktion, 7. Februar, 19. Pontifikatsjahr Alexanders III. an. Jaffé-Löwenfeld korrigiert die Jahreszahl ohne weitere Erklärung auf das Jahr 1178 (vgl. auch <bibl>Germ. Pont. 1, S. 82-83, Nr. 2</bibl>). Aufgrund des in der päpstlichen Kanzlei verwendeten Annunziationsstil (25.3.) für den Jahresanfang muss die Jahresangabe um einen Zähler auf das Jahr 1178 erhöht werden. Dies passt auch zur angegebenen 11. Indiktion und dem neunzehnten Pontifikatsjahrs Alexanders III.</p><p/><p/><p/><p/><p/><p>Der Urkundentext des feierlichen Privilegs Alexanders III. für das Augustiner-Chorherrenstift Au (am Inn) weist eine außerordentlich hohe Übereinstimmung mit einem zweiten Privileg Alexanders auf, das kopial überliefert ist und auf den 29. April 1177 datiert (vgl. <bibl>Monumenta Boica 1, S. 221-222, Nr. 7</bibl>; <bibl>JL 12818</bibl>). Trotz stelllenweiser Abweichungen - gerade bei Eigennamen! - ist vermutet worden, dass es sich hier um dasselbe Privileg handelt (vgl. <bibl>Germ. Pont. 1, S. 82-83, Nr. 2</bibl>). Brackmann hat diesen Umstand zu erklären versucht, indem er die Abweichungen zwischen den zwei Textfassungen als bewusste Verfälschungen durch Rasur in den Kontext der Auseinandersetzungen zwischen dem Augustiner-Chorherrenstift Au (am Inn) und dem <orgName>Augustiner-Chorherrenstift Gars</orgName> (D. Salzburg) um Besitzungen eingeordnet hat (vgl. <bibl>Brackmann, Studien und Vorarbeiten 1, S. 133-135</bibl>).</p>
+            </diploDesc>
+         </div>
+         <div type="commentary">
+            <head>Sachkommentar</head>
+            <p>Die Vorurkunde Hadrians IV. lässt sich lediglich als Deperditum aus dem vorliegenden Privileg ableiten (vgl. <bibl>Germ. Pont 1, S. 82, Nr.*1; JL -</bibl>). </p><p>Das feierliche Privileg Alexanders III. wird 1476 von <persName>Papst Sixtus IV.</persName> wieder aufgegriffen (vgl. <bibl>Bullarium Lateranense, Anhang, S. 2-4</bibl>).</p>
+         </div>
+         <div type="bibliography">
+            <head>Bibliographie</head>
+            <listBibl>
+               <bibl>Hartig, Die oberbayerischen Stifte 1, S. 165-171</bibl>
+            </listBibl>
+         </div>
+         <div type="note">
+            <head>Notizen</head>
+            <p>[Diözese überprüfen]</p>
+         </div>
+         <!--  Bei den Dateien aus RI stehen hier der Inhalt aus der Tabellenspalte "footnote", Annotationen sind als <note> aufgenommen.-->
+      </body>
+   </text>
+</TEI>

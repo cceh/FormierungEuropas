@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
+   <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>fe_00275</title><respStmt>
+               <resp>Datenquelle</resp>
+               <persName>NW</persName>
+            </respStmt>
+            <respStmt>
+               <resp when="2026">Encoding</resp>
+               <persName>NW, JB</persName>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Die Formierung Europas</publisher>
+            <availability>
+               <licence>Lizenz</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl>Germ. Pont. 1, S. 80, Nr. 1</bibl><bibl type="jaffe">14301</bibl>
+            <!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind -->
+            <diploDesc>
+               <p><authen type="formula" n="na">
+                     <p>-</p>
+                     <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
+                  </authen></p>
+               <issued><placeName>Tusculum</placeName><date type="issued" when="1171-06-15">(1171/1172/1180) Jun. 15</date><date type="issued" when="1172-06-15"/><date type="issued" when="1180-06-15"/>
+                  <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
+               </issued>
+               <p><legalActor type="issuer">Alexander III.</legalActor></p>
+               <p><legalActor type="recipient">Klerus des Archidiakonats Gars</legalActor></p>
+               <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><objectType n="">Papsturkunde, Litterae cum filo canapis</objectType></p>
+               <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
+               <p><objectType n="">Anweisung, Gehorsam</objectType></p>
+               <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
+            </diploDesc>
+         </sourceDesc>
+      </fileDesc>
+      
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+         <langUsage>
+            <language ident="ger">German</language>
+            <language ident="lat">Latin</language>
+            <language ident="en-GB">English</language>
+         </langUsage>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="abstract">
+            <head>Abstract</head>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName> </legalActor>erinnert alle Priester und Kleriker des Archidiakonats Gars an die Tugenden Gehorsam (<diploPart>obedientia</diploPart>) und Geduld (<diploPart>patientia</diploPart>) und weist sie an, <persName>H.(einrich?), dem Propst des Augustiner-Chorherrenstifts Gars,</persName> der gegenüber der römischen Kirche und dem Papst lobenswerte Frömmigkeit an den Tag legt, den geschuldeten Gehorsam zu leisten und ihn wie einen Vater und Lehrer in Ehren zu halten. Sollten sie den Gehorsam weiterhin verweigern, steht es dem Propst frei, mit päpstlicher Autorität (<diploPart>auctore domino</diploPart>) über sie zu urteilen.</p>
+         </div>
+
+         <div><head>Incipit</head><diploPart type="incipit" xml:lang="lat">Qui magistris et prelatis suis</diploPart></div>
+         <div>
+            <head>Subscriptiones</head>
+            <diploPart type="subscriptio" xml:lang="lat"><list>
+                  <item>-</item>
+               </list></diploPart>
+         </div>
+         <div><head>Datatio</head><diploPart type="datatio">Dat. Tusculan. XVII. Kal. Julii</diploPart></div>
+         <div type="msSources">
+            <head>Frühester Überlieferungsträger</head>
+            <div>
+               <listBibl>
+                  <bibl type="original">München, Bayerisches Hauptstaatsarchiv, Kloster Gars Urkunden 2; digital verfügbar unter: https://urkundenrepositorium.uni-marburg.de/handle/lba/8880</bibl>
+                  <bibl type="msCopy">-</bibl>
+                  <bibl type="print">-</bibl>
+               </listBibl>
+            </div>
+         </div>
+         <div type="decretals">
+            <head>Dekretalen</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="historiography">
+            <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="editions">
+            <head>Editionen</head>
+            <listBibl>
+               <bibl>Monumenta Boica 1, S. 57, Nr. 1 (um 1159)</bibl>
+            </listBibl>
+         </div>
+         <div type="regesta">
+            <head>Regesten</head>
+            <listBibl>
+               <bibl>JL 14301 (1171-1181)</bibl><bibl>Germ. Pont. 1, S. 80, Nr. 1 (1171/1172 Jun. 15)</bibl>
+            </listBibl>
+         </div>
+         <div>
+            <head>Diplomatischer Kommentar</head>
+            <diploDesc>
+               <p>Bulle fehlt, Löcher in Plica erhalten.</p><p>Die Datierung der Littera wirft Fragen auf. Folgt man der Identifikation des nur bei seinem Anfangsbuchstaben H. abgekürzten Propsts des Augustiner-Chorherrenstifts Gars als Heinrich I. (vgl. <bibl>Germ. Pont. 1, S. 80, Nr. 1</bibl>), ist die ebendort vorgeschlagene Datierung nicht haltbar, da Heinrich I. nur von 1163-1168 als Propst nachweisbar ist (vgl. <bibl>Hacklinger, Geschichte, S. 19</bibl>). Hinzukommt, dass sich Alexander III. während der gesamten Amtszeit Heinrichs I. nicht in Tusculum aufhielt. Auch während der Amtszeit des ebenfalls denkbaren <persName>Hugos, des Propsts des Augustiner-Chorherrenstifts Gars,</persName> der unmittelbar vor Heinrich I. als Propst auftrat (vgl. <bibl>Hacklinger, Geschichte, S. 19</bibl>), ist Alexander III. nicht in Tusculum nachweisbar. Der Ausstellungsort und die Person des Propsts lassen sich also nicht miteinander in Einklang bringen. Bei einer Neudatierung der Littera ausgehend von dem Ausstellungsort Tusculum, der erhaltenen Tagesdatierung und nach dem Itinerar Alexanders III. kommen die Jahre 1171 (vgl. <bibl>JL 11894-11897</bibl>), 1172 (vgl. <bibl>JL 12153-12157</bibl>) und 1180 (vgl. <bibl>JL 13664-13671</bibl>) in Betracht. Ein endgültige Klärung ist nicht möglich.</p>
+            </diploDesc>
+         </div>
+         <div type="commentary">
+            <head>Sachkommentar</head>
+            <p>-</p>
+         </div>
+         <div type="bibliography">
+            <head>Bibliographie</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="note">
+            <head>Notizen</head>
+            <p>[Ref-Point 2? / wirklich päpstl. Autorität?]</p>
+         </div>
+         <!--  Bei den Dateien aus RI stehen hier der Inhalt aus der Tabellenspalte "footnote", Annotationen sind als <note> aufgenommen.-->
+      </body>
+   </text>
+</TEI>

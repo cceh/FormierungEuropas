@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
-<TEI source="formierung-europas_pontificia" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
    <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
    <teiHeader>
-      <fileDesc><titleStmt><title>fe_00161</title><respStmt><resp>Datenquelle</resp><persName>JB</persName></respStmt>
-            <respStmt><resp when="2026">Encoding</resp><persName>JB</persName></respStmt>
+      <fileDesc>
+         <titleStmt>
+            <title>fe_00253</title><respStmt><resp>Datenquelle</resp><persName>NW</persName></respStmt>
+            <respStmt><resp when="2026">Encoding</resp><persName>NW, JB, MG</persName></respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -14,23 +13,22 @@
             </availability>
          </publicationStmt>
          <sourceDesc>
-            <bibl>Germ. Pont. 1, S. 173, Nr. *55</bibl><bibl type="jaffe">–</bibl>
-            <bibl>[Weiteres Konkordanzregest]</bibl>
+            <bibl>Germ. Pont. 1, S. 108, Nr. *5</bibl><bibl type="jaffe">–</bibl>
             <!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind -->
             <diploDesc>
-               <p><authen type="formula" n="na">
+               <p><authen type="formula" n="deperditum">
                      <p>*</p>
                      <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
                   </authen></p>
-               <issued><placeName>Venezia</placeName><date type="issued" notBefore="1177-08-09" notAfter="1177-08-09">1177, (vor August 09)</date>
+               <issued><placeName>Venedig</placeName><date type="issued" when="1177-06-06">(1177) Jun. 6</date>
                   <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
                </issued>
                <p><legalActor type="issuer">Alexander III.</legalActor></p>
-               <p><legalActor type="recipient">Bischof von Gurk</legalActor></p><p><legalActor type="recipient">Bischof von Salzburg</legalActor></p><p><legalActor type="recipient">Prälaten der Salzburger Kirche</legalActor></p>
+               <p><legalActor type="recipient">Benediktinerkloster Millstatt</legalActor></p>
                <!-- kann enthalten: persName/orgName, ggf roleName -->
-               <p><objectType n="">Papsturkunde, Deperditum</objectType></p>
+               <p><objectType n="">Papsturkunde, Litterae, nicht kategorisierbar</objectType></p>
                <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
-               <p><objectType n="">Administration, Diözesen</objectType></p><p><objectType n="">Alexander III., Urheber</objectType></p>
+               <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
                <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
             </diploDesc>
          </sourceDesc>
@@ -48,28 +46,30 @@
       <body>
          <div type="abstract">
             <head>Abstract</head>
-            <p><legalActor><persName>Alexander III.</persName></legalActor> weist die <legalActor><persName>Bischöfe von Gurk und Passau</persName></legalActor> sowie die <legalActor><persName>Prälaten der Salzburger Kirche</persName></legalActor> zum Vollzug der Wahl Konrads zum Erzbischof von Salzburg an.</p>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName></legalActor> bestätigt dem <legalActor cert="high" type="recipient" xml:space="default"><orgName>Benediktinerkloster Millstatt</orgName></legalActor> (D. Salzburg) den Besitz der Kapelle St. Focatus sowie weiterer Kapellen.</p>
          </div>
 
          <div>
-            <head>Incipit</head><diploPart type="incipit" xml:lang="lat">-</diploPart>
+            <head>Incipit</head>
+            <diploPart type="incipit" xml:lang="lat">-</diploPart>
          </div>
          <div>
             <head>Subscriptiones</head>
             <diploPart type="subscriptio" xml:lang="lat"><list>
-                  <item>[Diplomatische Transkription der Zeugenlisten. Kardinalsunterschriften können auch in drei separaten Listen gruppiert werden.]</item>
+                  <item>-</item>
                </list></diploPart>
          </div>
          <div>
-            <head>Datatio</head><diploPart type="datatio">-</diploPart>
+            <head>Datatio</head>
+            <diploPart type="datatio">-</diploPart>
          </div>
          <div type="msSources">
             <head>Frühester Überlieferungsträger</head>
             <div>
                <listBibl>
-                  <bibl type="original">Deperditum, erwähnt im Privileg Alexanders III. vom 9. August 1177 (Chronicon magni presbyteri, ed. Wattenbach, MGH SS 17, S. 505)</bibl>
-                  <bibl type="msCopy">[handschriftliche Kopie]</bibl>
-                  <bibl type="print">[Druck]</bibl>
+                  <bibl type="original">-</bibl>
+                  <bibl type="msCopy">-</bibl>
+                  <bibl type="print">-</bibl>
                </listBibl>
             </div>
          </div>
@@ -77,50 +77,45 @@
             <head>Dekretalen</head>
             <listBibl>
                <bibl>-</bibl>
-               <bibl/>
+               
             </listBibl>
          </div>
          <div type="historiography">
             <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
             <listBibl>
-               <bibl>Chronicon magni presbyteri, ed. Wattenbach, MGH SS 17, S. 505</bibl>
-               <bibl/>
+               <bibl>-</bibl>
             </listBibl>
          </div>
          <div type="editions">
-            <head>Editionen</head>
-            <listBibl>
+            <head>Editionen</head><listBibl>
                <bibl>-</bibl>
-               <bibl/>
             </listBibl>
          </div>
          <div type="regesta">
             <head>Regesten</head>
             <listBibl>
-               <bibl>JL –</bibl>
-               <bibl>Germ. Pont. 1, S. 173, Nr. *55</bibl>
+               <bibl>JL –</bibl><bibl><bibl>Germ. Pont. 1, S. 108, Nr. *5</bibl><bibl/></bibl>
             </listBibl>
          </div>
          <div>
             <head>Diplomatischer Kommentar</head>
             <diploDesc>
-               <p>Beim vorliegenden Stück handelt es sich um ein Deperditum, das nur aus dem Privileg Alexanders III. vom 9. August 1177 erschlossen werden kann. Hieraus geht hervor, dass die Bischöfe von Gurk und Passau sowie die Prälaten der Salzburger Kirche zur Vollziehung der Wahl Konrads zum Erzbischof von Salzburg ein päpstliches Mandat (<diploPart>de celebranda electione mandato nostro recepto</diploPart>) vorliegen hatten. Vermutlich handelte es sich um eine Litterae cum filo canapis. Dieses Mandat muss vor dem 9. August 1177 ausgestellt gewesen sein. </p>
+               <p>Das Deperditum geht zurück auf einen Eintrag in der Millstätter Registratur aus dem Ende des 16. Jahrhunderts (vgl. <bibl>Monumenta historica ducatus Carinthiae 3, S. 461, Nr. 1221</bibl>: <diploPart>Babpst Allexander des dritten bull u. confirmation über s. Focatencapell mit irer zugehörung u. anderer des closters Müllstatt zugehörigen capellen. Datum Venedig zu Riuolto, 8 (id.) iuny, 1178</diploPart>) sowie auf einen Vermerk über die Urkunde in einem Urkundenkatalog aus dem Ende des 18. Jahrhunderts (vgl. <bibl>Monumenta historica ducatus Carinthiae 3, S. 461, Nr. 1221</bibl>: <diploPart>1178, 8. id. iun. Alexander III confirmat Millestatensibus capellam s. Focati et alias capellas quas possident</diploPart>).</p><p>Entgegen der überlieferten Datierung ist das Deperditum aufgrund des Itinerars Alexanders III. auf das Jahr 1177 zu datieren, da sich Alexander nur zu diesem Zeitpunkt in Venedig aufhielt (vgl. <bibl>JL 12836-12956</bibl>).</p>
             </diploDesc>
          </div>
          <div type="commentary">
             <head>Sachkommentar</head>
-            <p>[Kommentare zur Identifizierung von Personen, Institutionen und Orten, zu Vor- und Nachurkunden, Konfliktverläufen etc. Literaturnageben (bibl) sind zulässig]</p>
+            <p>Der Besitz der Kapelle St. Focatus ist bereits zuvor im Rahmen eines feierlichen Privilegs Alexanders III. bestätigt worden (vgl. ##FE Nr. 00252##). </p><p>Jaksch hat die Identifizierung der Kapelle als San Foca in der Nähe von Pordenone vorgeschlagen (vgl. <bibl>Monumenta historica ducatus Carinthiae 3, S. 461, Nr. 1221</bibl>).</p>
          </div>
          <div type="bibliography">
             <head>Bibliographie</head>
             <listBibl>
-               <bibl>[Werk 1]</bibl>
-               <bibl>[Werk 2]</bibl>
+               <bibl>Monumenta historica ducatus Carinthiae 3, S. 461, Nr. 1221</bibl>
             </listBibl>
          </div>
          <div type="note">
             <head>Notizen</head>
-            <p>[Projektinterne Kommentare zu Bearbeitungsstand, offenen Fragen, Hinweisen etc.]</p>
+            <p>[FE in Fließtext ergänzen]</p>
          </div>
          <!--  Bei den Dateien aus RI stehen hier der Inhalt aus der Tabellenspalte "footnote", Annotationen sind als <note> aufgenommen.-->
       </body>
