@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
+<TEI source="formierung-europas_puu-in" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <!-- Ordnername hier ergänzen -->
+   <teiHeader>
+      <fileDesc><titleStmt><title>fe_00365</title>
+            <respStmt><resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp><persName>JP</persName></respStmt>
+           <respStmt><resp when="2024">Encoding</resp><persName>JP, IB, CH</persName></respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Die Formierung Europas</publisher>
+            <idno>PUU England 1, S. 415–417, Nr. 144</idno><availability>
+               <licence>Lizenz</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl type="main">PUU England 1, S. 415–417, Nr. 144</bibl><bibl type="jaffe">-</bibl>
+            <diploDesc><p><authen type="formula" n="na"><p>-</p><!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel --></authen> </p><issued><placeName>Ferrara</placeName><date type="issued" notBefore="1177-04-18" notAfter="1177-04-18">(1177) Apr. 18</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
+               </issued>
+               <p><legalActor type="issuer">Alexander III.</legalActor></p>
+               <p><legalActor type="recipient">Benediktinerabtei Westminster</legalActor></p> <p> <legalActor type="recipient">Walter, Abt von Westminster</legalActor></p>  <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><objectType n="">Papsturkunde, feierliches Privileg</objectType></p> <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
+<!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
+            <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>--></diploDesc>
+         </sourceDesc>
+      </fileDesc>
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+         <langUsage>
+            <language ident="ger">German</language>
+            <language ident="lat">Latin</language>
+            <language ident="en-GB">English</language>
+         </langUsage></profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="abstract"><head>Abstract</head>
+            <p><persName>Alexander III.</persName> verleiht der <orgName>Benediktinerabtei Westminster</orgName> (D. London) unter <persName>Abt Walter</persName> ein Privileg, bestätigt die folgenden Besitzungen und gewährt die folgenden Rechte: <list> <item>Aufnahme der Abtei in den apostolischen Schutz</item><item>Bestätigung der Regel des hl. Benedikt</item><item>Bestätigung aller derzeitigen und künftigen Besitzungen und Güter</item><item>Bestätigung der Landbesitzungen sowie der Schenkungen der darauf befindlichen Kirchen, ferner der Würden, Gewohnheiten und sonstiger Besitzungen der Abtei in London oder andernorts</item></list>
+            Ferner legt er fest: <list><item>dass das Kloster von bischöflichen Dienstpflichten und der Jurisdiktion des Bischofs frei ist, sodass es niemand wagt, dort einzutreten und zu befehlen, außer auf Ersuchen des Abts und mit einmütiger Zustimmung der Mönche</item><item>dass das Kloster niemand anderem außer dem Papst untersteht und keine fremde Person dort gewaltsam eingeführt oder als Vorsteher bestimmt werden darf, es sei denn, sie wird von der Gemeinschaft einmütig gewählt</item><item>Verbot unter Androhung des Anathems, die Kirchen, Dörfer oder anderen namentlich genannten Besitzungen, die zum Nutzen der Kammer, der Sakristei und der Almosen eingerichtet wurden, einem anderen Zweck zuzuführen</item><item>Perturbationsverbot </item> </list>Schlussformeln: Sanctio negativa und positiva </p> 
+         </div>
+         
+         <div><head>Incipit</head><diploPart type="incipit" xml:lang="lat">In eo loco sumus et </diploPart></div><div>
+            <head>Subscriptiones</head>
+            <diploPart type="subscriptio" xml:lang="lat"><list>
+                  <item>Ego <persName>Alexander catholice ecclesie episcopus</persName> ss.</item><item><diploPart type="subscriptio" xml:lang="lat"/>Ego <persName>Hubaldus Hostiensis episcopus</persName> ss.</item><item><diploPart type="subscriptio" xml:lang="lat"/>Ego <persName>Gualterus Albanensis episcopus</persName> ss.</item><item><diploPart type="subscriptio" xml:lang="lat"/>Ego <persName>Guillelmus Portuensis et sancte Rufine episcopus</persName> ss. </item><item><diploPart type="subscriptio" xml:lang="lat"/>Ego <persName>Manfredus Prenestinus episcopus</persName> ss. </item><item><diploPart type="subscriptio" xml:lang="lat"/>Ego <persName>Ildeprandus basilice XII apostolorum presb. card.</persName> ss.</item><item><diploPart type="subscriptio" xml:lang="lat"/>Ego <persName>Iohannes presb. card. tit. sancte Anastasie</persName> ss.</item><item><diploPart type="subscriptio" xml:lang="lat"/>Ego <persName>Boso presb. card. sancte Pudientiane tit. Pastoris</persName> ss.</item><item><diploPart type="subscriptio" xml:lang="lat"/>Ego <persName>Petrus presb. card. tit. sancte Susanne</persName> ss.</item><item><diploPart type="subscriptio" xml:lang="lat"/>Ego <persName>Iac(intus) diac. card. sancte Marie in Cosmidyn</persName> ss.</item><item><diploPart type="subscriptio" xml:lang="lat"/>Ego <persName>Cinthius diac. card. sancti Adriani</persName> ss.</item><item><diploPart type="subscriptio" xml:lang="lat"/>Ego <persName>Hugo diac. card. sancti Eustachii iuxta templum Agrippe</persName> ss. </item><item><diploPart type="subscriptio" xml:lang="lat"/>Ego <persName>Laborans diac. card. sancte Marie in porticu</persName> ss. </item>
+               </list></diploPart>
+         </div>
+         <div><head>Datatio</head><diploPart type="datatio">Dat. Ferrarie per manum <persName>Gerardi sancte Romane ecclesie subdiaconi et notarii</persName>, XIIII kalend. maii, indictione decima. incarnationis dominice anno M C LXXVIII, pontificatus vero domni Alexandri pape tertii anno XVIII.</diploPart></div>
+         <div type="msSources">
+             <head>Handschriftliche Überlieferung</head>
+            <div>
+            <listBibl>   
+               <bibl type="original">-</bibl>
+               <bibl type="msCopy">(notarielle Kopie vom 15. Februar 1302), London, Westminster Abbey, Muniment Nr. 12732</bibl><bibl type="msCopy">Westminster Abbey Domesday (14. Jh.), London, Westminster Abbey, Muniment Book 11, fol. 8r–v</bibl><bibl type="msCopy">Chartular von Westminster Abbey (14. Jh.), London, British Library, Cotton MS Faustina A III, fol. 167–168</bibl><bibl type="msCopy">(15. Jh.) London, British Library, Cotton MS Titus A VIII, fol. 46v</bibl><bibl type="msCopy">(Auszüge) London, British Library, Add Ch 15895, Nr. 9</bibl>
+               <bibl type="print">[ggf. Druck]</bibl>
+            </listBibl>
+         </div>
+         </div>
+         <div type="decretals">
+            <head>Dekretalen</head>
+            <listBibl>
+               <bibl>[Dekretale 1]</bibl>
+               <bibl>[Dekretale 2]</bibl>
+            </listBibl>
+         </div>
+         <div type="historiography">
+            <head>Erwähnungen in der Historiographie</head>
+            <listBibl>
+               <bibl>[Quelle mit Edition 1]</bibl>
+            </listBibl>
+         </div>
+         <div type="editions">
+            <head>Editionen</head>
+            <listBibl>
+               <bibl/>
+               <bibl/>
+            </listBibl>
+         </div>
+         <div type="regesta">
+            <head>Regesten</head> <!-- Konkordanzregesten -->
+            <listBibl>
+               <bibl>Mason, Reg. Westminster Nr. 176, S. 86-87</bibl>
+               <bibl/>
+            </listBibl>
+         </div>
+         <div>
+            <head>Diplomatischer Kommentar</head>
+            <diploDesc>
+               <p>In der Chartularüberlieferung einfaches Amen; keine Rota oder Bene valete vorhanden. Die Jahreszahl ist falsch überliefert und muss nach päpstlichem Itinerar sowie richtiger Indiktionszahl und richtigem Pontifikatsjahr zu 1177 korrigiert werden (vgl. <bibl>PUU England 1, S. 417</bibl> u.<bibl> Mason, Reg. Westminster, S. 87</bibl>).</p>
+            </diploDesc>
+         </div>
+         <div type="commentary">
+            <head>Sachkommentar</head>
+            <p>Es existiert eine Vorurkunde von Alexander III. (fe_00369), deren Exemtionsbestimmungen neu stilisiert wurden (vgl. <bibl>PUU England 1, S. 415</bibl>).</p>
+         </div>
+         <div type="bibliography">
+            <head>Bibliographie</head>
+         <listBibl>
+            <bibl>[Titel 1]</bibl>
+            <bibl>[Titel 2]</bibl>
+         </listBibl>
+         </div>
+         <div type="note">
+            <head>Notizen</head>
+            <p/><p>Nach Endkorrektur löschen:</p><p>Alexander episcopusa) seruus seruorum Dei. Dilectis filiis Gual-tero 'J&amp;gt; abbati Westmonasterii eiusque fratribus tam presentibusquam futuris regulärem uitam professis in perpetuum. In eo locosumus et officio licet immeriti prouidente domino constituti, ut circauniuersum corpus ecclesie aciem debeamus nostre considerationisextendere et omnium ecclesiarum quieti pastorali sollicitudine pro-uidere. Eapropter, dilecti in domino filii, uestris iustis postulationibusclementer annuimus et prefatum monasterium, quod ad ius et proprietatemRomane ecclesie pertinere dinoscitur, in quo diuino estis obsequio manci-pati, sub beati Petri et nostra protectione suseipimus et presentis scriptipriuilegio communimus. In primis siquidem statuentes, ut ordo monasticus,qui secundum Deum et beati Benedicti regulam in eodem monasterio insti-tutus esse dinoscitur, perpetuis ibidem temporibus inuiolabiliter obseruetur Preterea quascumque possessiones, quecumque bona idem monasterium inpresentiarum iuste et canonice possidet aut in futurum concessione ponti-ficum, largitione regum uel principum, oblatione fidelium seu aliis iustismodis prestante domino poterit adipisci, firma uobis uestrisque successoribuset illibata permaneant. Preterea paci et utilitati monasterii uestripastorali sollieitudine prouidere uolentes, presenti decreto sancimus,ut idem monasterium ab omni seruitio et iurisdictione episcopaliliberum et absolutum permaneat, ne Lundoniensis seu quilibet aliusepiscopus illic intrare presumat aliquid ordinaturus uel precep-turus, nisi de propria requisitione abbatis et monachorum unanimiuoluntate. Statuimus etiam, ut idem locus nulli ecclesiastice per-sone nisi Romano pontifici teneatur subesse nec persona aliquaextranea illuc per uiolentiam introducatur aut pastor preficiatur,nisi quam congregatio sibi concorditer elegerit. Ceterum possessiones terrarum, donationes ecclesiarum, que in eisdem possessio-nibus constitute sunt, dignitates et consuetudines et cetera, que Lun-don(ie) uel in aliis quibuscumque locis rationabiliter habetis, uobiset monasterio uestro auetoritate apostolica confirmamus. Consti-tuimus etiam et sub anathematis interminatione prohibemus, necuilibet ecclesiastice seculariue persone liceat ecclesias, uillas seualias possessiones usibus sacristie, camere et elemosine rationabi-liter deputatas et preeipue ecclesiam de Okham et de Esswellec)et de Stanes et de Aldeham et ecclesiam de Wathamstede cumcapellis et omnibus pertinentiis suis in alios quoquomodo usustransferre. Decernimus ergo etc., salua sedis apostolice auetoritate. Siqua igitur etc. Cunctis autem etc. A m e n </p>
+         </div>
+      </body>
+   </text>
+</TEI>
