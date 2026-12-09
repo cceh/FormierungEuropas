@@ -1,18 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
-<TEI source="fe_schoenfeld" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<TEI source="fe_schoenfeld" xmlns="http://www.tei-c.org/ns/1.0"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
    <teiHeader>
       <fileDesc>
          <titleStmt>
             <title>fe_00017</title>
             <respStmt>
-               <resp>Die Formierung Europas</resp><persName>Schönfeld, Urkunden der Gegenpäpste, S. 259, Nr. V17</persName>
+               <resp>Die Formierung Europas</resp>
+               <persName>Schönfeld, Urkunden der Gegenpäpste, S. 259, Nr. V17</persName>
             </respStmt>
             <respStmt>
                <resp when="2025">Encoding:</resp>
-               <persName>SG, JB</persName><persName/></respStmt>
+               <persName>SG, JB</persName>
+               <persName/>
+            </respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -28,7 +32,8 @@
                      <p>*</p>
                      <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
                   </authen></p>
-               <issued><placeName>Pavia</placeName><date type="issued" notBefore="1160-02-27" notAfter="1160-03-27">(1160, Februar ex.–vor März 27)</date>
+               <issued><placeName>Pavia</placeName><date type="issued" notBefore="1160-02-27"
+                     notAfter="1160-03-27">(1160, Februar ex.–vor März 27)</date>
                   <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
                </issued>
                <p><legalActor type="issuer">Viktor IV.</legalActor></p>
@@ -37,14 +42,28 @@
                <!-- kann enthalten: persName/orgName, ggf roleName -->
                <p><objectType ref="na">Papsturkunde, Deperditum</objectType></p>
                <!-- Referenz aus Liste entnehmen -->
-               <p><objectType ref="na">&amp;lt;refPoint1&amp;gt; Kernereignis, Konzil von Pavia (1160) &amp;lt;refPoint1&amp;gt;</objectType></p><p><objectType ref="na">&amp;lt;refPoint2&amp;gt; Viktor IV., Urheber &amp;lt;refPoint2&amp;gt;</objectType></p>
+               <p><objectType ref="na">Kernereignis, Konzil von Pavia
+                     (1160)</objectType></p>
+               <p><objectType ref="na">Viktor IV., Urheber
+                     </objectType></p>
                <!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
             <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>-->
             </diploDesc>
          </sourceDesc>
       </fileDesc>
-      
-      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+            xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+            xmlns:as="http://www.w3.org/ns/activitystreams#"
+            xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#"
+            xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/"
+            xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#"
+            xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/"
+            xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#"
+            xmlns:bf="http://www.openlinksw.com/schemas/bif#"
+            xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#"
+            xmlns:org="http://www.w3.org/ns/org#"/></xenoData>
+      <profileDesc>
          <langUsage>
             <language ident="ger">German</language>
             <language ident="lat">Latin</language>
@@ -56,7 +75,10 @@
       <body>
          <div type="abstract">
             <head>Abstract:</head>
-            <p>Viktor IV. entsendet Legaten - beispielsweise Rainald von Dassel, Erzbischof von Köln, nach Frankreich, Hermann, Bischof von Verden, nach Spanien und Daniel, Bischof von Prag, nach Ungarn -, um die auf dem Konzil von Pavia gefassten Beschlüsse bekannt zu machen.<list>
+            <p>Viktor IV. entsendet Legaten - beispielsweise Rainald von Dassel, Erzbischof von
+               Köln, nach Frankreich, Hermann, Bischof von Verden, nach Spanien und Daniel, Bischof
+               von Prag, nach Ungarn -, um die auf dem Konzil von Pavia gefassten Beschlüsse bekannt
+               zu machen.<list>
                   <item>[Listeneintrag 1]</item>
                </list></p>
          </div>
@@ -80,7 +102,9 @@
             <div>
                <listBibl>
                   <bibl type="original">Original: -</bibl>
-                  <bibl type="msCopy">Deperditum, erwähnt in Ottonis et Rahewini Gesta Friderici I. imperatoris, ed. Waitz/Simson (MGH SS rer. Germ. 46), lib. IV, cap. 82, S. 339 und cap. 84, S. 341.</bibl>
+                  <bibl type="msCopy">Deperditum, erwähnt in Ottonis et Rahewini Gesta Friderici I.
+                     imperatoris, ed. Waitz/Simson (MGH SS rer. Germ. 46), lib. IV, cap. 82, S. 339
+                     und cap. 84, S. 341.</bibl>
                   <bibl type="print">[Druck]</bibl>
                </listBibl>
             </div>
@@ -95,7 +119,8 @@
          <div type="historiography">
             <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
             <listBibl>
-               <bibl>Ottonis et Rahewini Gesta Friderici I. imperatoris, ed. Waitz/Simson (MGH SS rer. Germ. 46), lib. IV, cap. 82, S. 339 und cap. 84, S. 341.</bibl>
+               <bibl>Ottonis et Rahewini Gesta Friderici I. imperatoris, ed. Waitz/Simson (MGH SS
+                  rer. Germ. 46), lib. IV, cap. 82, S. 339 und cap. 84, S. 341.</bibl>
                <bibl/>
             </listBibl>
          </div>
@@ -111,13 +136,16 @@
             <!-- Konkordanzregesten -->
             <listBibl>
                <bibl>JL -</bibl>
-               <bibl>Germ. Pont. 5,1, S. 217, Nr.*41; Germ. Pont. 5,3, S. 100, Nr. *91</bibl><bibl>Schönfeld, Urkunden der Gegenpäpste, S. 259, Nr. V17</bibl>
+               <bibl>Germ. Pont. 5,1, S. 217, Nr.*41; Germ. Pont. 5,3, S. 100, Nr. *91</bibl>
+               <bibl>Schönfeld, Urkunden der Gegenpäpste, S. 259, Nr. V17</bibl>
             </listBibl>
          </div>
          <div>
             <head>Diplomatischer Kommentar</head>
             <diploDesc>
-               <p> <diploPart type="rota"/><diploDesc/>Beim vorliegenden Stück handelt es sich um ein Deperditum, das nur aus einem Vermerk in den Gesta Friderici I. imperatoris erschlossen werden kann.</p>
+               <p> <diploPart type="rota"/><diploDesc/>Beim vorliegenden Stück handelt es sich um
+                  ein Deperditum, das nur aus einem Vermerk in den Gesta Friderici I. imperatoris
+                  erschlossen werden kann.</p>
             </diploDesc>
          </div>
          <div type="commentary">

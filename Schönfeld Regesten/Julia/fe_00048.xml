@@ -1,18 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
-<TEI source="fe_schoenfeld" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<TEI source="fe_schoenfeld" xmlns="http://www.tei-c.org/ns/1.0"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
    <teiHeader>
       <fileDesc>
          <titleStmt>
             <title>fe_00048</title>
             <respStmt>
-               <resp>Die Formierung Europas</resp><persName>Schönfeld, Urkunden der Gegenpäpste, S. 279, Nr. V48</persName>
+               <resp>Die Formierung Europas</resp>
+               <persName>Schönfeld, Urkunden der Gegenpäpste, S. 279, Nr. V48</persName>
             </respStmt>
             <respStmt>
                <resp when="2025">Encoding:</resp>
-               <persName>SG, JB</persName><persName/>
+               <persName>SG, JB</persName>
+               <persName/>
             </respStmt>
          </titleStmt>
          <publicationStmt>
@@ -29,7 +32,8 @@
                      <p>*</p>
                      <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
                   </authen></p>
-               <issued><placeName>(Cremona oder Lodi)</placeName><date type="issued" notBefore="1161-06-22" notAfter="1161-07-04">(1161, Juni 22–Juli 4)</date>
+               <issued><placeName>(Cremona oder Lodi)</placeName><date type="issued"
+                     notBefore="1161-06-22" notAfter="1161-07-04">(1161, Juni 22–Juli 4)</date>
                   <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
                </issued>
                <p><legalActor type="issuer">Viktor IV.</legalActor></p>
@@ -37,14 +41,28 @@
                <!-- kann enthalten: persName/orgName, ggf roleName -->
                <p><objectType ref="na">Papsturkunde, Deperditum</objectType></p>
                <!-- Referenz aus Liste entnehmen -->
-               <p><objectType ref="na">&amp;lt;refPoint1&amp;gt; Administration, Diözesen &amp;lt;refPoint1&amp;gt;</objectType></p><p><objectType ref="na">&amp;lt;refPoint2&amp;gt; Viktor IV., Urheber &amp;lt;refPoint2&amp;gt;</objectType></p>
+               <p><objectType ref="na">Administration, Diözesen
+                     </objectType></p>
+               <p><objectType ref="na">Viktor IV., Urheber
+                     </objectType></p>
                <!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
             <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>-->
             </diploDesc>
          </sourceDesc>
       </fileDesc>
-      
-      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+            xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+            xmlns:as="http://www.w3.org/ns/activitystreams#"
+            xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#"
+            xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/"
+            xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#"
+            xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/"
+            xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#"
+            xmlns:bf="http://www.openlinksw.com/schemas/bif#"
+            xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#"
+            xmlns:org="http://www.w3.org/ns/org#"/></xenoData>
+      <profileDesc>
          <langUsage>
             <language ident="ger">German</language>
             <language ident="lat">Latin</language>
@@ -56,7 +74,12 @@
       <body>
          <div type="abstract">
             <head>Abstract:</head>
-            <p>Viktor IV. bestätigt Gero, Bischof von Halberstadt, den Gebrauch und die Ehre von Pallium und Kreuz, die bereits von seinen Vorgängern verliehen wurde. Er verschiebt die Verkündigung des Suspendierungsurteils gegen jene Äbte, Prioren und Dekane, die es nach der Einberufung versäumt hatten, zum angekündigten Konzil (Lauda, 19. bis 22. Juni) zu erscheinen, bis zum Fest des hl. Lukas (18. Oktober) und überträgt dem Bischof die uneingeschränkte Macht, diese zu suspendieren oder zu entlassen.<list>
+            <p>Viktor IV. bestätigt Gero, Bischof von Halberstadt, den Gebrauch und die Ehre von
+               Pallium und Kreuz, die bereits von seinen Vorgängern verliehen wurde. Er verschiebt
+               die Verkündigung des Suspendierungsurteils gegen jene Äbte, Prioren und Dekane, die
+               es nach der Einberufung versäumt hatten, zum angekündigten Konzil (Lauda, 19. bis 22.
+               Juni) zu erscheinen, bis zum Fest des hl. Lukas (18. Oktober) und überträgt dem
+               Bischof die uneingeschränkte Macht, diese zu suspendieren oder zu entlassen.<list>
                   <item>[Listeneintrag 1]</item>
                </list></p>
          </div>
@@ -72,14 +95,16 @@
                </list></diploPart>
          </div>
          <div>
-            <head>Datatio:</head><diploPart type="datatio">-</diploPart>
+            <head>Datatio:</head>
+            <diploPart type="datatio">-</diploPart>
          </div>
          <div type="msSources">
             <head>Frühester Überlieferungsträger</head>
             <div>
                <listBibl>
                   <bibl type="original">Original: -</bibl>
-                  <bibl type="msCopy">Deperditum, erwähnt in ##FE Nr. 70## (Germ. Pont. 5,2, S. 255, Nr. 143)</bibl>
+                  <bibl type="msCopy">Deperditum, erwähnt in ##FE Nr. 70## (Germ. Pont. 5,2, S. 255,
+                     Nr. 143)</bibl>
                   <bibl type="print">[Druck]</bibl>
                </listBibl>
             </div>
@@ -110,13 +135,16 @@
             <!-- Konkordanzregesten -->
             <listBibl>
                <bibl>JL -</bibl>
-               <bibl>Germ. Pont. 5,2, S. 255, Nr. *142; S. 289, Nr. *7</bibl><bibl>Schönfeld, Urkunden der Gegenpäpste, S. 279, Nr. V48</bibl>
+               <bibl>Germ. Pont. 5,2, S. 255, Nr. *142; S. 289, Nr. *7</bibl>
+               <bibl>Schönfeld, Urkunden der Gegenpäpste, S. 279, Nr. V48</bibl>
             </listBibl>
          </div>
          <div>
             <head>Diplomatischer Kommentar</head>
             <diploDesc>
-               <p>Beim vorliegenden Stück handelt es sich um ein Deperditum, das nur aus einer Passage in ##FE Nr. 70## (Germ. Pont. 5,2, S. 255, Nr. 143) erschlossen werden kann. <diploPart type="rota"/></p>
+               <p>Beim vorliegenden Stück handelt es sich um ein Deperditum, das nur aus einer
+                  Passage in ##FE Nr. 70## (Germ. Pont. 5,2, S. 255, Nr. 143) erschlossen werden
+                  kann. <diploPart type="rota"/></p>
             </diploDesc>
          </div>
          <div type="commentary">

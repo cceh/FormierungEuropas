@@ -1,18 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
-<TEI source="fe_schoenfeld" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<TEI source="fe_schoenfeld" xmlns="http://www.tei-c.org/ns/1.0"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
    <teiHeader>
       <fileDesc>
          <titleStmt>
             <title>fe_00043</title>
             <respStmt>
-               <resp>Die Formierung Europas</resp><persName>Schönfeld, Urkunden der Gegenpäpste, S. 275-276, Nr. V43</persName>
+               <resp>Die Formierung Europas</resp>
+               <persName>Schönfeld, Urkunden der Gegenpäpste, S. 275-276, Nr. V43</persName>
             </respStmt>
             <respStmt>
                <resp when="2025">Encoding:</resp>
-               <persName>SG, JB</persName><persName/></respStmt>
+               <persName>SG, JB</persName>
+               <persName/>
+            </respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Die Formierung Europas</publisher>
@@ -28,7 +32,8 @@
                      <p>-</p>
                      <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
                   </authen></p>
-               <issued><placeName>(Cremona)</placeName><date type="issued" notBefore="1161-05-01" notAfter="1161-06-30">(1161, Mai–Juni)</date>
+               <issued><placeName>(Cremona)</placeName><date type="issued" notBefore="1161-05-01"
+                     notAfter="1161-06-30">(1161, Mai–Juni)</date>
                   <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
                </issued>
                <p><legalActor type="issuer">Viktor IV.</legalActor></p>
@@ -36,14 +41,28 @@
                <!-- kann enthalten: persName/orgName, ggf roleName -->
                <p><objectType ref="na">Papsturkunde, Litterae (cum filo canapis)</objectType></p>
                <!-- Referenz aus Liste entnehmen -->
-               <p><objectType ref="na">&amp;lt;refPoint1&amp;gt; Juristisches, neues Recht &amp;lt;refPoint1&amp;gt;</objectType></p><p><objectType ref="na">&amp;lt;refPoint2&amp;gt; Viktor IV., Urheber &amp;lt;refPoint2&amp;gt;</objectType></p>
+               <p><objectType ref="na">Juristisches, neues Recht
+                     </objectType></p>
+               <p><objectType ref="na">Viktor IV., Urheber
+                     </objectType></p>
                <!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
             <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>-->
             </diploDesc>
          </sourceDesc>
       </fileDesc>
-      
-      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+            xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+            xmlns:as="http://www.w3.org/ns/activitystreams#"
+            xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#"
+            xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/"
+            xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#"
+            xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/"
+            xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#"
+            xmlns:bf="http://www.openlinksw.com/schemas/bif#"
+            xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#"
+            xmlns:org="http://www.w3.org/ns/org#"/></xenoData>
+      <profileDesc>
          <langUsage>
             <language ident="ger">German</language>
             <language ident="lat">Latin</language>
@@ -55,14 +74,21 @@
       <body>
          <div type="abstract">
             <head>Abstract:</head>
-            <p>Viktor IV. verleiht der Kirche San Leonardo bei Cremona, die durch die eine Adelige namens Scandolara und andere religiöse Frauen errichtet und mit einem Hospital zur Aufnahme der Armen ausgestattet wurde, Indulgenz. Diese Kirche hatte Viktor IV. am 14. Mai geweiht. Daher sollen alle, die sich vom Tag der Weihe (14. Mai) bis zur Oktav des Heiligen Erzengels Michael (6. Oktober), andächtig an diesem Ort versammeln und Almosen geben, sowie diejenigen, die jedes Jahr zum Jahrestag der Weihe dorthin pilgern, einen genau definierten Sündenablass erhalten.<list>
+            <p>Viktor IV. verleiht der Kirche San Leonardo bei Cremona, die durch die eine Adelige
+               namens Scandolara und andere religiöse Frauen errichtet und mit einem Hospital zur
+               Aufnahme der Armen ausgestattet wurde, Indulgenz. Diese Kirche hatte Viktor IV. am
+               14. Mai geweiht. Daher sollen alle, die sich vom Tag der Weihe (14. Mai) bis zur
+               Oktav des Heiligen Erzengels Michael (6. Oktober), andächtig an diesem Ort versammeln
+               und Almosen geben, sowie diejenigen, die jedes Jahr zum Jahrestag der Weihe dorthin
+               pilgern, einen genau definierten Sündenablass erhalten.<list>
                   <item>[Listeneintrag 1]</item>
                </list></p>
          </div>
 
          <div>
             <head>Incipit:</head>
-            <diploPart type="incipit" xml:lang="lat">Caritati vestrę notum fieri volumus</diploPart></div>
+            <diploPart type="incipit" xml:lang="lat">Caritati vestrę notum fieri volumus</diploPart>
+         </div>
          <div>
             <head>Subscriptiones:</head>
             <diploPart type="subscriptio" xml:lang="lat"><list>
@@ -77,7 +103,8 @@
             <head>Frühester Überlieferungsträger</head>
             <div>
                <listBibl>
-                  <bibl type="original">Original (verstümmelt): Mailand, Archivio di Stato, Fondo di religione, Pergamene di Cremona</bibl>
+                  <bibl type="original">Original (verstümmelt): Mailand, Archivio di Stato, Fondo di
+                     religione, Pergamene di Cremona</bibl>
                   <bibl type="msCopy">[handschriftliche Kopie]</bibl>
                   <bibl type="print">[Druck]</bibl>
                </listBibl>
@@ -109,13 +136,16 @@
             <!-- Konkordanzregesten -->
             <listBibl>
                <bibl>JL -</bibl>
-               <bibl>It. Pont. 6, S. 294, Nr. 1</bibl><bibl>Mayr, Pontifikat, S. 29</bibl>
+               <bibl>It. Pont. 6, S. 294, Nr. 1</bibl>
+               <bibl>Mayr, Pontifikat, S. 29</bibl>
             </listBibl>
          </div>
          <div>
             <head>Diplomatischer Kommentar</head>
             <diploDesc>
-               <p>Bei dem vorliegenden Stück handelt es sich um eine Litterae cum filo canapis, deren unteres Ende verstümmelt ist. Das Ausstellungsdatum ist daher nach dem Itinerar Viktors IV. erschlossen. <diploPart type="rota"/></p>
+               <p>Bei dem vorliegenden Stück handelt es sich um eine Litterae cum filo canapis,
+                  deren unteres Ende verstümmelt ist. Das Ausstellungsdatum ist daher nach dem
+                  Itinerar Viktors IV. erschlossen. <diploPart type="rota"/></p>
             </diploDesc>
          </div>
          <div type="commentary">
