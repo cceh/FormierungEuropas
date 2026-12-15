@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
+<TEI source="formierung-europas_puu-in" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <!-- Ordnername hier ergänzen -->
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>fe_00307</title>
+            <respStmt>
+               <resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp>
+               <persName>IB</persName>
+            </respStmt>
+            <respStmt>
+               <resp when="2024">Encoding</resp>
+               <persName>IB, JP, FL</persName>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Die Formierung Europas</publisher>
+            <idno>PUU England 1, S. 345-346, Nr. 85</idno>
+            <availability>
+               <licence>Lizenz</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl type="jaffe">-</bibl>
+            <bibl type="main">PUU England 1, S. 345-346, Nr. 85</bibl>
+            <diploDesc>
+               <p>
+                  <authen type="formula" n="na">
+                     <p>-</p>
+                     <!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel -->
+                  </authen>
+                  <issued>
+                     <placeName>Anagni</placeName>
+                     <date type="issued" when="1161-02-07">(1161) Feb. 7</date>
+                     <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
+                  </issued>
+               </p>
+               <p>
+                  <legalActor type="issuer">Alexander III.</legalActor>
+               </p>
+               <p>
+                  <legalActor type="recipient">Roger, Infirmarius der Benediktinerabtei
+                     Westminster</legalActor>
+               </p>
+               <p>
+                  <legalActor type="recipient">
+                     <persName>L(aurentius), Abt der Benediktinerabtei Westminster</persName>
+                  </legalActor>
+               </p>
+               <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p>
+                  <objectType n="">Papsturkunde, litterae cum serico</objectType>
+               </p>
+               <p>
+                  <objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType>
+               </p>
+               <!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
+            <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>-->
+            </diploDesc>
+         </sourceDesc>
+      </fileDesc>
+      
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+         <langUsage>
+            <language ident="ger">German</language>
+            <language ident="lat">Latin</language>
+            <language ident="en-GB">English</language>
+         </langUsage>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="abstract">
+            <head>Abstract</head>
+            <p><persName>Alexander III.</persName> bestätigt <persName>Roger, Infirmarius der Abtei</persName>, auf dessen gemeinsame Bitte mit <persName>L(aurentius),
+                  Abt der Benediktinerabtei Westminster</persName> (D. London) folgende Rechte und Besitzungen:</p>
+            <list>
+               <item>die Kirchen in <placeName>Battersea</placeName> und
+                     <placeName>Wandsworth </placeName>(Surrey), die Abt Laurentius der Infirmarie zur
+                  Nutznießung zugewiesen hat</item>
+               <item>Perturbationsverbot</item>
+            </list>
+            <p>Schlussformel: Sanctio negativa</p>
+         </div>
+         <div>
+            <head>Incipit</head>
+            <diploPart type="incipit" xml:lang="lat">Iustis petentium desideriis facilem
+               nos</diploPart>
+         </div>
+         <div>
+            <head>Subscriptiones</head>
+            <diploPart type="subscriptio" xml:lang="lat">
+               <list>
+                  <item>[Kardinalsunterschriften. Diese können in Listen gruppiert werden.]</item>
+               </list>
+            </diploPart>
+         </div>
+         <div>
+            <head>Datatio</head>
+            <diploPart type="datatio">Dat. Anagn. VII idus februarii</diploPart>
+         </div>
+         <div type="msSources">
+            <head>Handschriftliche Überlieferung</head>
+            <div>
+               <listBibl>
+                  <bibl type="original">[Original]</bibl>
+                  <bibl type="msCopy">Westminster Abbey Domesday (14. Jh.), London, Westminster Abbey,
+                     Muniment Book 11, fol. 570v</bibl><bibl type="msCopy">Westminster Abbey, Muniment Book 3, fol. 19 (ohne Initiale des Abts)</bibl>
+                  <bibl type="msCopy">Chartular von Westminster Abbey (14. Jh.), London, British Library,
+                     Cotton MS Faustina A III, fol. 200</bibl>
+                  <bibl type="print">[ggf. Druck]</bibl>
+               </listBibl>
+            </div>
+         </div>
+         <div type="decretals">
+            <head>Dekretalen</head>
+            <listBibl>
+               <bibl>[Dekretale 1]</bibl>
+               <bibl>[Dekretale 2]</bibl>
+            </listBibl>
+         </div>
+         <div type="historiography">
+            <head>Erwähnungen in der Historiographie</head>
+            <listBibl>
+               <bibl>[Quelle mit Edition 1]</bibl>
+            </listBibl>
+         </div>
+         <div type="editions">
+            <head>Editionen</head>
+            <listBibl>
+               <bibl>PUU England 1, S. 345-346, Nr. 85</bibl>
+               <bibl>[Edition 2]</bibl>
+            </listBibl>
+         </div>
+         <div type="regesta">
+            <head>Regesten</head>
+            <!-- Konkordanzregesten -->
+            <listBibl>
+               <bibl>Mason, Reg. Westminster, S. 85, Nr. 169</bibl>
+               <bibl>Taylor, Our Lady, S. 21</bibl>
+            </listBibl>
+         </div>
+         <div>
+            <head>Diplomatischer Kommentar</head>
+            <p>Da die vorliegende Urkunde und fe_308 am selben Tag ausgestellt wurden wie die Kanonisationsbullen für den hl. Edward den Bekenner (s. Sachkommentar) von Holtzmann und Mason auf das Jahr 1161 datiert (vgl.<bibl> PUU England 1, S. 346</bibl> sowie <bibl>Mason, Reg. Westminster, S. 85</bibl>).</p>
+         </div>
+         <div type="commentary">
+            <head>Sachkommentar</head>
+            <p>Am selben Tag ausgestellt wie fe_308 sowie die beiden Kanonisationsbullen für den hl. Edward den Bekenner (<bibl>JL 10653</bibl>/<bibl>Mason, Reg. Westminster, S. 84, Nr. 168</bibl>; ##fe_00xxx## und <bibl>JL 10654</bibl>/<bibl>Mason, Reg. Westminster, S. 84, Nr. 167</bibl>; ##fe_00xxx##).</p><p/><p/>
+         </div>
+         <div type="bibliography">
+            <head>Bibliographie</head>
+            <listBibl>
+               <bibl>Harvey, Estates, S. 411-412</bibl>
+               <bibl>[Titel 2]</bibl>
+            </listBibl>
+         </div>
+         <div type="note">
+            <head>Notizen</head>
+            <p>fe-Nummern einfügen! (nach Erstellung der Regesten <bibl>JL 10653</bibl> und <bibl>JL 10654</bibl><bibl/><bibl/><bibl/><bibl/><bibl/></p>
+            <p/>
+            <p/><p>Nach Endkorrektur löschen:</p><p/>
+            <p/>
+            <p>Alexander episcopus seruus seruorum Dei. Dilecto filio Rogerio infirmario
+               Westm(onasterii) salutem et apostolicam benedictionem.Iustis petentium desideriis
+               facilem nos conuenit impertiri consen-sum et uota, que a rationis tramite non
+               discordant, effectu suntprosequente complenda. Eapropter, dilecte in domino fili, tam
+               tuisquam L. abbatis tui petitionibus annuentes ecclesiam de Patriceseiaet ecclesiam
+               de Wendelesorda cum pertinentiis suis, quas predictusL. abbas domui infirmorum
+               fratrum ad communes usus eorum con-cessisse dinoscitur, tibi et per te eidem domui
+               auctoritate aposto-lica confirmamus et presentis scripti patrocinio communimus.
+               Sta-tuentes, ut nulli omnino etc. Si quis autem etc. Dat. Anagn. VII idus
+               februarii</p>
+            <p/>
+            <p>Anmerkungen, Notizen und Fragen der Bearbeiter*in.]</p>
+         </div>
+      </body>
+   </text>
+</TEI>

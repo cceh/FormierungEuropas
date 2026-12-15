@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
+   <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
+   <teiHeader>
+      <fileDesc><titleStmt><title>fe_00408</title><respStmt><resp>Datenquelle</resp><persName>JB</persName></respStmt>
+            <respStmt><resp when="2026">Encoding</resp><persName>JB, NW, MG</persName></respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Die Formierung Europas</publisher>
+            <availability>
+               <licence>Lizenz</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl>Germ. Pont. 1, S. 358, Nr. 7</bibl><bibl type="jaffe">13358</bibl>
+            <!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind -->
+            <diploDesc>
+               <p><authen type="formula" n="na">
+                     <p>-</p>
+                     <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
+                  </authen></p>
+               <issued><placeName>Rom, Lateran</placeName><date type="issued" when="1179-04-04">1179 Apr. 4</date>
+                  <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
+               </issued>
+               <p><legalActor type="issuer">Alexander III.</legalActor></p>
+               <p><legalActor type="recipient">Benediktinerkloster Rott</legalActor></p><p><legalActor type="recipient">Herbord, Abt des Benediktinerklosters Rott</legalActor></p>
+               <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><objectType n="">Papsturkunde, feierliches Privileg</objectType></p>
+               <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
+               <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
+               <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
+            </diploDesc>
+         </sourceDesc>
+      </fileDesc>
+      
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+         <langUsage>
+            <language ident="ger">German</language>
+            <language ident="lat">Latin</language>
+            <language ident="en-GB">English</language>
+         </langUsage>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="abstract">
+            <head>Abstract</head>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Alexander III.</persName></legalActor> gewährt auf Bitten des <legalActor cert="high" type="recipient" xml:space="default"><persName>Abts Heribord</persName></legalActor> dem <legalActor cert="high" type="beneficiary" xml:space="default"><orgName>Benediktinerkloster Rott</orgName></legalActor> (D. Freising) folgende Rechte:<list>
+                  <item>die Aufnahme in den apostolischen Schutz.</item><item>die Bestätigung aller Besitzungen und Güter, die das Kloster in der Gegenwart rechtmäßig besitzt beziehungsweise in der Zukunft rechtmäßig erwerben wird, darunter einige namentlich genannte Besitzungen.</item><item>das freie Begräbnisrecht.</item><item>die Befreiung des Klosters vom allgemeinen Interdikt.</item><item>die Befreiung vom Novalzehnten für Eigenbau und für Tierfutter.</item>
+               </list></p>
+            <p>Ferner legt er fest:<list><item>das Verbot, nach Ablegung der Profess ohne die Erlaubnis des Abts das Kloster zu verlassen, außer bei Übertritt zur strengeren Lebensweise (<diploPart>arctior religio</diploPart>), und untersagt die Aufnahme des Ausscheidenden durch Dritte.</item><item>die freie Wahl des Abts nach der Regel des hl. Benedikt, ohne jeden Druck von außen, gemeinschaftlich oder nach dem Votum der <diploPart>sanior pars</diploPart>.</item><item>die Zahlung eines jährlichen Zinses in Höhe von einer Goldmünze an den apostolischen Stuhl.</item><item>das Perturbationsverbot.</item></list></p>
+            <p>Schlussformeln: Sanctio negativa und positiva.</p>
+         </div>
+
+         <div>
+            <head>Incipit</head><diploPart type="incipit" xml:lang="lat">Religiosam vitam eligentibus apostolicum convenit</diploPart>
+         </div>
+         <div>
+            <head>Subscriptiones</head>
+            <diploPart type="subscriptio" xml:lang="lat"><list>
+                  <item>(R.) Ego Alexander catholice ecclesie episcopus subscripsi. (BV.)</item><item>Ego <persName>Hubaldus Hostiensis episcopus</persName> subscripsi.</item><item>Ego <persName>Iohannes presbyter cardinalis sanctorum Iohannis et Pauli tituli Pamachii</persName> subscripsi.</item><item>Ego <persName>Iohannes presbyter cardinalis tituli sancte Anastasie</persName> subscripsi.</item><item>Ego <persName>Iohannes presbyter cardinalis tituli sancti Marci</persName> subscripsi.</item><item>Ego <persName>Theodinus presbyter cardinalis sancti Vitalis tituli Vestine</persName> subscripsi.</item><item>Ego <persName>Hugo presbyter cardinalis tituli sancti Clementis</persName> subscripsi.</item><item>Ego <persName>Arcduinus presbyter cardinalis tituli sancte Crucis in Ierusalem</persName> subscripsi.</item><item>Ego <persName>Matheus presbyter cardinalis tituli sancti Marcelli</persName> subscripsi.</item><item>Ego <persName>Iacinthus diaconus cardinalis sancte Marie in Cosmidyn</persName> subscripsi.</item><item>Ego <persName>Ardicio diaconus cardinalis sancti Theodori</persName> subscripsi.</item><item>Ego <persName>Laborans diaconus cardinalis sancte Marie in Porticus</persName> subscripsi.</item>
+               </list></diploPart>
+         </div>
+         <div>
+            <head>Datatio</head><diploPart type="datatio">Dat. Lateranum per manum <legalActor cert="high" type="notary" xml:space="default"><persName>Alberti sancte Romane ecclesie presbyteri cardinalis et cancellarii</persName></legalActor>, II Nonas Aprilis, indictione XII, incarnationis dominice anno MCLXXVIIII, pontificatus vero domni Alexandri pape III, anno XX.</diploPart>
+         </div>
+         <div type="msSources">
+            <head>Frühester Überlieferungsträger</head>
+            <div>
+               <listBibl>
+                  <bibl type="original">München, Bayerisches Hauptstaatsarchiv, Kloster Rott, Urk. Nr. 8; digital verfügbar unter: https://urkundenrepositorium.uni-marburg.de/entities/urkunde/b669e500-2d35-4e0b-ad2a-3fbdf1112984</bibl>
+                  <bibl type="msCopy">-</bibl>
+                  <bibl type="print">-eD</bibl>
+               </listBibl>
+            </div>
+         </div>
+         <div type="decretals">
+            <head>Dekretalen</head>
+            <listBibl>
+               <bibl>-</bibl>
+               <bibl/>
+            </listBibl>
+         </div>
+         <div type="historiography">
+            <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
+            <listBibl>
+               <bibl>-</bibl>
+               <bibl/>
+            </listBibl>
+         </div>
+         <div type="editions">
+            <head>Editionen</head>
+            <listBibl>
+               <bibl>Pez, Thesaurus anecdotorum 6, 1, Sp. 401-404, Nr. 18</bibl>
+            </listBibl>
+         </div>
+         <div type="regesta">
+            <head>Regesten</head>
+            <listBibl>
+               <bibl>JL 13358</bibl>
+               <bibl>Germ. Pont. 1, S. 358, Nr. 7</bibl>
+            </listBibl>
+         </div>
+         <div>
+            <head>Diplomatischer Kommentar</head>
+            <diploDesc>
+               <p>Rota, Inschrift: <diploPart cert="high" type="rota" xml:space="default">sanctus Petrus | sanctus Paulus | Alex | ander | pape |III</diploPart>, Devise: <diploPart cert="high" type="rota" xml:space="default">Vias tuas, domine, demonstra michi</diploPart>. </p><p>Bulle an gelben Seidenfäden; Aufschrift auf der Aversseite: <diploPart>Alex | ander | papa III</diploPart>, auf der Reversseite sind die Köpfe der Apostelfürsten Petrus und Paulus abgebildet. Anhand der Datierung dieses Privilegs und des am selben Tag ausgestellten Privilegs Alexanders III.  für das <orgName>Benediktinerkloster Ebersberg</orgName> (vgl. ##FE Nr. 00406##) hat Brackmann die zwei weiteren Litterae Alexanders III. für <persName>Albert, den Bischof von Freising, </persName>(vgl. ##FE 00404 und FE 00405##) ebenfalls in das Jahr 1179 datiert (vgl. <bibl>Germ. Pont. 1, S. 338, Nr. 1</bibl>).</p>
+            </diploDesc>
+         </div>
+         <div type="commentary">
+            <head>Sachkommentar</head>
+            <p>Das Kloster Rott am Inn wurde um das Jahr 1083/1085 von <persName>Kuno I., dem Pfalzgrafen von Bayern,</persName> und <persName>Uta von Dießen, seiner Gemahlin,</persName> gestiftet und durch Benediktinermönche besiedelt. Bereits <persName>Innozenz II.</persName> (vgl. <bibl>Germ. Pont. 1, S. 356-357, Nr. 1</bibl>; <bibl>JL 8250</bibl>) und <persName>Eugen III.</persName> (vgl. <bibl>Germ. Pont. 1, S. 357-358, Nr. 5</bibl>; <bibl>JL 9464</bibl>) hatten das Kloster in den apostolischen Schutz genommen.</p>
+         </div>
+         <div type="bibliography">
+            <head>Bibliographie</head>
+            <listBibl>
+               <bibl>-</bibl>
+            </listBibl>
+         </div>
+         <div type="note">
+            <head>Notizen</head>
+            <p>[Projektinterne Kommentare zu Bearbeitungsstand, offenen Fragen, Hinweisen etc.]</p>
+         </div>
+         <!--  Bei den Dateien aus RI stehen hier der Inhalt aus der Tabellenspalte "footnote", Annotationen sind als <note> aufgenommen.-->
+      </body>
+   </text>
+</TEI>

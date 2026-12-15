@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" source="formierung-europas_pontificia">
+   <!-- Ordnername hier ergänzen für einzelne Sammlungen -->
+   <teiHeader>
+      <fileDesc><titleStmt><title>fe_00410</title><respStmt><resp>Datenquelle</resp><persName>JB</persName></respStmt>
+            <respStmt><resp when="2026">Encoding</resp><persName>JB, NW, MG</persName></respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Die Formierung Europas</publisher>
+            <availability>
+               <licence>Lizenz</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl>Germ. Pont. 1, S. 365, Nr. 7a</bibl><bibl type="jaffe">–</bibl>
+            <!-- Konkordanzregesten / Quelldatensätze, die in diesem aufgegangen sind -->
+            <diploDesc>
+               <p><authen type="formula" n="na">
+                     <p>-</p>
+                     <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
+                  </authen></p><issued><placeName>(Augsburg)</placeName><date type="issued" notBefore="1158-06-08" notAfter="1158-07-31">(1158 Jun. 8 - Jul.)</date>
+                  <!-- normalisiertes Datum als value mit notBefore, notAfter oder when -->
+               </issued>
+               <p><legalActor type="issuer">Heinrich, Kardinalpriester von Santi Achillei e Nerei</legalActor></p><p><legalActor type="issuer">Hyazinth, Kardinaldiakon von Santa Maria in Cosmedin</legalActor></p>
+               <p><legalActor type="recipient">Otto, Bischof von Freising</legalActor></p>
+               <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><objectType n="">Urkunde eines nichtpäpstlichen Ausstellers, Legatenurkunde</objectType></p>
+               <!-- Typisierung als value n="" wiederholen. Bei den values ist die Einheitlichkeit wichtig! -->
+               <p><objectType n="">Anweisung, Wiederstellung von Recht</objectType></p><p><objectType n="">Alexander III., Beauftragung durch ...</objectType></p>
+               <!-- <p>Konkordanzregesten: ggf. die zentralen Regestenwerke wie JL hier doppeln? oder oben bibl in sourceDesc? -> sonst in den Regestenwerken</p>-->
+            </diploDesc>
+         </sourceDesc>
+      </fileDesc>
+      
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+         <langUsage>
+            <language ident="ger">German</language>
+            <language ident="lat">Latin</language>
+            <language ident="en-GB">English</language>
+         </langUsage>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="abstract">
+            <head>Abstract</head>
+            <p><legalActor cert="high" type="issuer" xml:space="default"><persName>Heinrich, der Kardinalpriester von SS. Achillei e Nerei,</persName></legalActor> und <legalActor cert="high" type="issuer" xml:space="default"><persName>Hyazinth, der Kardinaldiakon von S. Maria in Cosmedin,</persName></legalActor> weisen in ihrer Funktion als päpstliche Legaten <legalActor cert="high" type="recipient" xml:space="default"><persName>Otto, den Bischof von Freising,</persName></legalActor> aufgrund einer persönlich vorgebrachten Beschwerde von <persName>Rupert, dem Abt des Benediktinerklosters Tegernsee,</persName> folgendes an:<list>
+                  <item>Otto soll diejenigen Ministerialen zur Rechenschaft ziehen, die dem <orgName>Benediktinerkloster Tegernsee</orgName> (D. Freising) Grundbesitz vorenthalten, den <persName>H(einrich II., der Graf von Wolfratshausen,)</persName> dem Kloster geschenkt hat.</item><item>Die Ministerialen haben sich der Rechenschaft darüber entzogen, als sie vom Bischof von Freising – gemeinsam mit den Bischöfen von Salzburg und Brixen – unter Androhung kirchlicher Strafen dazu aufgefordert worden sind, die Güter zurückzuerstatten.</item><item>In dieser Angelegenheit haben die betroffenen Ministerialen außerdem an das weltliche Gericht <persName>Bertholds, des Grafen von Andechs,</persName> der die Klostervogtei innehat, appelliert, das Verfahren durch ihr Nichterscheinen jedoch verschleppt.</item><item>Daher soll Otto sie ermahnen, gegebenenfalls unter Androhung der Exkommunikation, der Gerechtigkeit Genüge zu tun und seinem Urteil Folge zu leisten.</item>
+               </list></p>
+         </div>
+
+         <div>
+            <head>Incipit</head><diploPart type="incipit" xml:lang="lat">Conquestus est ante presentiam nostram</diploPart>
+         </div>
+         <div>
+            <head>Subscriptiones</head>
+            <diploPart type="subscriptio" xml:lang="lat"><list>
+                  <item>-</item>
+               </list></diploPart>
+         </div>
+         <div>
+            <head>Datatio</head><diploPart type="datatio">-</diploPart>
+         </div>
+         <div type="msSources">
+            <head>Frühester Überlieferungsträger</head>
+            <div>
+               <listBibl>
+                  <bibl type="original">-</bibl>
+                  <bibl type="msCopy">München, Bayerische Staatsbibliothek, Clm 19411, fol. 129r (p. 259); digital verfügbar unter: https://daten.digitale-sammlungen.de/bsb00008249/images/index.html?id=00008249&amp;groesser=&amp;fip=193.174.98.30&amp;no=&amp;seite=263</bibl>
+                  <bibl type="print">-</bibl>
+               </listBibl>
+            </div>
+         </div>
+         <div type="decretals">
+            <head>Dekretalen</head>
+            <listBibl>
+               <bibl>-</bibl>
+               <bibl/>
+            </listBibl>
+         </div>
+         <div type="historiography">
+            <head>Erwähnungen in der Historiographie/Nichturkundliche Erwähnungen</head>
+            <listBibl>
+               <bibl>-</bibl>
+               <bibl/>
+            </listBibl>
+         </div>
+         <div type="editions">
+            <head>Editionen</head>
+            <listBibl>
+               <bibl>Plechl, Tegernseer Briefsammlung, S. 300-301, Nr. 270</bibl>
+               <bibl>Pez, Thesaurus anecdotorum 6, 2, S. 31, Nr. 50</bibl>
+            </listBibl>
+         </div>
+         <div type="regesta">
+            <head>Regesten</head>
+            <listBibl>
+               <bibl>JL –</bibl>
+               <bibl>Germ. Pont. 1, S. 365, Nr. 7a (1158)</bibl><bibl>Germ. Pont. 1, S. 334, Nr. 16a</bibl>
+            </listBibl>
+         </div>
+         <div>
+            <head>Diplomatischer Kommentar</head>
+            <diploDesc>
+               <p>Plechl hat die Datierung dieses Schreiben aufgrund der Reisedauer und des Aufenthalts der päpstlichen Legaten bei <persName>Kaiser Friedrich I. </persName>in Augsburg auf den Zeitraum zwischen dem 8. Juni und Juli 1158 eingeschränkt (vgl. <bibl>Plechl, Studien 4, 1, S. 106-108, 110-112</bibl>). </p>
+            </diploDesc>
+         </div>
+         <div type="commentary">
+            <head>Sachkommentar</head>
+            <p>Inhaltlich ist das vorliegende Schreiben in die Bemühungen Ruperts, des Abts des Benediktinerklosters Tegernsee, einzuordnen, die Besitzungen seines Klosters in Tirol zu sichern. Das Gut Aldrans bei Innsbruck hatte das Benediktinerkloster Tegernsee kurz vor seinem Tod durch Graf Heinrich II. von Wolfratshausen (gest. 2. Mai 1157) erhalten (vgl. <bibl>Plechl, Studien 4, 1, S. 106-108</bibl>; ##FE Nr. 00153##).</p>
+         </div>
+         <div type="bibliography">
+            <head>Bibliographie</head>
+            <listBibl>
+               <bibl>Plechl, Studien 4, 1, S. 106-112</bibl>
+            </listBibl>
+         </div>
+         <div type="note">
+            <head>Notizen</head>
+            <p>[Projektinterne Kommentare zu Bearbeitungsstand, offenen Fragen, Hinweisen etc.]</p>
+         </div>
+         <!--  Bei den Dateien aus RI stehen hier der Inhalt aus der Tabellenspalte "footnote", Annotationen sind als <note> aufgenommen.-->
+      </body>
+   </text>
+</TEI>

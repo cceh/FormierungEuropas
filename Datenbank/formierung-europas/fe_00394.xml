@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
+<TEI source="formierung-europas_puu-in" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <!-- Ordnername hier ergänzen -->
+   <teiHeader>
+      <fileDesc><titleStmt><title>fe_00394</title><respStmt>
+               <resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp>
+               <persName>JP</persName>
+            </respStmt>
+           <respStmt><resp when="2024">Encoding:</resp><persName>JP, IB, CH</persName></respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Die Formierung Europas</publisher>
+            <idno>PUU England 1, S. 421, Nr. 149</idno><availability>
+               <licence>Lizenz</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl type="main">PUU England 1, S. 421, Nr. 149</bibl><bibl type="jaffe">-</bibl>
+            <diploDesc><p><authen type="formula" n="na"><p>-</p><!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel --></authen><issued><placeName>Venedig, Rialto</placeName><date type="issued" when="1177-07-03">(1177) Jul. 3</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
+               </issued></p>
+               <p><legalActor type="issuer">Alexander III.</legalActor></p>
+               <p><legalActor type="recipient">Benediktinerabtei St. Werburgh in Cheshire</legalActor></p> <p><legalActor type="recipient">(Robert II.), Abt von St. Werburgh in Cheshire</legalActor></p>   <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><objectType n="">Papsturkunde, litterae cum serico</objectType></p>
+                <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
+<!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
+            <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>--></diploDesc>
+         </sourceDesc>
+      </fileDesc>
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+         <langUsage>
+            <language ident="ger">German</language>
+            <language ident="lat">Latin</language>
+            <language ident="en-GB">English</language>
+         </langUsage></profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="abstract"><head>Abstract:</head>
+            <p><persName>Alexander III.</persName> verleiht aufgrund eines Schreibens der <orgName>Benediktinerabtei St. Werburgh</orgName> (D. Coventry-Lichfield) in <placeName>Chester</placeName> unter <persName>(Robert II.), Abt von St. Werburgh</persName>, ein Privileg und gewährt die folgenden Rechte: <list><item>Bestätigung des Beschlusses der Abtei, künftig nur noch geeigneten Klerikern ihre Kirchen zu übertragen</item></list>Zur Begründung der Entscheidung führt er aus: <list> <item>dass die Abtei in der Vergangenheit häufig von Reichen und Mächtigen gezwungen worden sei, ihre Kirchen Klerikern zu übertragen, die den Kirchen nicht persönlich dienten</item><item>dass diese Kleriker wiederum zum Schaden der Abtei die Kirchen gegen einen Zins weniger geeigneten Personen übertragen hätten</item></list>Schlussformel: Sanctio negativa</p>
+         </div>
+         
+         <div><head>Incipit:</head><diploPart type="incipit" xml:lang="lat">Intelleximus ex tenore litterarum uestrarum</diploPart></div>
+         <div><head>Datatio:</head><diploPart type="datatio">Dat. Venet. in Riuo alto V non iul.</diploPart></div>
+         <div type="msSources">
+             <head>Handschriftliche Überlieferung</head>
+            <div>
+            <listBibl>   
+               <bibl type="original">Papal Documents, London, Lambeth Palace Library, P.D. 9</bibl>
+               <bibl type="msCopy">Chartulare von St. Werburgh (1330-1370), London, British Library, Harley MS 1965 (Auszug)</bibl><bibl type="msCopy">Chartulare von St. Werburgh (1300-1340), London, British Library, Harley MS 2062 (Auszug)</bibl>
+               <bibl type="print">[ggf. Druck]</bibl>
+            </listBibl>
+         </div>
+         </div>
+         <div type="decretals">
+            <head>Dekretalen</head>
+            <listBibl>
+               <bibl>[Dekretale 1]</bibl>
+               <bibl>[Dekretale 2]</bibl>
+            </listBibl>
+         </div>
+         <div type="historiography">
+            <head>Erwähnungen in der Historiographie</head>
+            <listBibl>
+               <bibl>[Quelle mit Edition 1]</bibl>
+            </listBibl>
+         </div>
+         <div type="editions">
+            <head>Editionen</head>
+            <listBibl>
+               <bibl>PUU England 1, S. 421, Nr. 149</bibl><bibl>Chart. St. Werburgh, S. 112, Nr. 63</bibl>
+               <bibl>[Edition 2]</bibl>
+            </listBibl>
+         </div>
+         <div type="regesta">
+            <head>Regesten</head> <!-- Konkordanzregesten -->
+            <listBibl>
+               <bibl>James, Catalogue, S. 784, Nr. 19</bibl>
+               <bibl>[Regest 2]</bibl>
+            </listBibl>
+         </div>
+         <div>
+            <head>Diplomatischer Kommentar</head>
+            <diploDesc>
+               <p>Gelb-rote Seidenbüschel. Bulle fehlt. Erste Zeile hervorgehoben (vgl. Archiveintrag unter <bibl>https://archives.lambethpalacelibrary.org.uk/CalmView/Record.aspx?src=CalmView.Catalog&amp;id=PD%2f9&amp;pos=1</bibl>).</p> </diploDesc> </div>
+         <div type="commentary">
+            <head>Sachkommentar</head>
+            <p>Harley MS 2026 ist eine Abschrift des Chartulars in Harley MS 1965 (vgl. <bibl>Davis, Chartularies, S. 27</bibl>). Beide Chartulare überliefern nach Holtzmann (<bibl>PUU England 1, S. 421</bibl>) nur einen undatierten Auszug aus der Originalurkunde.</p>
+         </div>
+         <div type="bibliography">
+            <head>Bibliographie</head>
+         <listBibl>
+            <bibl>[Titel 1]</bibl>
+            <bibl>[Titel 2]</bibl>
+         </listBibl>
+         </div>
+         <div type="note">
+            <head>Notizen</head>
+            <p>CH: Link lädt zu lange, konnte nicht gecheckt werden.
+               A L E X A N D E R episcopus seruus seruorum dei. Dilectis filiis . .abbati et fratribus Cestrensisa&amp;gt; monasterii salutem et | apostolicambenedictionem. Intelleximus ex tenore litterarum uestrarum, quod,cum sepe cogeremini a diuitibus et potentibus, [ ut ecclesias uestrasconcederetis talibus clericis, qui eis non deseruiebant, ipsi prefatasecclesias personis | minus idoneis ad statutum censum assignabant,unde monasterium uestrum quandoque dampna | non modica susti-nebat. Inde utique fuit, quod uos communiter et concorditer sta-tuistis, ne | de cetero aliquam ecclesiarum pertinentium ad mona-sterium uestrum alicui concederetis nisi clerico idoneo, | qui eidebeat in persona propria deseruire. Nos itaque utilitati monasteriiuestri et ecclesiarum | ad ipsum pertinentium prouidere uolentes,attendentes etiam, quomodo uos prefatis | ecclesiis in hac partesalubriter consuluistis, idem statutum uestrum communiter a uobis jet concorditer factum ratum babemus et firmum ipsumque aucto-ritate apostolica | confirmamus ac presentis scripti patrocinio com-munimus. Statuentes, ut nulli omnino hominum liceat hanc pa-ginam nostre confirmationis infringere uel | .ei aliquatenus contraire.Si quis autem hoc attemptare presumpserit, ] indignationem omni-potentis dei et beatorum Petri et Pauli apostolorum eius | se nouerit incursurum.</p>
+         </div>
+      </body>
+   </text>
+</TEI>

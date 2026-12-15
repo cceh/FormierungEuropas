@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
+<TEI source="formierung-europas_puu-in" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <!-- Ordnername hier ergänzen -->
+   <teiHeader>
+      <fileDesc><titleStmt><title>fe_00376</title><respStmt>
+               <resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp>
+               <persName>JP</persName>
+            </respStmt>
+           <respStmt><resp when="2024">Encoding</resp><persName>JP, IB, CH</persName></respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Die Formierung Europas</publisher>
+            <idno>PUU England 1, S. 392-393, Nr. 121</idno><availability>
+               <licence>Lizenz</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl type="main">PUU England 1, S. 392-393, Nr. 121</bibl><bibl type="jaffe">12505</bibl>
+            <diploDesc><p><authen type="formula" n="na">
+               <p>-</p>
+               <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
+            </authen></p><p><issued><placeName>Ferentino</placeName><date type="issued" when="1175-07-05">(1175) Jul. 5</date> <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
+               </issued></p><p><legalActor type="issuer">Alexander III.</legalActor></p><p><legalActor type="recipient">Benediktinerabtei Evesham</legalActor></p><p><legalActor type="recipient">(Adam), Abt von Evesham</legalActor></p>
+                <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><objectType n="">Papsturkunde, litterae cum serico</objectType></p>
+                <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
+<!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
+            <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>--></diploDesc>
+         </sourceDesc>
+      </fileDesc>
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+         <langUsage>
+            <language ident="ger">German</language>
+            <language ident="lat">Latin</language>
+            <language ident="en-GB">English</language>
+         </langUsage></profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="abstract"><head>Abstract</head>
+            <p>Alexander III. verleiht der <persName><orgName>Benediktinerabtei Evesham </orgName></persName>(D. Worcester) unter <persName>(Adam), Abt von Evesham</persName>, ein Privileg, bestätigt die folgenden Besitzungen und gewährt die folgenden Rechte:<list><item>Bestätigung der Kirche St. Edward's, die mit Zustimmung des Diözesanbischofs für die Instandhaltung (<diploPart>ad fabricam monasterii</diploPart>) des Klosters bestimmt worden ist</item></list>Ferner legt er fest:<list><item>dass künftig kein Abt die Kirche einem anderen Zweck zuführen darf</item><item>Perturbationsformel</item></list>Schlussformel: Sanctio negativa</p>
+         </div>
+         <div><head>Incipit</head><diploPart type="incipit" xml:lang="lat">Iustis petentium desideriis dignum est</diploPart></div>
+         <div><head>Datatio</head><diploPart type="datatio">Dat. Ferentin. III non. iulii.</diploPart></div>
+         <div type="msSources">
+             <head>Handschriftliche Überlieferung</head>
+            <div>
+            <listBibl>   
+               <bibl type="original">-</bibl>
+               <bibl type="msCopy">Chartular von Evesham (13. Jh.-14. Jh.), London, British Library, Harley MS 3763, fol.  96v.</bibl>
+               <bibl type="print">[ggf. Druck]</bibl>
+            </listBibl>
+         </div>
+         </div>
+         <div type="decretals">
+            <head>Dekretalen</head>
+            <listBibl>
+               <bibl>[Dekretale 1]</bibl>
+               <bibl>[Dekretale 2]</bibl>
+            </listBibl>
+         </div>
+         <div type="historiography">
+            <head>Erwähnungen in der Historiographie</head>
+            <listBibl>
+               <bibl>[Quelle mit Edition 1]</bibl>
+            </listBibl>
+         </div>
+         <div type="editions">
+            <head>Editionen</head>
+            <listBibl>
+               <bibl/>
+               <bibl/>
+            </listBibl>
+         </div>
+         <div type="regesta">
+            <head>Regesten</head> <!-- Konkordanzregesten -->
+            <listBibl>
+               <bibl/>
+               <bibl/>
+            </listBibl>
+         </div>
+         <div>
+            <head>Diplomatischer Kommentar</head>
+            <diploDesc>
+               <p/><p/>
+            </diploDesc>
+         </div>
+         <div type="commentary">
+            <head>Sachkommentar</head>
+            <p>[Kommentar]</p>
+         </div>
+         <div type="bibliography">
+            <head>Bibliographie</head>
+         <listBibl>
+            <bibl>[Titel 1]</bibl>
+            <bibl>[Titel 2]</bibl>
+         </listBibl>
+         </div>
+         <div type="note">
+            <head>Notizen</head>
+            <p/><p/><p>Nach Endkorrektur löschen:</p><p/><p>Alexander episcopus seruus seruorum Dei. Dilectis filiis ab-bati et fratribus de Euesbam salutem et apostolicam benedictionem.Iustis petentium desideriis dignum est nos facilem prebere con-sensum et uota, que a rationis tramite non discordant, effectu suntprosequente complenda. Eapropter, dilecti in domino filii, uestris iustis postulationibus grato concurrentes assensu ecclesiam de sancto Edwardo, que ad fabricam monasterii uestri de assensu diocesani episcopi deputata dinoscitur, sicut ipsam rationabiliter possidetis, uobis et monasterio uestro auctoritate apostolica confirmamus et presentis scripti patrocinio communimus, artius prohibentes, nequis abbas de cetero eandem ecclesiam in alios audeat usus transferre deductis necessariis clericorum ibidem seruientium. Decernimus ergo, ut nulli omnino etc. Si quis autem etc. Dat. Ferentin. III non. iulii.</p>
+         </div>
+      </body>
+   </text>
+</TEI>

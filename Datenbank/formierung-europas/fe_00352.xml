@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
+<TEI source="formierung-europas_puu-in" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <!-- Ordnername hier ergänzen -->
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>fe_00352</title>
+            <respStmt>
+               <resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp>
+               <persName>JP</persName>
+            </respStmt>
+            <respStmt>
+               <resp when="2024">Encoding</resp>
+               <persName>JP, IB, FL</persName>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Die Formierung Europas</publisher>
+            <idno>PUU England 1, S. 404-405, Nr. 136</idno>
+            <availability>
+               <licence>Lizenz</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl type="jaffe">-</bibl>
+            <bibl type="main">PUU England 1, S. 404–405, Nr. 136</bibl>
+            <diploDesc>
+               <p><authen type="formula" n="na">
+                     <p>-</p>
+                     <!-- Echtheitskriterien, values für n: "na", "forgery", "deperditum", "suspected forgery", "deperditum forgery", "deperditum suspected forgery"  -->
+                  </authen>
+               </p>
+               <issued>
+                  <placeName>Anagni</placeName>
+                  <date type="issued" when="1174-05-31">(1174/1176) Mai 31</date>
+                  <date type="issued" when="1176-05-31"/>
+                     <!-- Muss auch bei Jaffé in die values! Kein Mischen möglich, Zeiträume durchsuchbar -->
+                  </issued>
+               <p>
+                  <legalActor type="issuer">Alexander III.</legalActor>
+               </p>   
+               <p>
+                  <legalActor type="recipient">Augustinerpriorat von
+                     Stone</legalActor></p>
+               <p>
+                  <legalActor type="recipient">R(oger), Prior von
+                     Stone</legalActor></p>
+               <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><objectType n="">Papsturkunde, litterae cum serico</objectType></p>
+               <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
+               <!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
+            <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>-->
+            </diploDesc>
+         </sourceDesc>
+      </fileDesc>
+      
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+         <langUsage>
+            <language ident="ger">German</language>
+            <language ident="lat">Latin</language>
+            <language ident="en-GB">English</language>
+         </langUsage>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="abstract">
+            <head>Abstract</head>
+            <p><persName>Alexander III.</persName> verleiht dem <orgName>Augustinerpriorat von Stone</orgName> (D. Lichfield) unter <persName>R(oger),
+                  Prior von Stone</persName>, ein Privileg und gewährt die folgenden Rechte:</p>
+            <p><list>
+                  <item>Aufnahme in den apostolischen Schutz samt aller derzeitigen und zukünftigen
+                     kirchlichen und weltlichen Güter</item><item>Appellationsrecht an den apostolischen Stuhl</item></list>Ferner legt er fest:<list>
+                  <item>ein allgemeines Verbot, die Kanoniker, ihre Besitzungen oder deren Wächter und Verwalter zu suspendieren, mit einem Interdikt oder einer Exkommunikation zu belegen oder etwas Ungeschuldetes von ihnen oder ihren Besitzungen zu fordern, außer aus einem durch ein Gerichtsverfahren geprüften rechtmäßigen Grund </item>
+                  <item>Perturbationsverbot</item>
+               </list></p>
+            <p>Schlussformel: Sanctio negativa</p>
+         </div>
+         <div>
+            <head>Incipit</head>
+            <diploPart type="incipit" xml:lang="lat">Sacrosancta Romana ecclesia deuotos
+               et</diploPart>
+         </div>
+         <div>
+            <head>Subscriptiones</head>
+            <diploPart type="subscriptio" xml:lang="lat"><list>
+                  <item>-</item>
+               </list></diploPart>
+         </div>
+         <div>
+            <head>Datatio</head>
+            <diploPart type="datatio">Dat. Anagnie II kal. iunii. </diploPart>
+         </div>
+         <div type="msSources">
+            <head>Handschriftliche Überlieferung</head>
+            <div>
+               <listBibl>
+                  <bibl type="original">-</bibl>
+                  <bibl type="msCopy">Chartular von Stone (13. Jh.), London, British Library,
+                     Cotton MS Vespasian E XXIV, fol. 17</bibl>
+                  <bibl type="msCopy">Transkription von David Casley (1734), London,
+                     British Library, Stowe MS 943, fol. 35v</bibl>
+                  <bibl type="print">[ggf. Druck]</bibl>
+               </listBibl>
+            </div>
+         </div>
+         <div type="decretals">
+            <head>Dekretalen</head>
+            <listBibl>
+               <bibl>[Dekretale 1]</bibl>
+               <bibl>[Dekretale 2]</bibl>
+            </listBibl>
+         </div>
+         <div type="historiography">
+            <head>Erwähnungen in der Historiographie</head>
+            <listBibl>
+               <bibl>[Quelle mit Edition 1]</bibl>
+            </listBibl>
+         </div>
+         <div type="editions">
+            <head>Editionen</head>
+            <listBibl>
+            <bibl/>
+            </listBibl>
+         </div>
+         <div type="regesta">
+            <head>Regesten</head>
+            <!-- Konkordanzregesten -->
+            <listBibl>
+               <bibl>Chart. Stone, S. 15</bibl>
+            </listBibl>
+         </div>
+         <div>
+            <head>Diplomatischer Kommentar</head>
+            <diploDesc>
+               <p/>
+            </diploDesc>
+         </div>
+         <div type="commentary">
+            <head>Sachkommentar</head>
+            <p>[Kommentar]</p>
+         </div>
+         <div type="bibliography">
+            <head>Bibliographie</head>
+            <listBibl>
+               <bibl>[Titel 1]</bibl>
+               <bibl>[Titel 2]</bibl>
+            </listBibl>
+         </div>
+         <div type="note">
+            <head>Notizen</head>
+            <p>Nach Enkorrektur löschen:</p>
+            <p/>
+            <p>Alexander episcopus seruus seruorum Dei. Dilectis filiis R.priori et fratribus de
+               Stanis salutem et apostolicam benedictionem. Sacrosancta Romana ecclesia deuotos et
+               humiles filios ex assuetepietatis officio propensius diligere consueuit et, ne
+               illicitis graua-minibus molestentur, eos protectionis sue munimine tanquam piamater
+               est solita confouere, quatinus erga Romanam ecclesiam tantodeuotiores existant,
+               quanto maiorem ab ea gratiam se nouerintassecutos. Eapropter, dilecti in domino
+               filii, sinceritatem deuo-tionis, quam erga beatum Petrum et nos ipsos habere
+               dinoscimini,attendentes personas uestras cum omnibus bonis tam ecclesiasticis quam
+               mundanis, que in presentiarum iuste possidetis aut in futurumrationabilibus modis
+               prestante domino poteritis adipisci, sub beatiPetri et nostra protectione suscipimus
+               et presentis scripti patrocinio communimus. Presentium itaque auctoritate prohibemus,
+               nequis archiepiscopus, episcopus, archidiaconus uel ulla ecclesiasticasuperior
+               inferiorue persona uos uel possessiones uobis commissas uel earum custodes siue
+               administratores suspendere uel interdicto aut excommunicationi subicere uel a uobis
+               uel a possessionibus uestrisquicquam exigere, quod indebitum sit uel extraordinarium
+               uelpriscis et canonicis consuetudinibus contrarium, nisi ex rationabili causa ordine
+               iudiciario specialiter examinata et cognita ullo ausu presumat. Preterea quoque
+               deuotioni uestre duximus indulgendum,ut Si uos in aliquo grauari presenseritis,
+               libere uobis liceat sedemapostolicam appellare et, si contra hoc aliquid presumptum
+               fuerit,uiribus careat et ipso iure penitus euanescat. Quod utique ideofirmum
+               illibatumque uolumus et precipimus obseruari, ne hii, quiecclesiarum presunt
+               regimini, occasionem licite potestatis ad illicitum et iniquum trahant compendium.
+               Decernimus ergo, ut nulliomnino etc. Si quis autem etc. Dat. Anagnie II kal. iuni</p>
+         </div>
+      </body>
+   </text>
+</TEI>

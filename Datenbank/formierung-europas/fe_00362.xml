@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/tei_cei_formierung_edited.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/cceh/FormierungEuropas/refs/heads/main/CEI_TEI_Schema/style.css"?>
+<TEI source="formierung-europas_puu-in" xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <!-- Ordnername hier ergänzen -->
+   <teiHeader>
+      <fileDesc>
+         <titleStmt><title>fe_00362</title><respStmt>
+               <resp>Ursprünglicher Bearbeiter/Bearbeiter Datenquelle</resp>
+               <persName>JP</persName>
+            </respStmt><respStmt><resp when="2024">Encoding</resp><persName>JP, IB, CH</persName></respStmt></titleStmt>
+         <publicationStmt>
+            <publisher>Die Formierung Europas</publisher>
+            <idno>PUU England 1, S. 413–414, Nr. 141</idno><availability>
+               <licence>Lizenz</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl type="main">PUU England 1, S. 413–414, Nr. 141</bibl><bibl type="jaffe">-</bibl>
+            <diploDesc> <p><authen type="formula" n="na"><p>-</p><!-- Echtheitskriterien, auch mit n arbeiten für Unterscheidungen ohne Formel --></authen></p><issued><placeName>Vieste</placeName><date type="issued" notBefore="1177-02-28" notAfter="1177-02-28">(1177) Feb. 28</date></issued><p><legalActor type="issuer">Alexander III.</legalActor></p><p><legalActor type="recipient">Priorat von Llanthony</legalActor></p> <p> <legalActor type="recipient">Roger, Prior von Llanthony</legalActor></p> <p><legalActor type="recipient">Augustinerkanoniker von Llanthony</legalActor></p> <p> </p> <!-- kann enthalten: persName/orgName, ggf roleName -->
+               <p><objectType n="">Papsturkunde, litterae cum serico</objectType></p>
+               <p><objectType n="">Juristisches, Rechts- und Besitzbestätigung</objectType></p>
+<!--  <p>Information zu Quelldatensätzen, die in diesem aufgegangen sind?</p>
+            <p>ggf. die Zentralen Regestenwerke wie JL hier doppeln? -> sonst in den Regestenwerken</p>--></diploDesc>
+         </sourceDesc>
+      </fileDesc>
+      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><profileDesc>
+         <langUsage>
+            <language ident="ger">German</language>
+            <language ident="lat">Latin</language>
+            <language ident="en-GB">English</language>
+         </langUsage></profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="abstract"><head>Abstract</head>
+            <p><persName>Alexander III.</persName> verleiht dem <orgName>Augustinerpriorat Llanthony</orgName> (D. Worcester) unter <persName>Roger, Prior von Llanthony</persName>, ein Privileg, bestätigt die folgenden Besitzungen und gewährt die folgenden Rechte: </p><p><list><item>Besitzbestätigung der Kapelle von Little Barrington mit ihren Pertinenzen, wie sie dem Priorat durch ein Urteil von <persName>B(artholomaeus), Bischof von Exeter</persName>, und <persName>(Laurentius), Prior des Kathedralpriorats von Coventry</persName>, zugesprochen wurde</item><item>Perturbationsformel</item></list>Schlussformel: Sanctio negativa</p><p/>
+         </div>
+         <div><head>Incipit</head><diploPart type="incipit" xml:lang="lat">Iustis petentium desideriis dignum est</diploPart></div>
+         <div><head>Datatio</head><diploPart type="datatio">Dat. Veste II kal. martii.</diploPart></div>
+         <div type="msSources">
+             <head>Handschriftliche Überlieferung</head>
+            <div>
+            <listBibl>   
+               <bibl type="original">-</bibl><bibl type="msCopy">Chartular von Lanthony (ca. 1350), London, The National Archives, C 115/75, General cartulary of Llanthony Priory Gloucestershire vol. A 2, Teil XXVI,  Nr. 12</bibl>
+               <bibl type="print">[ggf. Druck]</bibl>
+            </listBibl>
+         </div>
+         </div>
+         <div type="decretals">
+            <head>Dekretalen</head>
+            <listBibl>
+               <bibl>[Dekretale 1]</bibl>
+               <bibl>[Dekretale 2]</bibl>
+            </listBibl>
+         </div>
+         <div type="historiography">
+            <head>Erwähnungen in der Historiographie</head>
+            <listBibl>
+               <bibl>[Quelle mit Edition 1]</bibl>
+            </listBibl>
+         </div>
+         <div type="editions">
+            <head>Editionen</head>
+            <listBibl>
+               <bibl/>
+               
+            </listBibl>
+         </div>
+         <div type="regesta">
+            <head>Regesten</head> <!-- Konkordanzregesten -->
+            <listBibl>
+               <bibl>[Regest 1]</bibl>
+               <bibl>[Regest 2]</bibl>
+            </listBibl>
+         </div>
+          <div>
+            <head>Diplomatischer Kommentar</head>
+            <diploDesc>
+               <p/>
+            </diploDesc>
+         </div>
+         <div type="commentary">
+            <head>Sachkommentar</head>
+            <p>Die Sentenzen der beiden Richter sind im ersten Band desselben Chartulars (<bibl>London, The National Archives, C 115/77, General cartulary of Llanthony Priory Gloucestershire vol. A 1, Teil III</bibl>, Nr. 41 [Bartholomaeus] und Nr. 42 [Laurentius]) zu finden (vgl. <bibl>PUU England 1, S. 413</bibl>). Für eine Beschreibung des Chartulars siehe auch <bibl>PUU England 1, S. 59–63</bibl> und <bibl>Davis, Chartularies, S. 60–61</bibl>.</p><p/>
+         </div>
+         <div type="bibliography">
+            <head>Bibliographie</head></div>
+         <div type="note">
+            <head>Notizen</head>
+            <p>Nach Endkorrektur löschen:</p><p/><p>A L E X A N D E R episcopus seruus seruorum Dei. Dilectis filiisRogero priori et fratribus Lanthon(ie) salutem et apostolicam bene-dictionem. Iustis petentium desideriis dignum est nos facilemprebere consensum et uota, que a rationis tramite non discordant,effectu sunt prosequente complenda. Eapropter, dilecti in dominofilii, uestris iustis postulationibus grato concurrentes assensu ca-pellam de minori Berninton(a) cum omnibus pertinentiis suis, sicut a uenerabili fratre nostro ß . Exoniensi episeopo et dilecto filiopriore Couentren(si) uobis est rationabiliter adiudicata et uos eampacifice possidetis, uobis et per uos ecclesie uestre auctoritate aposto-lica confirmamus et presentis scripti patrocinio communimus. Sta-tuentes, ut nulli omnino etc. Si quis autem etc. Dat. Yeste IIkal. martii</p>
+         </div>
+      </body>
+   </text>
+</TEI>
